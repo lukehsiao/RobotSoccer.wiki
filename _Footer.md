@@ -1,1 +1,0 @@
-BYU ECEn 490 | Robot Soccer
