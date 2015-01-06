@@ -1,3 +1,4 @@
-Welcome to the RobotSoccer wiki!
+# Introduction #
+This wiki is for organizing meeting notes, progress reports, project control documentation, and other project management information. Anything that is core to using RobotSoccer will be moved into the [README](https://github.com/RobotSoccerCollaboration/RobotSoccer/blob/master/README.md). However, future work or other usage tips will find a home here.
 
-Eventually, we will use this page as to manage our meetings and product development flow.
+To browse the other project pages, see the sidebar to the right.
