@@ -3,4 +3,5 @@ This page contains ideas for future enhancements that are not critical and curre
 
 ---
 ## Ideas: ##
-* Add Sound Effects
+* adding sound effects
+* adding the ability to kick the ball up and over a defending robot rather than just rolling it on the ground
