@@ -9,6 +9,8 @@ This initial meeting was used to discuss roles, and organize our team. Luke will
 * [✓] Weekly team meetings: **Tuesday 1pm, Thursday 10am**
 * [✓] Team Leader: Andrew Keller
 * [✓] Finished Business Lecture's "Team Assignment Sheet"
+* [✓] Began working on simulation. Added defensive skill.
+
 
 
 ## 6 January 2014 ##
