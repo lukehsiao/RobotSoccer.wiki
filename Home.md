@@ -7,7 +7,7 @@ This wiki is for organizing meeting notes, progress reports, project control doc
 |------------------------------|---------------------------------|----------------------|---------------------------|
 | [[/images/help.png]]         | [[/images/users.png]]           | [[/images/tools.png]]| [[/images/database.png]]  |
 | [[Functional Specification]] | [[Project Plan & Schedule]]     | Coming soon...       | Coming soon...            |
-| Introducing RobotSoccer - why we built it and what it does | Quick Links:<br><ul><li>[[Progress Reports]]</li><li>[[Meeting Notes|Project Meeting Notes]]</li></ul>| A step-by-step guide to running RobotSoccer | Detailed technical documentation RobotSoccer |
+| Introducing RobotSoccer - why we built it and what it does | Quick Links:<br>[[Progress Reports]]<br>[[Meeting Notes|Project Meeting Notes]]| A step-by-step guide to running RobotSoccer | Detailed technical documentation RobotSoccer |
 
 ## Questions or need help?
 
