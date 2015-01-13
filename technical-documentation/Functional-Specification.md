@@ -1,9 +1,9 @@
 # Functional Specifications for Robot Soccer #
 
-## Introduction
+## Introduction ##
 This document defines the features and specifications of our soccer-playing robots. It also analyzes customer needs and how well the product meets these needs. This document serves as an outline for our product, and will be updated as new information becomes available.
 
-### Background ###
+#### Background ####
 
 [[/images/robot_soccer.jpg]]
 
@@ -11,7 +11,7 @@ Robot Soccer is an international phenomenon, with elite teams from all over the 
 
 Brigham Young University also hosts a robot soccer competition. Our robot soccer project is designed to be a dominant and competitive team in our BYU competition.
 
-### Product Description ###
+#### Product Description ####
 Robot soccer requires true system-level design. Our team must integrate a wireless communication system, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Second, the overall project is much too ambitious for a single student, so teamwork is essential.
 
 The overall layout of the project is shown inf Figure TODO below.
@@ -22,7 +22,10 @@ Our project is to design the robot system, as well as the image processing softw
 
 ## Project Requirements ##
 
-The primary requirements come directly from the rules of the BYU robot soccer competition.
+#### Point Evaluation of Customer Needs ####
+
+
+One set of requirements come directly from the rules of the BYU robot soccer competition.
 
 **Game Rules:**
   * Robots must fit within a cylinder of 8-inch diameter and 10-inch height
