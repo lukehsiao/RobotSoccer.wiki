@@ -12,6 +12,7 @@ This is a list of facts and assumption that will direct our project design.
 * Robots cannot damage other robots, the ball, feild, or spectators.
 * No glue, tape or other adhesive to control ball.
 * One robot cannot hold the ball.
+
 ## Assumptions:
 * We are the best team because Vecktor Krum is the best quidditch player ever.
 * Assume that the overhead view consists of the complement of 4 cameras.
