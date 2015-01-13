@@ -6,8 +6,8 @@ This wiki is for organizing meeting notes, progress reports, project control doc
 | About RobotSoccer            | Project & Community             | Setup Guide          | Technical Documentation   |
 |------------------------------|---------------------------------|----------------------|---------------------------|
 | [[/images/help.png]]         | [[/images/users.png]]           | [[/images/tools.png]]| [[/images/database.png]]  |
-| [[Functional Specification]] |                                 |                      |                           |
-| Introducing RobotSoccer - why we built it and what it does | About the project and how to contribute | A step-by-step guide to running RobotSoccer | Detailed technical documentation RobotSoccer |
+| [[Functional Specification]] | [[Future Work]]                 | Coming soon...       | Coming soon...            |
+| Introducing RobotSoccer - why we built it and what it does | Add your ideas to Future Work | A step-by-step guide to running RobotSoccer | Detailed technical documentation RobotSoccer |
 
 ## Questions or need help?
 
