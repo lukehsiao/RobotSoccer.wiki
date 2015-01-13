@@ -1,4 +1,14 @@
 # Introduction #
 This wiki is for organizing meeting notes, progress reports, project control documentation, and other project management information. Anything that is core to using RobotSoccer will be moved into the [README](https://github.com/RobotSoccerCollaboration/RobotSoccer/blob/master/README.md). However, future work or other usage tips will find a home here.
 
-To browse the other project pages, see the sidebar to the right. If you create a new Wiki page, please add it to the "Index" Sidebar as well.
+## Quick navigation
+
+| About RobotSoccer             | Project & Community              | Setup Guide          | Technical Documentation                  |
+|----------------------------|---------------------------------|-------------------------------|---------------------------|
+| [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
+| [[Functional Specification|Functional Specification]] |       |   |  |
+| Introducing RobotSoccer - why we built it and what it does | About the project and how to contribute | A step-by-step guide to running RobotSoccer | Detailed technical documentation RobotSoccer |
+
+## Questions or need help?
+
+Check out our [[Talk to Us]] page for different ways of getting in touch.
