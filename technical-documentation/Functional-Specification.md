@@ -13,15 +13,19 @@ Robot soccer requires true system-level design. Our team must integrate a wirele
 
 The overall layout of the project is shown in the figure below.
 
+[[/images/block-diagram.jpg]]
+
 The robots will be competing 2 vs. 2 on small, walled soccer field. An overhead camera will provide images to each team to allow algorithms to compute the location and orientation of the four robots and the ball. This information will then be streamed via wireless communication to the individual robots, who posess the artificial intelligence to analyze the data and make a competitive play.
 
 Our project is to design the robot system, as well as the image processing software. These robots will be completely autonomous and will require no human interaction after being activated and placed on the playing field. The scope of our project will involve mechanical design, computer vision, motion control systems, artificial intelligence, and system architecture. Most importantly, all of these systems will work seamlessly together while following the pre-programmed game rules.
 
 ## Project Requirements ##
+Our project will need to meet requirements specified by both the BYU robot soccer competition and our customers. To design the best product possible, we gathered input from our customers and studied the competition rules. Our customers have provided several different contraints. Some are more important to the success of the project than others. Furthermore, some would require more resources than we have available for this project in our current timeframe. 
 
-One set of requirements come directly from the rules of the BYU robot soccer competition.
+Our product cannot compromise in meeting game rules. Consequently, meeting all of the rule contraints are top priority. We then analyzed the customer requirements and prioritized them based on their importance to the success of the project.
 
-####Game Rules:####
+####Game Rules####
+One set of requirements come directly from the rules of the BYU robot soccer competition:  
   * Robots must fit within a cylinder of 8-inch diameter and 10-inch height
   * The ball is a standard golf ball, the color will be determined by majority vote.
   * The playing field is 5 feet wide by 10 feet long. The sides of the field are angled so that a ball cannot get stuck against the sides or corners.
@@ -35,10 +39,8 @@ One set of requirements come directly from the rules of the BYU robot soccer com
   * Robots cannot drop parts on the field
   * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
 
-
-In addition to the game rules themselves, our customers have stated requirements. Their statements are summarized in the table below.
-
 #### Point Evaluation of Customer Needs ####
+The table below specifies our customers requirements. We have ranked them by priority.
 | Req. # | Customer Statement                              | Priority |
 |:------:|:-----------------------------------------------:|:--------:|
 |   1    | todo                                            |     1    |
@@ -47,6 +49,17 @@ In addition to the game rules themselves, our customers have stated requirements
 
 
 ## Product Specifications ##
+Measurable engineering characteristics and target values are critical for our design. This section outlines both the metrics we will use along with
+
+#### Metrics ####
+| Metric # | Req. # | Metric                                  | Ideal | Max/Min |
+|:--------:|:------:|:---------------------------------------:|:-----:|:-------:|
+|          |        |                                         |       |         |
+|          |        |                                         |       |         |
+|          |        |                                         |       |         |
+
+#### Analysis ####
+Here, we list a description of each metric and the reason we have chosen this measure for Robot Soccer.
 
 ## Linking Project Specifications and Customer Needs ##
 
