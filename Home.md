@@ -3,7 +3,7 @@ This wiki is for organizing meeting notes, progress reports, project control doc
 
 ## Quick navigation
 
-| About RobotSoccer            | Project & Team Pages            | Setup Guide          | Technical Documentation   |
+| About<br> Robot Soccer       | Project & Team Pages            | Setup Guide          | Technical Documentation   |
 |------------------------------|---------------------------------|----------------------|---------------------------|
 | [[/images/help.png]]         | [[/images/users.png]]           | [[/images/tools.png]]| [[/images/database.png]]  |
 | [[Functional Specification]] | [[Project Plan & Schedule]]     | Coming soon...       | Coming soon...            |
