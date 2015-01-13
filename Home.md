@@ -3,10 +3,10 @@ This wiki is for organizing meeting notes, progress reports, project control doc
 
 ## Quick navigation
 
-| About RobotSoccer             | Project & Community              | Setup Guide          | Technical Documentation                  |
-|----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[Functional Specification|Functional Specification]] |       |   |  |
+| About RobotSoccer            | Project & Community             | Setup Guide          | Technical Documentation   |
+|------------------------------|---------------------------------|----------------------|---------------------------|
+| [[/images/help.png]]         | [[/images/users.png]]           | [[/images/tools.png]]| [[/images/database.png]]  |
+| [[Functional Specification]] |                                 |                      |                           |
 | Introducing RobotSoccer - why we built it and what it does | About the project and how to contribute | A step-by-step guide to running RobotSoccer | Detailed technical documentation RobotSoccer |
 
 ## Questions or need help?
