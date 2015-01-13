@@ -3,11 +3,10 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ---
 ## 13 January 2014 ##
-make the body of facts. 
-
-merge individual modifications on to the github master branch.
-
-start working on FSD on the website Wiki.
+Meeting today was primarily to work on simulation and Wiki pages.
+* [✓] write the body of facts. 
+* [✓] merge individual modifications into the github master branch.
+* [✓] start working on [[FSD|Functional Specification]] on the website Wiki.
 
 ## 8 January 2014 ##
 This initial meeting was used to discuss roles, and organize our team. Luke will manage the GitHub pages, and Ammon will manage the [Trello Page](https://trello.com/b/nw9WNrz2/robot-soccer). We also began preparing for the simulink competition.
