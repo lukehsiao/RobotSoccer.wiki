@@ -9,10 +9,36 @@ This document defines the features and specifications of our soccer-playing robo
 
 Robot Soccer is an international phenomenon, with elite teams from all over the world gather to pit technique, strategy, and brawn against each other to earn victory on the soccer field. There are currently two international organizations that regulate robot soccer competitions: The [Federation of International Robot-soccer Association](http://en.wikipedia.org/wiki/Federation_of_International_Robot-soccer_Association) (FIRA) and [RoboCup](http://en.wikipedia.org/wiki/RoboCup). Both of these organizations were founded in 1997 and have continued to gain international popularity.
 
-### Product Description ###
+Brigham Young University also hosts a robot soccer competition. Our robot soccer project is designed to be a dominant and competitive team in our BYU competition.
 
+### Product Description ###
+Robot soccer requires true system-level design. Our team must integrate a wireless communication system, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Second, the overall project is much too ambitious for a single student, so teamwork is essential.
+
+The overall layout of the project is shown inf Figure TODO below.
+
+The robots will be competing 2 vs. 2 on small, walled soccer field. An overhead camera will provide images to each team to allow algorithms to compute the location and orientation of the four robots and the ball. This information will then be streamed via wireless communication to the individual robots, who posess the artificial intelligence to analyze the data and make a competitive play.
+
+Our project is to design the robot system, as well as the image processing software. These robots will be completely autonomous and will require no human interaction after being activated and placed on the playing field. The scope of our project will involve mechanical design, computer vision, motion control systems, artificial intelligence, and system architecture. Most importantly, all of these systems will work seamlessly together while following the pre-programmed game rules.
 
 ## Project Requirements ##
+
+The primary requirements come directly from the rules of the BYU robot soccer competition.
+
+**Game Rules:**
+  * Robots must fit within a cylinder of 8-inch diameter and 10-inch height
+  * The ball is a standard golf ball, the color will be determined by majority vote.
+  * The playing field is 5 feet wide by 10 feet long. The sides of the field are angled so that a ball cannot get stuck against the sides or corners.
+  * Goals will be 2 feet wide.
+  * Robots must be designed in a way that will not damage other robots, the playing field, or human spectators.
+      * Kickers are not allowed to shoot the ball hard enough to damage other players.
+      * Robots must avoid collisions.
+      * Any contact with a defender while in the defense area will be a violation
+      * Outside the defense area, contact that noticeably changes a player's orientation, position, or motion will be a violation.
+  * We will not observe the traditional offsides rule.
+  * Robots cannot drop parts on the field
+  * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
+
+
 
 ## Product Specifications ##
 
