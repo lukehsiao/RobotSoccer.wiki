@@ -15,7 +15,7 @@ The overall layout of the project is shown in the figure below.
 
 [[/images/block-diagram.jpg]]
 
-The robots will be competing 2 vs. 2 on small, walled soccer field. An overhead camera will provide images to each team to allow algorithms to compute the location and orientation of the four robots and the ball. This information will then be streamed via wireless communication to the individual robots, who posess the artificial intelligence to analyze the data and make a competitive play.
+The robots will be competing 2 vs. 2 on small, walled soccer field. An overhead camera will provide images to each team's base computer to allow algorithms to compute the location and orientation of the four robots and the ball. This information will then be streamed via wireless communication to the individual robots, who posess the artificial intelligence to analyze the data and make a competitive play.
 
 Our project is to design the robot system, as well as the image processing software. These robots will be completely autonomous and will require no human interaction after being activated and placed on the playing field. The scope of our project will involve mechanical design, computer vision, motion control systems, artificial intelligence, and system architecture. Most importantly, all of these systems will work seamlessly together while following the pre-programmed game rules.
 
