@@ -40,7 +40,8 @@ One set of requirements come directly from the rules of the BYU robot soccer com
   * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
 
 #### Point Evaluation of Customer Needs ####
-The table below specifies our customers requirements. We have ranked them by priority.
+The table below specifies our customers requirements. We have ranked them by priority.  
+
 | Req. # | Customer Statement                              | Priority |
 |:------:|:-----------------------------------------------:|:--------:|
 |   1    | todo                                            |     1    |
