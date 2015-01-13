@@ -7,6 +7,8 @@ make the body of facts.
 
 merge individual modifications on to the github master branch.
 
+start working on FSD on the website Wiki.
+
 ## 8 January 2014 ##
 This initial meeting was used to discuss roles, and organize our team. Luke will manage the GitHub pages, and Ammon will manage the [Trello Page](https://trello.com/b/nw9WNrz2/robot-soccer). We also began preparing for the simulink competition.
 * [✓] Team Name: **Vektor Krum**
