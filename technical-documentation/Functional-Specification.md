@@ -14,7 +14,7 @@ Brigham Young University also hosts a robot soccer competition. Our robot soccer
 #### Product Description ####
 Robot soccer requires true system-level design. Our team must integrate a wireless communication system, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Second, the overall project is much too ambitious for a single student, so teamwork is essential.
 
-The overall layout of the project is shown inf Figure TODO below.
+The overall layout of the project is shown in the figure below.
 
 The robots will be competing 2 vs. 2 on small, walled soccer field. An overhead camera will provide images to each team to allow algorithms to compute the location and orientation of the four robots and the ball. This information will then be streamed via wireless communication to the individual robots, who posess the artificial intelligence to analyze the data and make a competitive play.
 
@@ -22,12 +22,9 @@ Our project is to design the robot system, as well as the image processing softw
 
 ## Project Requirements ##
 
-#### Point Evaluation of Customer Needs ####
-
-
 One set of requirements come directly from the rules of the BYU robot soccer competition.
 
-**Game Rules:**
+####Game Rules:####
   * Robots must fit within a cylinder of 8-inch diameter and 10-inch height
   * The ball is a standard golf ball, the color will be determined by majority vote.
   * The playing field is 5 feet wide by 10 feet long. The sides of the field are angled so that a ball cannot get stuck against the sides or corners.
@@ -40,6 +37,17 @@ One set of requirements come directly from the rules of the BYU robot soccer com
   * We will not observe the traditional offsides rule.
   * Robots cannot drop parts on the field
   * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
+
+
+In addition to the game rules themselves, our customers have stated requirements. Their statements are summarized in the table below.
+
+#### Point Evaluation of Customer Needs ####
+| Req. # | Customer Statement                              | Priority |
+|:------:|:-----------------------------------------------:|:--------:|
+|   1    | todo                                            |     1    |
+|   2    | todo                                            |     2    |
+|   3    | todo                                            |     3    |
+
 
 
 
