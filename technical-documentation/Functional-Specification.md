@@ -24,6 +24,9 @@ Our project will need to meet requirements specified by both the BYU robot socce
 
 Our product cannot compromise in meeting game rules. Consequently, meeting all of the rule contraints are top priority. We then analyzed the customer requirements and prioritized them based on their importance to the success of the project.
 
+## Mission Statement ##
+Our mission is to create a fully autonomous robot that through superior hardware and software design is capable of playing within specified game rules and outperforming the competition.
+
 ####Game Rules####
 One set of requirements come directly from the rules of the BYU robot soccer competition:  
   * Robots must fit within a cylinder of 8-inch diameter and 10-inch height
@@ -42,15 +45,16 @@ One set of requirements come directly from the rules of the BYU robot soccer com
 #### Point Evaluation of Customer Needs ####
 The table below specifies our customers requirements. We have ranked them by priority.  
 
-| Req. # | Customer Statement                              | Priority |
-|:------:|:-----------------------------------------------:|:--------:|
-|   1    | todo                                            |     1    |
-|   2    | todo                                            |     2    |
-|   3    | todo                                            |     3    |
+| Req. # | Customer Statement                                 | Priority |
+|:------:|:--------------------------------------------------:|:--------:|
+|   1    | Follow the rules of the game                       |     1    |
+|   2    | Score multiple goals                               |     2    |
+|   3    | Maximize possession and control of the ball        |     3    |
+|   4    | Execute plays that are innovative and entertaining |     4    |
 
 
 ## Product Specifications ##
-Measurable engineering characteristics and target values are critical for our design. This section outlines both the metrics we will use along with
+Measurable engineering characteristics and target values are critical for our design. This section outlines both the metrics we will use along with ideal and actual results.
 
 #### Metrics ####
 | Metric # | Req. # | Metric                                  | Ideal | Max/Min |
@@ -64,4 +68,34 @@ Here, we list a description of each metric and the reason we have chosen this me
 
 ## Linking Project Specifications and Customer Needs ##
 
-## Summary ##
+#### Development Schedule ####
+January 7:  
+Obtain all electronics and parts from the Shop
+Obtain motors, motor drivers, and control boards from the Shop
+Obtain cameras from the Shop
+Obtain simulator from the website and make sure you can run it
+
+January 14:
+Preliminary design of body. Cut body parts.
+Motors can spin at user specified rate.
+Ability to capture images and perform color segmentation
+Implement one offensive and one defensive strategy on simulator
+
+January 21:
+One robot assembled and parts connected
+Robot can spin in place
+Ability to detect LEDs on robots from range.
+Successfully compete in simulator competition using several different offensive and defensive strategies
+
+January 28:
+Vision jersey developed and assembled
+Robot moves at commanded linear speed v, and angular rate omega
+Four cameras in place and communicating via ROS architecture
+First thin thread - Obtain state estimates from vision process communicate to robots, robots spin in response
+
+February 4:
+Successfully complete skills competition
+Find current position and orientation of robots on field, as well as position of ball. Assume everything is static
+System architecture ready for skills competition
+
+#### Summary ####
