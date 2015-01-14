@@ -24,7 +24,7 @@ Our project will need to meet requirements specified by both the BYU robot socce
 
 Our product cannot compromise in meeting game rules. Consequently, meeting all of the rule contraints are top priority. We then analyzed the customer requirements and prioritized them based on their importance to the success of the project.
 
-## Mission Statement ##
+#### Mission Statement ####
 Our mission is to create a fully autonomous robot that through superior hardware and software design is capable of playing within specified game rules and outperforming the competition.
 
 ####Game Rules####
@@ -68,7 +68,7 @@ Here, we list a description of each metric and the reason we have chosen this me
 
 ## Linking Project Specifications and Customer Needs ##
 
-#### Development Schedule ####
+## Development Schedule ##
 January 7:  
 Obtain all electronics and parts from the Shop
 Obtain motors, motor drivers, and control boards from the Shop
@@ -98,4 +98,4 @@ Successfully complete skills competition
 Find current position and orientation of robots on field, as well as position of ball. Assume everything is static
 System architecture ready for skills competition
 
-#### Summary ####
+## Summary ##
