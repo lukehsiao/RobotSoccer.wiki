@@ -1,4 +1,4 @@
-# January 15th, 2015 - Customer Needs Process Table
+### January 15th, 2015 - Customer Needs Process Table
 * Who is the customer or a user?  
 Researchers in Electrical Engineering and Computer Science.
 * What information do you need to help identify the critical design features of your project?
@@ -23,9 +23,9 @@ Researchers in Electrical Engineering and Computer Science.
     * Ease of incorporation
     * Frequency of customers mentioning those things.
 
-# Jan 13th, 2015 - Body of Facts
+### Jan 13th, 2015 - Body of Facts
 This is a list of facts and assumption that will direct our project design.
-## Facts:
+#### Facts:
 * We are to build a competitive autonomous robot.
 * We will have an overhead camera that will gather images of the entire playing field.
 * For the final competition we will have two robots on each team.
@@ -38,7 +38,7 @@ This is a list of facts and assumption that will direct our project design.
 * No glue, tape or other adhesive to control ball.
 * One robot cannot hold the ball.
 
-## Assumptions:
+#### Assumptions:
 * We are the best team because Vecktor Krum is the best quidditch player ever.
 * Assume that the overhead view consists of the complement of 4 cameras.
 * Assume we can take the ball off the ground.
