@@ -36,8 +36,10 @@ Researchers in Electrical Engineering and Computer Science.
 * Can you translate the user’s answers into product needs?
   1. "Nokia did a survey on their customers. Everyone said they wanted better cameras. They build a better camera phone, and no one wanted it" - Luna; "If I asked people what they wanted they would have said faster horses." - Henry Ford. But to answer this question we say users answers should be directly correlated to our product needs; however as innovative engineers we ought to be able to take their answers and incoporate it into an even better product.
 * How would you set a priority on the needs that are identified?
-  1. By grouping customer needs and voting on them based on the following resources.
-  1. By resource:
+  1. By grouping customer needs.
+  1. Making super groups.
+  1. Establishing relative importance based on the goals of the product.
+  1. Voting on them based on the following resources.
     * Time
     * Money
     * Ease of incoporation
