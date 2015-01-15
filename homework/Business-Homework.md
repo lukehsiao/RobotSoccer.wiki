@@ -1,4 +1,4 @@
-# Jan 13th 2015 - Body of Facts
+# Jan 13th, 2015 - Body of Facts
 This is a list of facts and assumption that will direct our project design.
 ## Facts:
 * We are to build a competitive autonomous robot.
@@ -18,4 +18,27 @@ This is a list of facts and assumption that will direct our project design.
 * Assume that the overhead view consists of the complement of 4 cameras.
 * Assume we can take the ball off the ground.
 * Assume all necessary parts will be provide or that we can easily procure them as necessary.
-* Assume that this won't work on the first try, be willing to dedicate time as needed.  
+* Assume that this won't work on the first try, be willing to dedicate time as needed.
+
+# January 15th, 2015 - Customer Needs Process Table
+* Who is the customer or a user?  
+Researchers in Electrical Engineering and Computer Science.
+* What information do you need to help identify the critical design features of your project?
+  1. Customers needs.
+  1. Rules for the game.
+  1. Information about our competition, other researchers.
+* What questions would you ask to get the information you need?
+  1. How much money do you have avaliable for this project?
+  1. When do we need to deliver the product?
+  1. What are the constraints that guide the design of the robot?
+  1. What design features are a must, and what design features are nice to have?
+  1. What existing features do they already have?
+* Can you translate the user’s answers into product needs?
+  1. "Nokia did a survey on their customers. Everyone said they wanted better cameras. They build a better camera phone, and no one wanted it" - Luna; "If I asked people what they wanted they would have said faster horses." - Henry Ford. But to answer this question we say users answers should be directly correlated to our product needs; however as innovative engineers we ought to be able to take their answers and incoporate it into an even better product.
+* How would you set a priority on the needs that are identified?
+  1. By grouping customer needs and voting on them based on the following resources.
+  1. By resource:
+    * Time
+    * Money
+    * Ease of incoporation
+    * Frequency of customers mentioning those things.
