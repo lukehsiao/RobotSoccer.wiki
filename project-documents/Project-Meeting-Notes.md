@@ -13,7 +13,7 @@ To Do:
 * [ ] Andrew: Assemble the robot layers
 * [ ] Ammon: Fine-tune simulator and investigate ROS
 * [ ] Luke: Create sample OpenCV programs
-* [ ] Luke: Complete preliminary FSD (then email Andrew)
+* [x] Luke: Complete preliminary FSD (then email Andrew)
 * [ ] Luna: Work on getting motors to spin.
 
 
