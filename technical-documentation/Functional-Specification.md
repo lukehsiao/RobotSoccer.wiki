@@ -43,23 +43,25 @@ One set of requirements come directly from the rules of the BYU robot soccer com
   * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
 
 #### Point Evaluation of Customer Needs ####
-The table below specifies our customers requirements. We have ranked them by priority.  
+The table below specifies our customers requirements. We have ranked them by priority. 
+
+Priority: 1 = Very High, 2 = High, 3 = Moderate, 4 = Low
 
 | Req. # | Customer Statement                                     |  Interpreted Need                                                               | Priority |
 |:------:|:------------------------------------------------------:|:-------------------------------------------------------------------------------:|:--------:|
 |   1    | Follow the rules of the game                           | Robot's AI must abide the BYU competition rules.                                |     1    |
-|   2    | Win the game                                           | Robot must be competitive and be able to score on the opposing team.            |     5    |
-|   3    | Be able to kick into the goal from any field position  | Robot must be able to find goal and kick with enough strength to reach the goal.|     11   |
-|   4    | Batteries last the whole match                         | Robot should be power efficient to maximize battery life.                       |     2    |
-|   5    | Robots work together as a team                         | Robots should be aware of each other and use coordinated 2-robot tactics.       |     4    |
-|   6    | Robots can block shots from going in goal              | Robots can maneuver between ball and goal from any arbitrary position.          |     3    |
-|   7    | Robots are agile and move quickly                      | Robots can move in any direction, change direction quickly, and have high speed.|     10   |
-|   8    | Robots are robust                                      | Robots can survive being hit by ball or other robots without issues.            |     12   |
-|   9    | Robots look cool                                       | Robots appearence well designed and constructed with precision.                 |     13   |
-|   10   | Robots are not expensive                               | Robots use commercially available, low-cost components.                         |     9    |
-|   11   | Robots have an easy to use API                         | Software is well organized and clear documentation is available.                |     6    |
-|   12   | Easy to add and modify tactics                         | Software is extensible so tactics can be added/modified without breaking it.    |     7    |
-|   13   | High cross compatibility with common protocols         | Common communication standards and software are used (e.g., WiFi, Linux, C++)   |     8    |
+|   2    | Win the game                                           | Robot must be competitive and be able to score on the opposing team.            |     1    |
+|   3    | Be able to kick into the goal from any field position  | Robot must be able to find goal and kick with enough strength to reach the goal.|     3    |
+|   4    | Batteries last the whole match                         | Robot should be power efficient to maximize battery life.                       |     1    |
+|   5    | Robots work together as a team                         | Robots should be aware of each other and use coordinated 2-robot tactics.       |     2    |
+|   6    | Robots can block shots from going in goal              | Robots can maneuver between ball and goal from any arbitrary position.          |     1    |
+|   7    | Robots are agile and move quickly                      | Robots can move in any direction, change direction quickly, and have high speed.|     3    |
+|   8    | Robots are robust                                      | Robots can survive being hit by ball or other robots without issues.            |     3    |
+|   9    | Robots look cool                                       | Robots appearence well designed and constructed with precision.                 |     4    |
+|   10   | Robots are not expensive                               | Robots use commercially available, low-cost components.                         |     3    |
+|   11   | Robots have an easy to use API                         | Software is well organized and clear documentation is available.                |     2    |
+|   12   | Easy to add and modify tactics                         | Software is extensible so tactics can be added/modified without breaking it.    |     2    |
+|   13   | High cross compatibility with common protocols         | Common communication standards and software are used (e.g., WiFi, Linux, C++)   |     4    |
 
 
 ## Product Specifications ##
