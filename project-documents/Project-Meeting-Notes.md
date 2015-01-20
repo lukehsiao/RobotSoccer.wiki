@@ -5,7 +5,7 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ## 20 January 2014 ##
 In the meeting today we watched a simulation test we did with another team and reflected on the results. Talked about what kinds of the kicker/solenoid we will use.
-* [x] Complete Preliminary Functional specifications.
+* [x] Complete [[Preliminary Functional specifications|Functional Specification]].
 * [x] Decided to move on to working on the hardware.
 * [x] Make a tab to keep track of the spendings.
 
