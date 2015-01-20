@@ -2,6 +2,20 @@
 This page contains minutes for all the team's project meetings, organized by date.  
 
 ---
+
+## 20 January 2014 ##
+In the meeting today we watched a simulation test we did with another team and reflected on the results. Talked about what kinds of the kicker/solenoid we will use.
+* [✓] Complete Preliminary Functional specifications.
+* [✓] Decided to move on to working on the hardware.
+* [✓] Make a tab to keep track of the spendings.
+
+To Do:
+* [ ] Andrew: Assemble the robot layers
+* [ ] Ammon: Fine-tune simulator and investigate ROS
+* [ ] Luke: Create sample OpenCV programs and complete preliminary FSD (then email Andrew)
+* [ ] Luna: Work on getting motors to spin.
+
+
 ## 15 January 2014 ##
 Meeting today was used to work on "Team Discussion Assignment" as well as the simulation in preparation for next week's competition.
 * [✓] Complete Team Discussion Assignment.
