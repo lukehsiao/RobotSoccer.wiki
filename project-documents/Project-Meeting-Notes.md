@@ -5,9 +5,9 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ## 20 January 2014 ##
 In the meeting today we watched a simulation test we did with another team and reflected on the results. Talked about what kinds of the kicker/solenoid we will use.
-* [✓] Complete Preliminary Functional specifications.
-* [✓] Decided to move on to working on the hardware.
-* [✓] Make a tab to keep track of the spendings.
+* [x] Complete Preliminary Functional specifications.
+* [x] Decided to move on to working on the hardware.
+* [x] Make a tab to keep track of the spendings.
 
 To Do:
 * [ ] Andrew: Assemble the robot layers
@@ -19,23 +19,23 @@ To Do:
 
 ## 15 January 2014 ##
 Meeting today was used to work on "Team Discussion Assignment" as well as the simulation in preparation for next week's competition.
-* [✓] Complete Team Discussion Assignment.
+* [x] Complete Team Discussion Assignment.
 
 
 
 ## 13 January 2014 ##
 Meeting today was primarily to work on simulation and Wiki pages.
-* [✓] Write the body of facts. 
-* [✓] Merge individual modifications into the github master branch.
-* [✓] Start working on [[FSD|Functional Specification]] on the website Wiki.
+* [x] Write the body of facts. 
+* [x] Merge individual modifications into the github master branch.
+* [x] Start working on [[FSD|Functional Specification]] on the website Wiki.
 
 ## 8 January 2014 ##
 This initial meeting was used to discuss roles, and organize our team. Luke will manage the GitHub pages, and Ammon will manage the [Trello Page](https://trello.com/b/nw9WNrz2/robot-soccer). We also began preparing for the simulink competition.
-* [✓] Team Name: **Vektor Krum**
-* [✓] Weekly team meetings: **Tuesday 1pm, Thursday 10am**
-* [✓] Team Leader: Andrew Keller
-* [✓] Finished Business Lecture's "Team Assignment Sheet"
-* [✓] Began working on simulation. Added defensive skill.
+* [x] Team Name: **Vektor Krum**
+* [x] Weekly team meetings: **Tuesday 1pm, Thursday 10am**
+* [x] Team Leader: Andrew Keller
+* [x] Finished Business Lecture's "Team Assignment Sheet"
+* [x] Began working on simulation. Added defensive skill.
 
 
 
