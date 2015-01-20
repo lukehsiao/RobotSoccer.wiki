@@ -86,9 +86,10 @@ Measurable engineering characteristics and target values are critical for our de
 |    11    | 16,7     | Maximum distance from ball to dribbler while moving at top speed          | <2    | <5      | cm          |
 |    12    | 8        | Minimum force that sides and top surface of robot can withstand uninjured | >8    | >5      | newtons     |
 |    13    | 3        | Percentage of goals when shot from random location by stationary robot    | 100   | >80     | percent     |
-|    14    | 9        |                                                                           |       |         |             |
+|    14    | 9        | Minimum acceleration in any direction                                     | >30   | >15     | cm/s<sup>2</sup> |
 |    15    | 1        |                                                                           |       |         |             |
-|    16    | 13       |                                                                           |       |         |             |
+|    16    | 9        |                                                                           |       |         |             |
+|    17    | 13       |                                                                           |       |         |             |
 
 #### Analysis ####
 Here, we list a description of each metric and the reason we have chosen this measure for Robot Soccer.
