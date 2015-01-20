@@ -49,7 +49,7 @@ Priority: 1 = Very High, 2 = High, 3 = Moderate, 4 = Low
 
 | Req. # | Customer Statement                                     |  Interpreted Need                                                               | Priority |
 |:------:|:-------------------------------------------------------|:--------------------------------------------------------------------------------|:--------:|
-|   1    | <sub><sup>Follow the rules of the game </sub></sup>    | Robot's AI must abide the BYU competition rules.                                |     1    |
+|   1    | <sub>Follow the rules of the game </sub>               | Robot's AI must abide the BYU competition rules.                                |     1    |
 |   2    | Win the game                                           | Robot must be competitive and be able to score on the opposing team.            |     1    |
 |   3    | Be able to kick into the goal from any field position  | Robot must be able to find goal and kick with enough strength to reach the goal.|     3    |
 |   4    | Batteries last the whole match                         | Robot should be power efficient to maximize battery life.                       |     1    |
