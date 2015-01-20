@@ -45,13 +45,28 @@ One set of requirements come directly from the rules of the BYU robot soccer com
 #### Point Evaluation of Customer Needs ####
 The table below specifies our customers requirements. We have ranked them by priority.  
 
-| Req. # | Customer Statement                                 | Priority |
-|:------:|:--------------------------------------------------:|:--------:|
-|   1    | Follow the rules of the game                       |     1    |
-|   2    | Score multiple goals                               |     2    |
-|   3    | Maximize possession and control of the ball        |     3    |
-|   4    | Execute plays that are innovative and entertaining |     4    |
+| Req. # | Customer Statement                                 |  Interpreted Need  | Priority |
+|:------:|:--------------------------------------------------:|:------------------:|:--------:|
+|   1    | Follow the rules of the game                       |                    |     1    |
+|   2    | Score multiple goals                               |                    |     2    |
+|   3    | Maximize possession and control of the ball        |                    |     3    |
+|   4    | Execute plays that are innovative and entertaining |                    |     4    |
+|   5    | Win the game                                       | Robot must be able to score more goals than opponent. |     4    |
 
+Customer Statements:
+1. Follow rules of the game
+2. Win the game
+3. Be able to kick into the goal from any position on the field
+4. Batteries last the whole match
+5. Robots work together.
+6. Robots can block shots.
+7. Robots are agile and move quickly.
+8. Robots are robust (don't break if hit by robots/ball)
+9. Robots look cool.
+10. Robots are not expensive.
+11. Easy to use API.
+12. Easy to add and modify tactics.
+13. Cross-compatibility. 
 
 ## Product Specifications ##
 Measurable engineering characteristics and target values are critical for our design. This section outlines both the metrics we will use along with ideal and actual results.
