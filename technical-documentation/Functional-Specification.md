@@ -48,7 +48,7 @@ The table below specifies our customers requirements. We have ranked them by pri
 Priority: 1 = Very High, 2 = High, 3 = Moderate, 4 = Low
 
 | Req. # | Customer Statement                                     |  Interpreted Need                                                               | Priority |
-|:------:|:------------------------------------------------------:|:-------------------------------------------------------------------------------:|:--------:|
+|:------:|:-------------------------------------------------------|:--------------------------------------------------------------------------------|:--------:|
 |   1    | Follow the rules of the game                           | Robot's AI must abide the BYU competition rules.                                |     1    |
 |   2    | Win the game                                           | Robot must be competitive and be able to score on the opposing team.            |     1    |
 |   3    | Be able to kick into the goal from any field position  | Robot must be able to find goal and kick with enough strength to reach the goal.|     3    |
@@ -62,17 +62,32 @@ Priority: 1 = Very High, 2 = High, 3 = Moderate, 4 = Low
 |   11   | Robots have an easy to use API                         | Software is well organized and clear documentation is available.                |     2    |
 |   12   | Easy to add and modify tactics                         | Software is extensible so tactics can be added/modified without breaking it.    |     2    |
 |   13   | High cross compatibility with common protocols         | Common communication standards and software are used (e.g., WiFi, Linux, C++)   |     4    |
+|   14   | The system is simple                                   | Software has a minimal amount of code and the robot has minimal components.     |     2    |
+|   15   | Vision algorithms are accurate and fast                | Computer vision software can precisely and accurate location robots and ball.   |     1    |
+|   16   | Robots can dribble the ball                            | Robot must maintain control of the ball when maneuvering.                       |     1    |
 
 
 ## Product Specifications ##
 Measurable engineering characteristics and target values are critical for our design. This section outlines both the metrics we will use along with ideal and actual results.
 
 #### Metrics ####
-| Metric # | Req. # | Metric                                  | Ideal | Max/Min |
-|:--------:|:------:|:---------------------------------------:|:-----:|:-------:|
-|          |        |                                         |       |         |
-|          |        |                                         |       |         |
-|          |        |                                         |       |         |
+| Metric # | Req. #   | Metric                                                                    | Ideal | Margin  |  Units      |
+|:--------:|:---------|:--------------------------------------------------------------------------|:-----:|:-------:|:-----------:|
+|    1     | 2,6      | Goals scored minus conceded goals                                         | >2    | >0      | goals       |
+|    2     | 6        | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | percent     |
+|    3     | 15,6     | Maximum difference between calculated ball position and actual position   | <1    | <3      | cm          |
+|    4     | 5,3,15   | Maximum difference between calculated robot position and actual position  | <1    | <3      | cm          |
+|    5     | 10       | Maximum total cost of all components of both robots                       | <25   | <50     | USD         |
+|    6     | 14       | Maximum number of physical components in each robot                       | <10   | <15     | components  |
+|    7     | 7,6      | Maximum speed of robot in one direction                                   | >200  | >100    | cm/s        |
+|    8     | 14,11,12 | Number of lines of code (total)                                           | 2000  | <3500   | lines       |
+|    9     | 7,4      | Maximum weight of a single robot                                          | <5    | <8      | kg          |
+|    10    | 4        | Mimimum battery life while robot spins in place                           | >60   | >30     | minutes     |
+|    11    | 16,7     | Maximum distance from ball to dribbler while moving at top speed          | <2    | <5      | cm          |
+|    12    | 8        | Minimum force that sides and top surface of robot can withstand uninjured | >8    | >5      | newtons     |
+|    13    | 3        | Percentage of goals when shot from random location by stationary robot    | 100   | >80     | percent     |
+|    14    |          |                                                                           |       |         |             |
+|    15    |          |                                                                           |       |         |             |
 
 #### Analysis ####
 Here, we list a description of each metric and the reason we have chosen this measure for Robot Soccer.
