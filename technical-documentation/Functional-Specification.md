@@ -45,28 +45,22 @@ One set of requirements come directly from the rules of the BYU robot soccer com
 #### Point Evaluation of Customer Needs ####
 The table below specifies our customers requirements. We have ranked them by priority.  
 
-| Req. # | Customer Statement                                 |  Interpreted Need  | Priority |
-|:------:|:--------------------------------------------------:|:------------------:|:--------:|
-|   1    | Follow the rules of the game                       |                    |     1    |
-|   2    | Score multiple goals                               |                    |     2    |
-|   3    | Maximize possession and control of the ball        |                    |     3    |
-|   4    | Execute plays that are innovative and entertaining |                    |     4    |
-|   5    | Win the game                                       | Robot must be able to score more goals than opponent. |     4    |
+| Req. # | Customer Statement                                     |  Interpreted Need                                                               | Priority |
+|:------:|:------------------------------------------------------:|:-------------------------------------------------------------------------------:|:--------:|
+|   1    | Follow the rules of the game                           | Robot's AI must abide the BYU competition rules.                                |     1    |
+|   2    | Win the game                                           | Robot must be competitive and be able to score on the opposing team.            |     5    |
+|   3    | Be able to kick into the goal from any field position  | Robot must be able to find goal and kick with enough strength to reach the goal.|     11   |
+|   4    | Batteries last the whole match                         | Robot should be power efficient to maximize battery life.                       |     2    |
+|   5    | Robots work together as a team                         | Robots should be aware of each other and use coordinated 2-robot tactics.       |     4    |
+|   6    | Robots can block shots from going in goal              | Robots can maneuver between ball and goal from any arbitrary position.          |     3    |
+|   7    | Robots are agile and move quickly                      | Robots can move in any direction, change direction quickly, and have high speed.|     10   |
+|   8    | Robots are robust                                      | Robots can survive being hit by ball or other robots without issues.            |     12   |
+|   9    | Robots look cool                                       | Robots appearence well designed and constructed with precision.                 |     13   |
+|   10   | Robots are not expensive                               | Robots use commercially available, low-cost components.                         |     9    |
+|   11   | Robots have an easy to use API                         | Software is well organized and clear documentation is available.                |     6    |
+|   12   | Easy to add and modify tactics                         | Software is extensible so tactics can be added/modified without breaking it.    |     7    |
+|   13   | High cross compatibility with common protocols         | Common communication standards and software are used (e.g., WiFi, Linux, C++)   |     8    |
 
-Customer Statements:
-1. Follow rules of the game
-2. Win the game
-3. Be able to kick into the goal from any position on the field
-4. Batteries last the whole match
-5. Robots work together.
-6. Robots can block shots.
-7. Robots are agile and move quickly.
-8. Robots are robust (don't break if hit by robots/ball)
-9. Robots look cool.
-10. Robots are not expensive.
-11. Easy to use API.
-12. Easy to add and modify tactics.
-13. Cross-compatibility. 
 
 ## Product Specifications ##
 Measurable engineering characteristics and target values are critical for our design. This section outlines both the metrics we will use along with ideal and actual results.
