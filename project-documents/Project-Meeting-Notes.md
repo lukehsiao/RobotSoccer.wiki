@@ -12,7 +12,8 @@ In the meeting today we watched a simulation test we did with another team and r
 To Do:
 * [ ] Andrew: Assemble the robot layers
 * [ ] Ammon: Fine-tune simulator and investigate ROS
-* [ ] Luke: Create sample OpenCV programs and complete preliminary FSD (then email Andrew)
+* [ ] Luke: Create sample OpenCV programs
+* [ ] Luke: Complete preliminary FSD (then email Andrew)
 * [ ] Luna: Work on getting motors to spin.
 
 
