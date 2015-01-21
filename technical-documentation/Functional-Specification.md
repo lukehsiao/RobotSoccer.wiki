@@ -57,7 +57,7 @@ Priority: 1 = Very High, 2 = High, 3 = Moderate, 4 = Low
 |   6    | Robots can block shots from going in goal              | Robots can maneuver between ball and goal from any arbitrary position.          |     1    |
 |   7    | Robots are agile and move quickly                      | Robots can move in any direction, change direction quickly, and have high speed.|     3    |
 |   8    | Robots are robust                                      | Robots can survive being hit by ball or other robots without issues.            |     3    |
-|   9    | Robots look cool                                       | Robots appearence well designed and constructed with precision.                 |     4    |
+|   9    | Robots look cool                                       | Robots appearance well designed and constructed with precision.                 |     4    |
 |   10   | Robots are not expensive                               | Robots use commercially available, low-cost components.                         |     3    |
 |   11   | Robots have an easy to use API                         | Software is well organized and clear documentation is available.                |     2    |
 |   12   | Easy to add and modify tactics                         | Software is extensible so tactics can be added/modified without breaking it.    |     2    |
@@ -82,14 +82,14 @@ Measurable engineering characteristics and target values are critical for our de
 |    7     | 7,6      | Maximum speed of robot in one direction                                   | >200  | >100    | cm/s            |
 |    8     | 14,11,12 | Number of lines of code (total)                                           | 2000  | <3500   | lines           |
 |    9     | 7,4      | Maximum weight of a single robot                                          | <5    | <8      | kg              |
-|    10    | 4        | Mimimum battery life while robot spins in place                           | >60   | >30     | minutes         |
+|    10    | 4        | Minimum battery life while robot spins in place                           | >60   | >30     | minutes         |
 |    11    | 16,7     | Maximum distance from ball to dribbler while moving at top speed          | <2    | <5      | cm              |
 |    12    | 8        | Minimum force that sides and top surface of robot can withstand uninjured | >8    | >5      | newtons         |
 |    13    | 3        | Percentage of goals when shot from random location by stationary robot    | 100   | >80     | percent         |
 |    14    | 7        | Minimum acceleration in any direction                                     | >30   | >15     | cm/s<sup>2</sup>|
-|    15    | 1        |                                                                           |       |         |                 |
-|    16    | 9        |                                                                           |       |         |                 |
-|    17    | 13       |                                                                           |       |         |                 |
+|    15    | 1        | Compliance to the rules                                                   | 100   | 0        | percent         |
+|    16    | 9        | Beta customer ratings on product aesthetics                               | 7     | ±1        | scale from 1 to 10  |
+|    17    | 13       | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 0        | percent         |
 
 #### Analysis ####
 Here, we list a description of each metric and the reason we have chosen this measure for Robot Soccer.
