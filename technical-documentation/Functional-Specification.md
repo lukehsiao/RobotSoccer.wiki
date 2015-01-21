@@ -88,7 +88,7 @@ Measurable engineering characteristics and target values are critical for our de
 |    13    | 3        | Percentage of goals when shot from random location by stationary robot    | 100   | >80     | percent         |
 |    14    | 7        | Minimum acceleration in any direction                                     | >30   | >15     | cm/s<sup>2</sup>|
 |    15    | 1        | Compliance to the rules                                                   | 100   | 0        | percent         |
-|    16    | 9        | Beta customer ratings on product aesthetics                               | 7     | ±1        | scale from 1 to 10  |
+|    16    | 9        | Beta customer ratings on product aesthetics                               | 7     | 1        | scale from 1 to 10  |
 |    17    | 13       | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 0        | percent         |
 
 #### Analysis ####
