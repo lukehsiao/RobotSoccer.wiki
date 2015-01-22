@@ -1,3 +1,19 @@
+### January 22nd, 2015 - Concept Generation
+There are several different subsystems in our Robot, and we have considered alternatives for many of them. These are listed below.
+
+Kicking Mechanism:  
+* Pneumatic Kicker
+   * Powerful and fast
+   * Won't drain battery
+   * Limited number of kicks
+   * Takes up more space
+* Solenoid
+   * Small
+   * Unlimited kicks (if we have enough power)
+   * Can produce kicks of variable strength (fast or slow)
+* 
+
+
 ### January 15th, 2015 - Customer Needs Process Table
 * Who is the customer or a user?  
 Researchers in Electrical Engineering and Computer Science.
