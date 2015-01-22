@@ -7,4 +7,5 @@
 * [Project Meeting Notes](https://github.com/RobotSoccerCollaboration/RobotSoccer/wiki/Project-Meeting-Notes)
 * [Future Work](https://github.com/RobotSoccerCollaboration/RobotSoccer/wiki/Future-Work)
 * [Business Homework](https://github.com/lukehsiao/RobotSoccer/wiki/Business-Homework)
+* [Expenses](https://github.com/lukehsiao/RobotSoccer/wiki/Expenses)
 
