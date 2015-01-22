@@ -33,7 +33,7 @@ To Do:
 * [x] Ammon: Fine-tune simulator and investigate ROS (**VICTORY!!!**)
 * [ ] Luke: Create sample OpenCV programs
 * [x] Luke: Complete preliminary FSD (then email Andrew)
-* [ ] Luna: Work on getting motors to spin.
+* [x] Luna: Work on getting motors to spin.
 
 
 ## 15 January 2014 ##
