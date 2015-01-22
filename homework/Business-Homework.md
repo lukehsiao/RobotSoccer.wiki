@@ -11,7 +11,10 @@ Kicking Mechanism:
    * Small
    * Unlimited kicks (if we have enough power)
    * Can produce kicks of variable strength (fast or slow)
-* 
+* Spring
+   * Complex mechanical parts
+   * Must be reloaded between each kick
+   * 
 
 
 ### January 15th, 2015 - Customer Needs Process Table
