@@ -19,6 +19,9 @@ To Do:
 * [ ] Luke: Finalize FSD and update webpage
 * [ ] Team: Create >5 Concepts to email to Doug Clifford.
 * [ ] Luke: Make a tab to keep track of the spendings.
+* [ ] Luna: Get all 3 motors working in coordination.
+* [ ] Ammon: Work on ROS. We want software to be able to communicate with the motors.
+* [ ] Andrew: Finish Robot Assembly and pass on to Luna for her development.
 
 ## 20 January 2014 ##
 In the meeting today we watched a simulation test we did with another team and reflected on the results. Talked about what kinds of the kicker/solenoid we will use.
