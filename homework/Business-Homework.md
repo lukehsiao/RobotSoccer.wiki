@@ -21,24 +21,24 @@ Robot Body:
 * Shapes
     * Hexagon
         * Already have some base CAD files that we can modify
-        * Aligns the 3 omnidirectional wheels correctly
+        * Aligns the 3 omni-directional wheels correctly
         * Smaller edge for kicker
     * 12-sided polygon
         * Maximizes allowable area
         * Wheels can still align correctly
         * Much smaller surface for kicker
 * Material
-    * Aluminium
+    * Aluminum
         * Strong and light
         * Very rigid, could be used for kicking.
         * Robust
         * Cannot easily use Laser-cutter to cut out, need to hand cut.
-    * Acryllic
+    * Acrylic
         * Cheap
         * Can be laser cut easily
         * Light
-        * Much more flexible than aluminium
-        * Flourescent colors or reflections may cause issues with computer vision.
+        * Much more flexible than aluminum
+        * Fluorescent colors or reflections may cause issues with computer vision.
 
 
 

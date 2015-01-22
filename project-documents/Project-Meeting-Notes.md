@@ -17,9 +17,9 @@ To Accomplish all the skills, we need these things to be working:
 To Do:
 * [ ] Luke: Work on OpenCV Programs
 * [ ] Luke: Finalize FSD and update webpage
-* [ ] Team: Create >5 Concepts to email to Doug Clifford.
+* [x] Team: Create >5 Concepts to email to Doug Clifford.
 * [ ] Luke: Make a tab to keep track of the spendings.
-* [ ] Luna: Get all 3 motors working in coordination.
+* [x] Luna: Get all 3 motors working in coordination.
 * [ ] Ammon: Work on ROS. We want software to be able to communicate with the motors.
 * [ ] Andrew: Finish Robot Assembly and pass on to Luna for her development.
 
@@ -33,7 +33,7 @@ To Do:
 * [x] Ammon: Fine-tune simulator and investigate ROS (**VICTORY!!!**)
 * [ ] Luke: Create sample OpenCV programs
 * [x] Luke: Complete preliminary FSD (then email Andrew)
-* [ ] Luna: Work on getting motors to spin.
+* [x] Luna: Work on getting motors to spin.
 
 
 ## 15 January 2014 ##
