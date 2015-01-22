@@ -3,17 +3,33 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ---
 
+## 22 January 2014 ##
+Today we worked on trying to fit in the parts of the robot into a single layer. We will need to polish and finalize our FSD for the 490 Business Class, and email >5 Concepts. Skill TOurnament is **4 February 2015** so we want to have all our skills polished by **31 January 2015**.  That is, we want everything assembled and tested on the actual field by the 31st! 
+
+Also, Clover Wu has joined our team from China!  Welcome Clover!
+
+To Accomplish all the skills, we need these things to be working:
+* [ ] Computer Vision: Be able to identify our robot, the center of the field, and the location of the goal.
+* [ ] Motion Control: Needs to be able to take software commands to spin and move to a direction.
+* [ ] System Architecture: Communication must work and basic software must be setup to allow us to send different commands (e.g., spin, move to center, move in a box.
+* [ ] Mechanics: Robot must be completely assembled and have the correct top colors to be recognized by computer vision.
+
+To Do:
+* [ ] Luke: Work on OpenCV Programs
+* [ ] Luke: Finalize FSD and update webpage
+* [ ] Team: Create >5 Concepts to email to Doug Clifford.
+* [ ] Luke: Make a tab to keep track of the spendings.
+
 ## 20 January 2014 ##
 In the meeting today we watched a simulation test we did with another team and reflected on the results. Talked about what kinds of the kicker/solenoid we will use.
 * [x] Complete [[Preliminary Functional specifications|Functional Specification]].
 * [x] Decided to move on to working on the hardware.
-* [x] Make a tab to keep track of the spendings.
 
 To Do:
-* [ ] Andrew: Assemble the robot layers
-* [ ] Ammon: Fine-tune simulator and investigate ROS
+* [x] Andrew: Assemble the robot layers
+* [x] Ammon: Fine-tune simulator and investigate ROS (**VICTORY!!!**)
 * [ ] Luke: Create sample OpenCV programs
-* [ ] Luke: Complete preliminary FSD (then email Andrew)
+* [x] Luke: Complete preliminary FSD (then email Andrew)
 * [ ] Luna: Work on getting motors to spin.
 
 
