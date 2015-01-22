@@ -1,5 +1,5 @@
 ### January 22nd, 2015 - Concept Generation
-There are several different subsystems in our Robot, and we have considered alternatives for many of them. These are listed below.
+There are several different subsystems in our Robot, and we have considered alternatives for many of them. Of few of these are listed below.
 
 Kicking Mechanism:  
 * Pneumatic Kicker
@@ -12,9 +12,34 @@ Kicking Mechanism:
    * Unlimited kicks (if we have enough power)
    * Can produce kicks of variable strength (fast or slow)
 * Spring
-   * Complex mechanical parts
+   * Complex mechanical parts (e.g. requires extra motor to compress)
    * Must be reloaded between each kick
-   * 
+   * Difficult to have varied power kicks
+   * Powerful kicks
+   
+Robot Body:
+* Shapes
+    * Hexagon
+        * Already have some base CAD files that we can modify
+        * Aligns the 3 omnidirectional wheels correctly
+        * Smaller edge for kicker
+    * 12-sided polygon
+        * Maximizes allowable area
+        * Wheels can still align correctly
+        * Much smaller surface for kicker
+* Material
+    * Aluminium
+        * Strong and light
+        * Very rigid, could be used for kicking.
+        * Robust
+        * Cannot easily use Laser-cutter to cut out, need to hand cut.
+    * Acryllic
+        * Cheap
+        * Can be laser cut easily
+        * Light
+        * Much more flexible than aluminium
+        * Flourescent colors or reflections may cause issues with computer vision.
+
 
 
 ### January 15th, 2015 - Customer Needs Process Table
