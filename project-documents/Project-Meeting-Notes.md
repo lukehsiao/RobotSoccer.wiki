@@ -18,7 +18,7 @@ To Do:
 * [ ] Luke: Work on OpenCV Programs
 * [ ] Luke: Finalize FSD and update webpage
 * [x] Team: Create >5 Concepts to email to Doug Clifford.
-* [ ] Luke: Make a tab to keep track of the spendings.
+* [X] Luke: Make a tab to keep track of the spendings. HERE:[[Expenses]]
 * [x] Luna: Get all 3 motors working in coordination.
 * [ ] Ammon: Work on ROS. We want software to be able to communicate with the motors.
 * [ ] Andrew: Finish Robot Assembly and pass on to Luna for her development.
