@@ -6,22 +6,22 @@ Team Contact information:
 * [Andrew Keller](https://github.com/andrewmkeller9) - Mechanical
 
 
-**Luke Hsiao (Vision)**
-801.900.5928
-luke.w.hsiao@gmail.com
+**Luke Hsiao (Vision)**  
+801.900.5928  
+luke.w.hsiao@gmail.com  
 
-**Andrew Keller (Mechanical)**
-801.864.1257
-andrewmkeller@gmail.com
+**Andrew Keller (Mechanical)**  
+801.864.1257  
+andrewmkeller@gmail.com  
 
-**Ammon Gruwell (Systems & AI)**
-210.288.6737
-gruwella@gmail.com
+**Ammon Gruwell (Systems & AI)**  
+210.288.6737  
+gruwella@gmail.com  
 
-**Luna Zhang (Motion Control)**
-808.389.4367
-lunazhang93@gmail.com
+**Luna Zhang (Motion Control)**  
+808.389.4367  
+lunazhang93@gmail.com  
 
-**Clover Wu**
-385.309.9880
-wuxiaob3@mail2.sysu.edu.cn
+**Clover Wu**  
+385.309.9880  
+wuxiaob3@mail2.sysu.edu.cn  
