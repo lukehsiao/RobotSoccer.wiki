@@ -95,23 +95,23 @@ Measurable engineering characteristics and target values are critical for our de
 #### Analysis ####
 Here, we list a description of each metric and how it will be tested.
 
-**Metric 1:** This metric is simply a judge of how effective our robot soccer players are. We would like to win each match by a margin of 2 pts. We can gather data after each match.
-**Metric 2:** This tests the effectiveness of both our computer vision algorithms and the ability of our onboard AI to react to the ball. The robot will be placed at a random location on the home-side of the field. A ball can then be shot towards the goal from the away side of the field with random starting location and varied speeds (with a maximum speed of 7m/s) and we can calculate the percentage of shots block out of 30 shots taken.
-**Metric 3:** This tests the accuracy of our computer vision algorithms. The actual location of a stationary ball (measured using tape measures) will be compared to the location that is output from the computer vision algorithm.
-**Metric 4:** This tests the accuracy of our computer vision algorithm be comparing the actual location of randomly placed, stationary robots with their actual positions.
-**Metric 5:** We want our robot to be affordable on a student budget. We will track how much we spend on components and record the total.
-**Metric 6:** For simplicity, we want our robot to be made of a few subsystem components as possible. This is simply the total count of these subsystems (e.g., 3 motors, 2 batteries, 1 power board, etc).
-**Metric 7:** We want to measure the maximum speed of our robot moving forward in a straight line. To measure this, we can time how long to takes for the robot to travel a pre-measured distance.
-**Metric 8:** This metric will count the total lines of code we produces for the software and artificial intelligence of the robot (including comments). This just provides a rough measure how our code's simplicity.
-**Metric 9:** To improve battery life and speed, we want our robot to be lightweight. This is just the measure of the mass of the fully assembled robot as a whole (including batteries).
-**Metric 10:** To get a sense of how long our battery will last during a game, we measure how long it takes to drain a fully-charged battery by simply spinning the robot in place.
-**Metric 11:** To measure how well the robot controls the ball while dribbling, we measure the maximum distance of the ball from the dribbler while moving forward at top speed.
-**Metric 12:** This metric will not be tested until the failure point. Rather, we will simply place weight on the robot's top as well as placing weight on the robots side (by laying it down sideways) and confirm that the body can handle the specified amount of weight.
-**Metric 13:** To test the accuracy of our robot's kicks, we randomly place the robot on the field and place the ball in it's possession. Then, we allow the robot to turn to face the goal and shoot. We measure the percentage of shots that went in our of 30 shots taken.
-**Metric 14:** To participate, our robot must obey all competition rules. We need to go through all the rules and verify that all are met.
-**Metric 15:** We will ask a sample of people to rate the aesthetics of our robot on a scale from 1 to 10 and take the arithmetic average.
-**Metric 16:** In order to operate, our robot will need to run Linux and be able to receive data over WiFi.
-
+**Metric 1:** This metric is simply a judge of how effective our robot soccer players are. We would like to win each match by a margin of 2 pts. We can gather data after each match.  
+**Metric 2:** This tests the effectiveness of both our computer vision algorithms and the ability of our onboard AI to react to the ball. The robot will be placed at a random location on the home-side of the field. A ball can then be shot towards the goal from the away side of the field with random starting location and varied speeds (with a maximum speed of 7m/s) and we can calculate the percentage of shots block out of 30 shots taken.  
+**Metric 3:** This tests the accuracy of our computer vision algorithms. The actual location of a stationary ball (measured using tape measures) will be compared to the location that is output from the computer vision algorithm.  
+**Metric 4:** This tests the accuracy of our computer vision algorithm be comparing the actual location of randomly placed, stationary robots with their actual positions.   
+**Metric 5:** We want our robot to be affordable on a student budget. We will track how much we spend on components and record the total.  
+**Metric 6:** For simplicity, we want our robot to be made of a few subsystem components as possible. This is simply the total count of these subsystems (e.g., 3 motors, 2 batteries, 1 power board, etc).  
+**Metric 7:** We want to measure the maximum speed of our robot moving forward in a straight line. To measure this, we can time how long to takes for the robot to travel a pre-measured distance.  
+**Metric 8:** This metric will count the total lines of code we produces for the software and artificial intelligence of the robot (including comments). This just provides a rough measure how our code's simplicity.  
+**Metric 9:** To improve battery life and speed, we want our robot to be lightweight. This is just the measure of the mass of the fully assembled robot as a whole (including batteries).  
+**Metric 10:** To get a sense of how long our battery will last during a game, we measure how long it takes to drain a fully-charged battery by simply spinning the robot in place.  
+**Metric 11:** To measure how well the robot controls the ball while dribbling, we measure the maximum distance of the ball from the dribbler while moving forward at top speed.  
+**Metric 12:** This metric will not be tested until the failure point. Rather, we will simply place weight on the robot's top as well as placing weight on the robots side (by laying it down sideways) and confirm that the body can handle the specified amount of weight.  
+**Metric 13:** To test the accuracy of our robot's kicks, we randomly place the robot on the field and place the ball in it's possession. Then, we allow the robot to turn to face the goal and shoot. We measure the percentage of shots that went in our of 30 shots taken.  
+**Metric 14:** To participate, our robot must obey all competition rules. We need to go through all the rules and verify that all are met.  
+**Metric 15:** We will ask a sample of people to rate the aesthetics of our robot on a scale from 1 to 10 and take the arithmetic average.  
+**Metric 16:** In order to operate, our robot will need to run Linux and be able to receive data over WiFi.  
+  
 Note that several of these metrics are related to each other. As we design our robot, we will need to be aware that changed made to meet one metric may affect another.  For example, change in the weight of the robot may affect the maximum speed of the robot and how long the battery lasts.
 
 ## Robot Soccer's Hardware and Software Organization ##
