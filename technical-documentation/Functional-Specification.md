@@ -116,7 +116,7 @@ Note that several of these metrics are related to each other. As we design our r
 
 ## Robot Soccer's Hardware and Software Organization ##
 
-
+[Insert block diagrams outline hardware and software architecture here]
 
 ## Summary ##
 In order to meet the expectations of our customer's need, we will create prototypes to test based on this Functional Specification Document. This document outlines our requirements and priorities. It also summarizes the hardware we will have to use along with a brief description of how our software should behave. The document also provides high level diagrams and descriptions of the robot soccer competition as well as the robots themselves. Most of the individual subsystems and components that will be used are well documented. Our principle challenge will be integrating these separate parts into a competitive soccer-playing robot. There will be two general stages of development. First, we will create a mechanical prototype and software architecture that allows us to communicate with and move the robot in simple patterns.  Second, we will fine tune our artificial intelligence to utilize more effective and fine-tuned strategies. To accomplish this goal, we will create a schedule to meet different benchmarks. During development, we will work on meeting as many metrics as possible until the deadline.
