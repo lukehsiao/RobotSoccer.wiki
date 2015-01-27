@@ -107,4 +107,13 @@ TODO: Are there any other alternatives we can list here???
 
 ## Non-critical Design Areas ##
 
+### Computer Vision ###
+
+### Robot Layout ###
+
+### Hardware Selection ###
+
+## Summary ##
+
+
 
