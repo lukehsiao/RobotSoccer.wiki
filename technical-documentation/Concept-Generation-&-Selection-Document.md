@@ -87,6 +87,9 @@ TODO: Are there any other alternatives we can list here???
 
 #### Concept Evaluation Methodology ####
 
+#### Concept Evaluation Table ####
+[[/images/kicking-system.png]]
+
 #### Chosen Design Concept ####
 
 ### Materials ###
@@ -95,6 +98,9 @@ TODO: Are there any other alternatives we can list here???
 
 #### Concept Evaluation Methodology ####
 
+#### Concept Evaluation Table ####
+[[/images/materials.png]]
+
 #### Chosen Design Concept ####
 
 ### Artificial Intelligence ###
@@ -102,6 +108,9 @@ TODO: Are there any other alternatives we can list here???
 #### Concept Definitions ####
 
 #### Concept Evaluation Methodology ####
+
+#### Concept Evaluation Table ####
+[[/images/ai.png]]
 
 #### Chosen Design Concept ####
 
