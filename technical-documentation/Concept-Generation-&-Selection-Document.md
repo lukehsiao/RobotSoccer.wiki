@@ -80,8 +80,10 @@ As shown, the camera will be connected to a dedicated PC. This Computer Vision P
 TODO: Are there any other alternatives we can list here???
 
 ## Critical Design Areas ##
+We determined that the following three subsystems were critical to the success of the our robots. These were (1) the kicking system, (2) the materials used, and (3) the structure of our artificial intelligence. These are explained below.
 
 ### Kicking System ###
+The kicking system can provide a significant advantage during play due to the ability to move the ball quickly for passes or shots.
 
 #### Concept Definitions ####
 
