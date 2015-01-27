@@ -2,6 +2,20 @@
 This page contains minutes for all the team's project meetings, organized by date.  
 
 ---
+## 23 January 2014 ##
+
+Amoon: ROS demo.
+Luke & Clover : OpenCV installed and got some basic programming.
+Luna: Got all 3 motors working in coordination
+Andrew: Working on power levels. 
+
+To Do:
+* [ ] Luke & Clover: Recognize the middle of the field.
+* [ ] Team: Create the CG&S Document for business class.
+* [ ] Ammon: Work on ROS. We want software to be able to communicate with the motors.
+* [ ] Andrew: Make voltage working, get package components done and charge batteries.
+* [ ] Luna: Work on the motion control.
+
 
 ## 22 January 2014 ##
 Today we worked on trying to fit in the parts of the robot into a single layer. We will need to polish and finalize our FSD for the 490 Business Class, and email >5 Concepts. Skill TOurnament is **4 February 2015** so we want to have all our skills polished by **31 January 2015**.  That is, we want everything assembled and tested on the actual field by the 31st! 
@@ -16,7 +30,7 @@ To Accomplish all the skills, we need these things to be working:
 
 To Do:
 * [ ] Luke: Work on OpenCV Programs
-* [ ] Luke: Finalize FSD and update webpage
+* [x] Luke: Finalize FSD and update webpage
 * [x] Team: Create >5 Concepts to email to Doug Clifford.
 * [X] Luke: Make a tab to keep track of the spendings. HERE:[[Expenses]]
 * [x] Luna: Get all 3 motors working in coordination.
