@@ -81,15 +81,7 @@ TODO: Are there any other alternatives we can list here???
 
 ## Critical Design Areas ##
 
-### Computer Vision ###
-
-#### Concept Definitions ####
-
-#### Concept Evaluation ####
-
-#### Chosen Design Concept ####
-
-### Kicking Systems ###
+### Kicking System ###
 
 #### Concept Definitions ####
 
@@ -97,7 +89,15 @@ TODO: Are there any other alternatives we can list here???
 
 #### Chosen Design Concept ####
 
-### etc ###
+### Materials ###
+
+#### Concept Definitions ####
+
+#### Concept Evaluation Methodology ####
+
+#### Chosen Design Concept ####
+
+### Artificial Intelligence ###
 
 #### Concept Definitions ####
 
