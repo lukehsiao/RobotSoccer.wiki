@@ -193,7 +193,7 @@ We considered different strategies for the artificial intelligence of our robots
 #### Concept Evaluation Table ####
 [[/images/ai.png]]
 
-#### Chosen Design Concept ####eeeeee
+#### Chosen Design Concept ####
 Based on the results of the Concept Evaluation Table, we decided to take a hybrid approch. A hybrid approach combines the best elements from reactive AI and deliberative AI. It shares important modular software organization C++ and makes it easy to modify and add new strategies based on simeple tactics. However, it also maintains the quick reactions of reactive AI. With the heirarchical software organization of the deliberate approach, we can choose to be reactive, or easily develop sophisticated offensive strategies. The organization of the hybrid approach will also make testing small code portions easier and result in a more reliable robot. The framework will also be in place that allows us to easily adapt to opponents strategies without having to refactor large amounts of code.
 
 ## Non-critical Design Areas ##
