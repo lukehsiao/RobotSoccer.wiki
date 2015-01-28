@@ -83,9 +83,19 @@ TODO: Are there any other alternatives we can list here???
 We determined that the following three subsystems were critical to the success of the our robots. These were (1) the kicking system, (2) the materials used, and (3) the structure of our artificial intelligence. These are explained below.
 
 ### Kicking System ###
-The kicking system can provide a significant advantage during play due to the ability to move the ball quickly for passes or shots.
+The kicking system can provide a significant advantage during play due to the ability to move the ball quickly for passes or shots. 
 
 #### Concept Definitions ####
+The problem we had to solve with the kicking system was how to power it. We considered several alternatives.
+
+1. Pneumatic Kicker
+    * This option consists of a canister of CO2 and a holding chamber.  The holding chamber is filled with air and then quickly released which generates a burst of motion.
+2. Spring-based Kicker
+    * This option would consist of a motor connected to a system of gears that would wind up and latch a spring which could be released to cause a burst of motion.
+3. Spinning Paddle Kicker
+    * A motor spins a paddle which would produce the kicking motion when the paddle came in contact with the ball.
+4. Solenoid-based Kicker
+    * A solenoid is connected to a kick plate, and when current is supplied the solenoid produces a burst of kicking motion.
 
 #### Concept Evaluation Methodology ####
 
@@ -97,6 +107,16 @@ The kicking system can provide a significant advantage during play due to the ab
 ### Materials ###
 
 #### Concept Definitions ####
+We considered several different materials for the body of the robot to make sure it was strong enough to withstand collisions, but cheap and easy to manufacture.
+
+1. Acrylic
+  This option is a stiff plastic-like material that is manufactured with CAD tools and a laser cutter
+2. Aluminum
+  This option is a light-weight metal that can be cut with simple shop tools
+3. Wood
+  This option consists of thin wood platforms that can be easily bought and cut.
+4. K'NEX
+  This option consists of plastic pieces that connect together forming different shapes.  It must be bought.
 
 #### Concept Evaluation Methodology ####
 
@@ -108,6 +128,16 @@ The kicking system can provide a significant advantage during play due to the ab
 ### Artificial Intelligence ###
 
 #### Concept Definitions ####
+We considered different strategies for the artificial intelligence of our robots.  They range between simple logical commands based only on current robot and ball positions to complex plays that depend on predictions and play state machines.
+
+1. Logical
+  This option consists of a series of condition statements that determine game state and produce commands
+2. Reactive
+  This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior
+3. Deliberative
+  This option consists of a hierarchy of skills and plays that have an internal state.
+4. Hybrid
+  This option consists of a mixture of Hybrid and Deliberative strategies.
 
 #### Concept Evaluation Methodology ####
 
