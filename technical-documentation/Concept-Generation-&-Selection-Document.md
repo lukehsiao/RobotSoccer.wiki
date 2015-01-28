@@ -98,6 +98,22 @@ The problem we had to solve with the kicking system was how to power it. We cons
     * A solenoid is connected to a kick plate, and when current is supplied the solenoid produces a burst of kicking motion.
 
 #### Concept Evaluation Methodology ####
+We evaluated each concept against a standard set of criteria. We based the following criteria on our specifications outlined in our Functional Specification Document. We used the pneumatic kicker as a baseline.
+
+1. Accuracy
+    * How accurate a kicking system when considering it's consistency and how it delivers power in a smooth burst of motion. This criteria was based on the specification that our robot would be able to make a goal from any location on the field with high percentage of success. Higher accuracy is better.
+
+2. Ball Speed
+    * This is a measure of how fast the kicker will be able to shoot the ball. The faster the ball can be shot, the less time an opponent will have to react. 
+
+3. Adjustability
+    * This is a measure of how easy it is to adjust the speed of the kicker. For example, can the driving mechanism produce both a slow and a fast kick? The more adjustable, the more versatile our robot will be on offense.
+    
+4. Complexity
+    * This is a measure of the how complex the mechanical system would be. The less complex, the better.
+
+5. Cost
+    * In order to minimize the total cost of the project, the less expensive, the better.
 
 #### Concept Evaluation Table ####
 [[/images/kicking-system.png]]
@@ -110,16 +126,24 @@ The problem we had to solve with the kicking system was how to power it. We cons
 We considered several different materials for the body of the robot to make sure it was strong enough to withstand collisions, but cheap and easy to manufacture.
 
 1. Acrylic
-  This option is a stiff plastic-like material that is manufactured with CAD tools and a laser cutter
+    * This option is a stiff plastic-like material that is manufactured with CAD tools and a laser cutter
 2. Aluminum
-  This option is a light-weight metal that can be cut with simple shop tools
+    * This option is a light-weight metal that can be cut with simple shop tools
 3. Wood
-  This option consists of thin wood platforms that can be easily bought and cut.
+    * This option consists of thin wood platforms that can be easily bought and cut.
 4. K'NEX
-  This option consists of plastic pieces that connect together forming different shapes.  It must be bought.
+    * This option consists of plastic pieces that connect together forming different shapes.  It must be bought.
 
 #### Concept Evaluation Methodology ####
-
+1. Weight
+    * In order to maximize our battery life and aid in agility, the lighter the material of the robot is, the better.
+2. Strength
+    * Our robot must be robust and durable. The stronger the material the better.
+3. Ease of Construction
+    * We may need to go several prototypes. We want a material that is quick and easy to cut/construct. Ideally, we can just use a laser cutter. The easier the material is to work with, the better.
+4. Cost
+    * In order to minimize the total cost of the project, the less expensive, the better.
+    
 #### Concept Evaluation Table ####
 [[/images/materials.png]]
 
@@ -131,15 +155,23 @@ We considered several different materials for the body of the robot to make sure
 We considered different strategies for the artificial intelligence of our robots.  They range between simple logical commands based only on current robot and ball positions to complex plays that depend on predictions and play state machines.
 
 1. Logical
-  This option consists of a series of condition statements that determine game state and produce commands
+    * This option consists of a series of condition statements that determine game state and produce commands
 2. Reactive
-  This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior
+    * This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior
 3. Deliberative
-  This option consists of a hierarchy of skills and plays that have an internal state.
+    * This option consists of a hierarchy of skills and plays that have an internal state.
 4. Hybrid
-  This option consists of a mixture of Hybrid and Deliberative strategies.
+    * This option consists of a mixture of Hybrid and Deliberative strategies.
 
 #### Concept Evaluation Methodology ####
+1. Speed of Response
+    * 
+2. Predictive Capability
+    * 
+3. Modularity
+    * 
+4. Complexity
+    * 
 
 #### Concept Evaluation Table ####
 [[/images/ai.png]]
