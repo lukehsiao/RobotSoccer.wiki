@@ -165,13 +165,13 @@ We considered different strategies for the artificial intelligence of our robots
 
 #### Concept Evaluation Methodology ####
 1. Speed of Response
-    * 
+    * This is a measure of how quickly our AI can make decisions and respond to changes in strategy. The faster it can respond, the better.
 2. Predictive Capability
-    * 
+    * This is a measure of how well the robots can anticipate the future behavior of the ball and other robots. This allows us to anticipate attacks, and better plan offensive strategies. The more predictive capability, the better.
 3. Modularity
-    * 
+    * This is a measure of how modular and easy to change our code is. For example, we want to be able to adjust strategies or tactics easily without having to refactor a large amount of code. The more modular the AI is, the better.
 4. Complexity
-    * 
+    * To aid in code maintenance and upgrades, the simpler the AI system is the better.
 
 #### Concept Evaluation Table ####
 [[/images/ai.png]]
