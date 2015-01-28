@@ -148,6 +148,7 @@ We considered several different materials for the body of the robot to make sure
 [[/images/materials.png]]
 
 #### Chosen Design Concept ####
+Based on the concept evaluation table, we decided to use aluminum to build the body of our robot. We will cut our three hexagonal pieces of aluminum to use as layers, separated by metal standoffs. This will provide us with a rigid structure with plenty of room in the middle to add subcomponents. Although we cannot use the laser cutter, we have access to both aluminum and a metal cutter in our department shop. Aluminum was relatively cheap and also is light enough to meet our specifications.
 
 ### Artificial Intelligence ###
 
