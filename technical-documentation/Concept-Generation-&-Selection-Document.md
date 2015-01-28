@@ -102,47 +102,58 @@ We evaluated each concept against a standard set of criteria. We based the follo
 
 1. Accuracy
     * How accurate a kicking system when considering it's consistency and how it delivers power in a smooth burst of motion. This criteria was based on the specification that our robot would be able to make a goal from any location on the field with high percentage of success. Higher accuracy is better.
+    * We weighted this option 30% because it is critical to the effectiveness of our robot.
 
 2. Ball Speed
     * This is a measure of how fast the kicker will be able to shoot the ball. The faster the ball can be shot, the less time an opponent will have to react. 
+    * We weighted this option 30% because the speed of a kicker can greatly differentiate us from our competitors.
 
 3. Adjustability
     * This is a measure of how easy it is to adjust the speed of the kicker. For example, can the driving mechanism produce both a slow and a fast kick? The more adjustable, the more versatile our robot will be on offense.
+    * We weighted this one only 10% because we will generally want to kick at full power. It is more of a conveniece if the power can be adjusted.
     
 4. Complexity
     * This is a measure of the how complex the mechanical system would be. The less complex, the better.
+    * We weighted this 20% because it is important that we are able to prototype the system quickly in order to compete.
 
 5. Cost
     * In order to minimize the total cost of the project, the less expensive, the better.
+    * We weighted this only 10% because it it likely will make up only a small portion of our budget.
 
 #### Concept Evaluation Table ####
 [[/images/kicking-system.png]]
 
 #### Chosen Design Concept ####
+By reviewing each different concept, and evaluating it on our criteria, we determined that the solenoid kicker was the best option with a weighted score of 6.9. We saw value in it's ability to kick is rapid succession, as many times as our battery would allow. The pneumatic kicker would require replacement CO2 cartridges and the spring-based kicker would take time to reload the spring between kicks. A spinning kicker was simply too inconsistent. It was clear that the solenoid-based kicker would be the most effective at helping us reach our desired specifications and metrics.
 
 ### Materials ###
+Another critical design point what centered on what we should build our robot out of. We had to consider many different alternatives. Materials can effect how long the battery lasts, and how agile the robot is.
 
 #### Concept Definitions ####
 We considered several different materials for the body of the robot to make sure it was strong enough to withstand collisions, but cheap and easy to manufacture.
 
 1. Acrylic
-    * This option is a stiff plastic-like material that is manufactured with CAD tools and a laser cutter
+    * This option is a stiff plastic material that can be quickly manufactured with CAD tools and a laser cutter. It is light, but somewhat flexible.
 2. Aluminum
-    * This option is a light-weight metal that can be cut with simple shop tools
+    * This option is a light-weight metal that can be cut with the metal cutter in the shop. It is very rigid.
 3. Wood
     * This option consists of thin wood platforms that can be easily bought and cut.
 4. K'NEX
-    * This option consists of plastic pieces that connect together forming different shapes.  It must be bought.
+    * This option consists of plastic K'NEX pieces that connect together forming different shapes.  It must be purchased in a K'NEX kit, and pieces may have to be modified to fit our dimension requirements. Because pieces are also able to be disassembled, it is not as durable.
 
 #### Concept Evaluation Methodology ####
 1. Weight
     * In order to maximize our battery life and aid in agility, the lighter the material of the robot is, the better.
+    * We weighted this 30% because this characteristic affects several specifications based on customer needs (e.g., both battery life and robot agility).
 2. Strength
     * Our robot must be robust and durable. The stronger the material the better.
+    * Weighted 20% because we do not want to have to rebuild a robot multiple times. We want to create as stable of a system as possible.
 3. Ease of Construction
     * We may need to go several prototypes. We want a material that is quick and easy to cut/construct. Ideally, we can just use a laser cutter. The easier the material is to work with, the better.
+    * Weighted 30% because we have short deadlines. We need materials that we can manipulate, adjust, cut, or bend quickly so that we can get a working robot structure built as quickly as possible.
 4. Cost
     * In order to minimize the total cost of the project, the less expensive, the better.
+    * Weighted 20% because we may need to build several robots as we iron our design flaws or discover new ideas. We want each prototype to be as cheap as possible.
     
 #### Concept Evaluation Table ####
 [[/images/materials.png]]
@@ -151,43 +162,51 @@ We considered several different materials for the body of the robot to make sure
 Based on the concept evaluation table, we decided to use aluminum to build the body of our robot. We will cut our three hexagonal pieces of aluminum to use as layers, separated by metal standoffs. This will provide us with a rigid structure with plenty of room in the middle to add subcomponents. Although we cannot use the laser cutter, we have access to both aluminum and a metal cutter in our department shop. Aluminum was relatively cheap and also is light enough to meet our specifications.
 
 ### Artificial Intelligence ###
+Once we have a functioning robot, it is crucial to have the artificial intelligence (AI) in place to be competitive.
 
 #### Concept Definitions ####
 We considered different strategies for the artificial intelligence of our robots.  They range between simple logical commands based only on current robot and ball positions to complex plays that depend on predictions and play state machines.
 
 1. Logical
-    * This option consists of a series of condition statements that determine game state and produce commands
+    * This option consists of a series of condition statements that determine game state and produce commands. However, it is complex and it is easy to miss cases.
 2. Reactive
-    * This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior
+    * This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior. That is, no internal state is saved.
 3. Deliberative
-    * This option consists of a hierarchy of skills and plays that have an internal state.
+    * This option consists of a hierarchy of skills and plays that have an internal state and a software heirarchical organization.
 4. Hybrid
     * This option consists of a mixture of Hybrid and Deliberative strategies.
 
 #### Concept Evaluation Methodology ####
 1. Speed of Response
     * This is a measure of how quickly our AI can make decisions and respond to changes in strategy. The faster it can respond, the better.
+    * Weighted 30% because our robot must respond very quickly to an attacking all or an opportunity to score.
 2. Predictive Capability
     * This is a measure of how well the robots can anticipate the future behavior of the ball and other robots. This allows us to anticipate attacks, and better plan offensive strategies. The more predictive capability, the better.
+    * Weighted 20% because it may only give us an offensive edge. In some occasions, fast reflexes are more important than slower predictive capabilities.
 3. Modularity
     * This is a measure of how modular and easy to change our code is. For example, we want to be able to adjust strategies or tactics easily without having to refactor a large amount of code. The more modular the AI is, the better.
+    * Weighted 30% because a crucial part of winning the competition will be adjusting to our opponents styles of play. This will require modifications of tactics in code. If the code is modular and easy to update, we will have an advantage.
 4. Complexity
     * To aid in code maintenance and upgrades, the simpler the AI system is the better.
+    * Weighted 20%. It significantly helps software developers understand and improve code when it's simple. But, simplicity is not as important as functionality.
 
 #### Concept Evaluation Table ####
 [[/images/ai.png]]
 
-#### Chosen Design Concept ####
+#### Chosen Design Concept ####eeeeee
+Based on the results of the Concept Evaluation Table, we decided to take a hybrid approch. A hybrid approach combines the best elements from reactive AI and deliberative AI. It shares important modular software organization C++ and makes it easy to modify and add new strategies based on simeple tactics. However, it also maintains the quick reactions of reactive AI. With the heirarchical software organization of the deliberate approach, we can choose to be reactive, or easily develop sophisticated offensive strategies. The organization of the hybrid approach will also make testing small code portions easier and result in a more reliable robot. The framework will also be in place that allows us to easily adapt to opponents strategies without having to refactor large amounts of code.
 
 ## Non-critical Design Areas ##
-
 ### Computer Vision ###
+It is crucial that our computer vision algorithm provides the correct data in a timely manner. However, because our vision algorithm is going to run on a powerful desktop computer, we will have plenty of computing resources to do so, even if our algorithm is not maximally efficient.
 
 ### Robot Layout ###
+The only contraint that we need to meet is fitting in the specified robot dimensions. As long as this metric is met, the internal organization of the robot can vary.
 
 ### Hardware Selection ###
+Due to the desire to not give any teams an unfair advantage, the hardware we have available to use has largely been standardized. This means that we do not need to consider different onboard computing boards, motors, WiFi adapters, etc. Our priority can shift from hardware selection to getting the most out of the hardware that has been provided.
 
 ## Summary ##
-
+This Concept Generation & Selection Document has documented the known facts, assumptions that were made, and the resulting decision process used to determine our final design. An explanation of each alternative concept, as well as the motivation behind the evaluation criteria have been outlined. Finally, our final decisions were recorded and justified. 
 
 
