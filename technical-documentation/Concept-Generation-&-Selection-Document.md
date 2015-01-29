@@ -114,14 +114,20 @@ We evaluated each concept against a standard set of criteria. We based the follo
     * We weighted this 20% because it is important that we are able to prototype the system quickly in order to compete.
 
 5. Cost
-    * In order to minimize the total cost of the project, the less expensive, the better.
+    * In order to minimize the total cost of the project, the less expensive, the better. Thus, a low score represents high cost while a high score on our scale means it was cheap.
     * We weighted this only 10% because it will be important enough to the performance of our robot that extra expense is acceptable.
 
 #### Concept Evaluation Table ####
 [[/images/kicking-system.png]]
 
 #### Chosen Design Concept ####
-In order to use the pneumatic kicker as a baseline, we set all of its scores a 5 (to set it as the middle point of our 1 to 10 scale).
+In order to use the pneumatic kicker as a baseline, we set all of its scores a 5 (to set it as the middle point of our 1 to 10 scale). 
+
+We then moved on to scoring the spring-based kicker. For accuracy, we gave the spring a 5 because a spring can release a force consistently just like the pneumatic kicker. However, we gave it only a 3 in terms of ball speed because it would be difficult to get a very powerful spring in a small package on our robot. A similarly sized spring will produce much less power than a pneumatic kicker. For adjustability, neither the pneumatic kicker or spring kicker are adjustable. So, we gave the spring a 5. For the spring system, the mechanism to load the spring between kicks would be very complex. The system would involve using a motor and a system of gears to compress the spring until it reached a locking position. Then, another system would be needed to release the lock and allow the spring to decompress. Compared to a pnuematic kicker, this is much more complex and scored a 1. Cost was also scored a 1 because of the amount of extra parts that would need to be purchased.
+
+Next, we scored the spinning paddle kicker. The spinning paddle would operate by having a set of paddles that was constantly spinning. The robot could then turn to hit the ball with the paddles (similar to how a baseball player hits a ball). This scores a 2 on accuracy because it would be very difficult to get consistent shots in terms of both power and angle. In terms of ball speed, we gave the paddles a 2 as well. We would only have room for small motors on our robot, and these moters would not be able to generate enough momentum to create a fast shot. In terms of adjustability, a spinning paddle run on a motor would be extremely adjustable because we could simply change the speed of the motor. Thus, we gave the paddle an 8 on adjustability. In terms of complexity, we gave the paddle a 4 because it would require an extra motor and some simple connects to run. This is slightly more complex than connecting a single pnuematic actuator to a kicking bar. Finally, cost would be slightly higher than the pneumatic kicker because of the extra parts we would need to purchase. Consequently, we gave it a 4 for cost.
+
+Finally, we scored the solenoid-based kicker. In terms of accuracy, a solendoid based kicker would be the most consistent. There would be no loss of power due to lower air pressure or a worn spring. We gave it an 8 for accuracy. In terms of ball speed, a small solenoid can produce much more power than a similarly sized pneumatic actuator, so we gave it an 8. Because we can adjust the current driving the solenoid, we can adjust its power. We gave it an 8 for adjustability. A solenoid is slightly more complex than a pneumatic kicker because solenoid commonly pull rather than push, requiring us to use an extra lever. We scored it a 4. In terms of cost, solenoids are about the same as the pneumatic kicker, so we scored it a 5.
 
 By reviewing each different concept, and evaluating it on our criteria, we determined that the solenoid kicker was the best option with a weighted score of 6.9. We saw value in it's ability to kick is rapid succession, as many times as our battery would allow. The pneumatic kicker would require replacement CO2 cartridges and the spring-based kicker would take time to reload the spring between kicks. A spinning kicker was simply too inconsistent. It was clear that the solenoid-based kicker would be the most effective at helping us reach our desired specifications and metrics.
 
@@ -209,4 +215,5 @@ Due to the desire to not give any teams an unfair advantage, the hardware we hav
 
 ## Summary ##
 This Concept Generation & Selection Document has documented the known facts, assumptions that were made, and the resulting decision process used to determine our final design. An explanation of each alternative concept, as well as the motivation behind the evaluation criteria have been outlined. Finally, our final decisions were recorded and justified.
+
 
