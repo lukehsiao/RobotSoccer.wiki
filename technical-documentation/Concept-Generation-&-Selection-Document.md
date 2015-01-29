@@ -2,7 +2,7 @@
 Robot Soccer | Team Vektor Krum
 
 ## Introduction ##
-The goal of this project is to develop two autonomous soccer-playing robots. These two-robot teams will compete with each other on a 10 feet by 5 feet field. Both sides of the field will contain goals that are 2 feet wide. 
+The goal of this project is to develop two autonomous soccer-playing robots. These two-robot teams will compete with each other on a 10 feet by 5 feet field. Both sides of the field will contain goals that are 2 feet wide.
 
 Robot soccer requires true system-level design. Our team must integrate a wireless communication system, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Second, the overall project is much too ambitious for a single student, so teamwork is essential.
 
@@ -15,7 +15,7 @@ For each of the critical design areas of our robot, we determined a set of crite
 ## Body of Facts ##
 This section contains both facts and assumptions that were made during the design of our Robot.
 ### Facts ###
-To compete in BYU's Robot Soccer Competition:  
+To compete in BYU's Robot Soccer Competition:
   * Build a pair of competitive autonomous robots.
   * Develop a computer vision algorithm that takes frames from an overhead camera of the entire playing field and be able to extract important location information.
   * Compete on a 10ft x 5ft, walled soccer field.
@@ -32,17 +32,17 @@ To compete in BYU's Robot Soccer Competition:
   * Goals will be 2ft wide.
 
 In order to accomplish this we will need subsystems that support the following:
-**Mechanical System**:  
+**Mechanical System**:
   * Able to move omni-directionally.
   * Meet sizing requirements.
   * Contain competitive features (e.g., a kicking system) to give an advantage during play.
  
-**Motion Control**:  
+**Motion Control**:
   * Be able to translate a desired destination and path into accuracy motor motions.
   * Interpret the encoders on the RoboClaw to allow precise movements.
   * Plan and execute routes quickly.
   
-**Computer Vision**:  
+**Computer Vision**:
 Using the camera feed from the overhead camera, be able to:
   * Identify the location and orientation of both enemy team robots.
   * Identify the location and orientation of both home team robots.
@@ -50,7 +50,7 @@ Using the camera feed from the overhead camera, be able to:
   * Identify the boundaries of the playing field.
   * Be able to differentiate between home and away teams, as well and the two robots on each time.
   
-**System Architecture and Artificial Intelligence**:  
+**System Architecture and Artificial Intelligence**:
   * Coordinate motion between the two robots productively.
   * Be able to intelligently determine the best strategy to take given the score and computer vision data.
   * Outperform opponents.
@@ -58,7 +58,7 @@ Using the camera feed from the overhead camera, be able to:
   * Make decisions very efficiently and quickly.
 
 ### Assumptions ###
-To aid in our design, we made several assumptions:  
+To aid in our design, we made several assumptions:
   * Robots will be allowed to kick the ball so that it becomes airborne.
   * We will be provided with the necessary parts and tools to build the robot.
   * Batteries are high enough capacity to last the duration of an active game.
@@ -79,7 +79,7 @@ As shown, the camera will be connected to a dedicated PC. This Computer Vision P
 We determined that the following three subsystems were critical to the success of the our robots. These were (1) the kicking system, (2) the materials used, and (3) the structure of our artificial intelligence. These are explained below.
 
 ### Kicking System ###
-The kicking system can provide a significant advantage during play due to the ability to move the ball quickly for passes or shots. 
+The kicking system can provide a significant advantage during play due to the ability to move the ball quickly for passes or shots.
 
 #### Concept Definitions ####
 The problem we had to solve with the kicking system was how to power it. We considered several alternatives.
@@ -102,11 +102,11 @@ We evaluated each concept against a standard set of criteria. We based the follo
     * We weighted this option 30% because it is critical to the effectiveness of our robot.
 
 2. Ball Speed
-    * This is a measure of how fast the kicker will be able to shoot the ball. The faster the ball can be shot, the less time an opponent will have to react. 
+    * This is a measure of how fast the kicker will be able to shoot the ball. The faster the ball can be shot, the less time an opponent will have to react.
     * We weighted this option 30% because the speed of a kicker can greatly differentiate us from our competitors.
 
 3. Adjustability
-    * This is a measure of how easy it is to adjust the speed of the kicker. For example, can the driving mechanism produce both a slow and a fast kick? The more adjustable, the more versatile our robot will be on offense.
+    * This is a measure of how easy it is to adjust the speed of the kicker. For example, can the driving mechanism produce both a slow and a fast kick? The more adjustable, the more versatile our robot will be on offense. The more adjustable, the better.
     * We weighted this one only 10% because we will generally want to kick at full power. It is more of a conveniece if the power can be adjusted.
     
 4. Complexity
@@ -115,12 +115,14 @@ We evaluated each concept against a standard set of criteria. We based the follo
 
 5. Cost
     * In order to minimize the total cost of the project, the less expensive, the better.
-    * We weighted this only 10% because it it likely will make up only a small portion of our budget.
+    * We weighted this only 10% because it will be important enough to the performance of our robot that extra expense is acceptable.
 
 #### Concept Evaluation Table ####
 [[/images/kicking-system.png]]
 
 #### Chosen Design Concept ####
+In order to use the pneumatic kicker as a baseline, we set all of its scores a 5 (to set it as the middle point of our 1 to 10 scale).
+
 By reviewing each different concept, and evaluating it on our criteria, we determined that the solenoid kicker was the best option with a weighted score of 6.9. We saw value in it's ability to kick is rapid succession, as many times as our battery would allow. The pneumatic kicker would require replacement CO2 cartridges and the spring-based kicker would take time to reload the spring between kicks. A spinning kicker was simply too inconsistent. It was clear that the solenoid-based kicker would be the most effective at helping us reach our desired specifications and metrics.
 
 ### Materials ###
@@ -206,4 +208,5 @@ The only contraint that we need to meet is fitting in the specified robot dimens
 Due to the desire to not give any teams an unfair advantage, the hardware we have available to use has largely been standardized. This means that we do not need to consider different onboard computing boards, motors, WiFi adapters, etc. Our priority can shift from hardware selection to getting the most out of the hardware that has been provided.
 
 ## Summary ##
-This Concept Generation & Selection Document has documented the known facts, assumptions that were made, and the resulting decision process used to determine our final design. An explanation of each alternative concept, as well as the motivation behind the evaluation criteria have been outlined. Finally, our final decisions were recorded and justified. 
+This Concept Generation & Selection Document has documented the known facts, assumptions that were made, and the resulting decision process used to determine our final design. An explanation of each alternative concept, as well as the motivation behind the evaluation criteria have been outlined. Finally, our final decisions were recorded and justified.
+
