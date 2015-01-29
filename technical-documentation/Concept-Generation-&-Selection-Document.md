@@ -143,7 +143,7 @@ We considered several different materials for the body of the robot to make sure
 2. Aluminum
     * This option is a light-weight metal that can be cut with the metal cutter in the shop. It is very rigid.
 3. Wood
-    * This option consists of thin wood platforms that can be easily bought and cut.
+    * This option consists of thin wood platforms that can be easily bought and cut. Specifically, we consider the use of composite wood that we have available in our shop.
 4. K'NEX
     * This option consists of plastic K'NEX pieces that connect together forming different shapes.  It must be purchased in a K'NEX kit, and pieces may have to be modified to fit our dimension requirements. Because pieces are also able to be disassembled, it is not as durable.
 
@@ -160,11 +160,19 @@ We considered several different materials for the body of the robot to make sure
 4. Cost
     * In order to minimize the total cost of the project, the less expensive, the better.
     * Weighted 20% because we may need to build several robots as we iron our design flaws or discover new ideas. We want each prototype to be as cheap as possible.
-    
+
 #### Concept Evaluation Table ####
 [[/images/materials.png]]
 
 #### Chosen Design Concept ####
+For materials, we set acrylic's scores all to 5 to use it as a baseline. Futhermore, during all of our scoring, we assued that the materials would all be of similar size and thickness to provide a better way to compare them.
+
+First, we scored aluminum. In terms of weight, aluminum of is slightly heavier than the plastic acrylic. We scored it a 4. In terms of strength, aluminum is must more robust and rigid than the slightly flexible acrylic, earning a score of 8. In terms of how easy aluminum is to construct, we cannot use the laser cutter like we could like acrylic. However, our machine shop has a powerful metal cutter that would be easy to use. we scored aluminum a 4 for ease of construction. For cost, aluminum was slightly cheaper than acrylic so we scored it a 6.
+
+Second, we scored wood. There are many types of wood (e.g., basla, maple, composite, etc.). We only had composite wood available in our shop for comparison. This wood was slightly lighter than acrylic of the same thickness, so we scored it a 6. However, it was also much weaker than acrylic, so we scored the wood a 1 for strength. It would be very easy to accidentally break a platform if a robot hit another robot. As far as ease of construction, our shop's laser cutter is capable of cutting this wood as well, so we scored it a 5 like acrylic. For cost, the composite wood was much cheaper than acrylic, so we scored it a 7.
+
+[TODO]
+
 Based on the concept evaluation table, we decided to use aluminum to build the body of our robot. We will cut our three hexagonal pieces of aluminum to use as layers, separated by metal standoffs. This will provide us with a rigid structure with plenty of room in the middle to add subcomponents. Although we cannot use the laser cutter, we have access to both aluminum and a metal cutter in our department shop. Aluminum was relatively cheap and also is light enough to meet our specifications.
 
 ### Artificial Intelligence ###
