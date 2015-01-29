@@ -86,6 +86,7 @@ The problem we had to solve with the kicking system was how to power it. We cons
 
 1. Pneumatic Kicker
     * This option consists of a canister of CO2 and a holding chamber.  The holding chamber is filled with air and then quickly released which generates a burst of motion.
+    * Due to how common this option is, we decided to use it as our baseline concept to compare against.
 2. Spring-based Kicker
     * This option would consist of a motor connected to a system of gears that would wind up and latch a spring which could be released to cause a burst of motion.
 3. Spinning Paddle Kicker
@@ -130,6 +131,7 @@ We considered several different materials for the body of the robot to make sure
 
 1. Acrylic
     * This option is a stiff plastic material that can be quickly manufactured with CAD tools and a laser cutter. It is light, but somewhat flexible.
+    * This has been commonly used in the past. Consequently, we used it as our baseline concept to compare against.
 2. Aluminum
     * This option is a light-weight metal that can be cut with the metal cutter in the shop. It is very rigid.
 3. Wood
@@ -165,6 +167,7 @@ We considered different strategies for the artificial intelligence of our robots
 
 1. Logical
     * This option consists of a series of condition statements that determine game state and produce commands. However, it is complex and it is easy to miss cases.
+    * This is often the first approach that people think of. Consequently, we used it as a baseline concept to compare against.
 2. Reactive
     * This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior. That is, no internal state is saved.
 3. Deliberative
@@ -204,5 +207,3 @@ Due to the desire to not give any teams an unfair advantage, the hardware we hav
 
 ## Summary ##
 This Concept Generation & Selection Document has documented the known facts, assumptions that were made, and the resulting decision process used to determine our final design. An explanation of each alternative concept, as well as the motivation behind the evaluation criteria have been outlined. Finally, our final decisions were recorded and justified. 
-
-
