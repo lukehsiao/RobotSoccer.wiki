@@ -70,7 +70,7 @@ To aid in our design, we made several assumptions:
   * The sides of the field will be angled so that the ball cannot get stuck against the sides or in a corner.
 
 ## Block Diagram ##
-The design that we propose to use is shown below.
+The design that we propose to use is shown in the block diagram below.
 
 [[/images/functional_diagram.png]]
 
@@ -86,14 +86,14 @@ The kicking system can provide a significant advantage during play due to the ab
 The problem we had to solve with the kicking system was how to power it. We considered several alternatives.
 
 1. Pneumatic Kicker
-    * This option consists of a canister of CO2 and a holding chamber.  The holding chamber is filled with air and then quickly released which generates a burst of motion.
+    * This option consists of a canister of CO2 and a holding chamber.  The holding chamber is filled with air and then quickly released which generates a burst of motion. This pneumatic actuator could be placed behind a kicking bar, allowing a robot to push out a rigid bar to kick.
     * Due to how common this option is, we decided to use it as our baseline concept to compare against.
 2. Spring-based Kicker
-    * This option would consist of a motor connected to a system of gears that would wind up and latch a spring which could be released to cause a burst of motion.
+    * This option would consist of a motor connected to a system of gears that would wind up and latch a spring which could be released to cause a burst of motion. The spring could also be placed behind a rigid kicking bar, allowing the robot to shoot it out to kick.
 3. Spinning Paddle Kicker
     * A motor spins a paddle which would produce the kicking motion when the paddle came in contact with the ball.
 4. Solenoid-based Kicker
-    * A solenoid is connected to a kick plate, and when current is supplied the solenoid produces a burst of kicking motion.
+    * A solenoid is connected to a kick plate, and when current is supplied the solenoid produces a burst of kicking motion. However, the solenoid will pull, rather than push, requiring us to add an extra lever to convert the pull into a push.
 
 #### Concept Evaluation Methodology ####
 We evaluated each concept against a standard set of criteria. We based the following criteria on our specifications outlined in our Functional Specification Document. We used the pneumatic kicker as a baseline.
@@ -104,11 +104,11 @@ We evaluated each concept against a standard set of criteria. We based the follo
 
 2. Ball Speed
     * This is a measure of how fast the kicker will be able to shoot the ball. The faster the ball can be shot, the less time an opponent will have to react.
-    * We weighted this option 30% because the speed of a kicker can greatly differentiate us from our competitors.
+    * We weighted this option 30% because the speed of a kicker can greatly differentiate us from our competitors and give us a substantial competitive edge.
 
 3. Adjustability
     * This is a measure of how easy it is to adjust the speed of the kicker. For example, can the driving mechanism produce both a slow and a fast kick? The more adjustable, the more versatile our robot will be on offense. The more adjustable, the better.
-    * We weighted this one only 10% because we will generally want to kick at full power. It is more of a convenience if the power can be adjusted.
+    * We weighted this one only 10% because we will generally want to kick at full power. It is more of a convenience than a need that the power can be adjusted.
     
 4. Complexity
     * This is a measure of the how complex the mechanical system would be. The less complex, the better.
@@ -133,10 +133,12 @@ Finally, we scored the solenoid-based kicker. In terms of accuracy, a solenoid b
 By reviewing each different concept, and evaluating it on our criteria, we determined that the solenoid kicker was the best option with a weighted score of 6.9. We saw value in it's ability to kick is rapid succession, as many times as our battery would allow. The pneumatic kicker would require replacement CO2 cartridges and the spring-based kicker would take time to reload the spring between kicks. A spinning kicker was simply too inconsistent. It was clear that the solenoid-based kicker would be the most effective at helping us reach our desired specifications and metrics.
 
 ### Materials ###
-Another critical design point what centered on what we should build our robot out of. We had to consider many different alternatives. Materials can effect how long the battery lasts, and how agile the robot is.
+Another critical design point what centered on what we should build our robot out of. We had to consider many different alternatives. Materials can effect how long the battery lasts, and how agile the robot is. In order to fit our needs, our robot will be made of three layers of hexagons separated by standoffs as shown in the figure below.
+
+[[/images/prototype-robot.jpg]]
 
 #### Concept Definitions ####
-We considered several different materials for the body of the robot to make sure it was strong enough to withstand collisions, but cheap and easy to manufacture.
+We considered several different materials for the body of the robot to make sure it was strong enough to withstand collisions, but cheap and easy to manufacture. 
 
 1. Acrylic
     * This option is a stiff plastic material that can be quickly manufactured with CAD tools and a laser cutter. It is light, but somewhat flexible.
@@ -146,7 +148,7 @@ We considered several different materials for the body of the robot to make sure
 3. Wood
     * This option consists of thin wood platforms that can be easily bought and cut. Specifically, we consider the use of composite wood that we have available in our shop.
 4. K'NEX
-    * This option consists of plastic K'NEX pieces that connect together forming different shapes.  It must be purchased in a K'NEX kit, and pieces may have to be modified to fit our dimension requirements. Because pieces are also able to be disassembled, it is not as durable.
+    * This option consists of plastic K'NEX pieces that connect together forming different shapes. It must be purchased in a K'NEX kit, and pieces may have to be modified to fit our dimension requirements. Because pieces are also able to be disassembled, it is not as robust.
 
 #### Concept Evaluation Methodology ####
 1. Weight
@@ -154,13 +156,13 @@ We considered several different materials for the body of the robot to make sure
     * We weighted this 30% because this characteristic affects several specifications based on customer needs (e.g., both battery life and robot agility).
 2. Strength
     * Our robot must be robust and durable. The stronger the material the better.
-    * Weighted 20% because we do not want to have to rebuild a robot multiple times. We want to create as stable of a system as possible.
+    * Weighted 20% because we do not want to have a robot break or drop parts on the field (which is a violation). However, because we could rebuild a chassis reasonably quickly, we only weighted this 20%.
 3. Ease of Construction
     * We may need to go several prototypes. We want a material that is quick and easy to cut/construct. Ideally, we can just use a laser cutter. The easier the material is to work with, the better.
     * Weighted 30% because we have short deadlines. We need materials that we can manipulate, adjust, cut, or bend quickly so that we can get a working robot structure built as quickly as possible.
 4. Cost
     * In order to minimize the total cost of the project, the less expensive, the better.
-    * Weighted 20% because we may need to build several robots as we iron our design flaws or discover new ideas. We want each prototype to be as cheap as possible.
+    * Weighted 20% because we may need to build several robots as we iron our design flaws or discover new ideas. We want each prototype to be as cheap as possible, but this is less important than being able to build it quickly.
 
 #### Concept Evaluation Table ####
 [[/images/materials.png]]
@@ -183,14 +185,14 @@ Once we have a functioning robot, it is crucial to have the artificial intellige
 We considered different strategies for the artificial intelligence of our robots.  They range between simple logical commands based only on current robot and ball positions to complex plays that depend on predictions and play state machines.
 
 1. Logical
-    * This option consists of a series of condition statements that determine game state and produce commands. However, it is complex and it is easy to miss cases.
+    * This option consists of a series of condition statements that determine game state and produce commands. However, it is complex and it is easy to miss cases since nearly every possible situation needs a hard-coded response.
     * This is often the first approach that people think of. Consequently, we used it as a baseline concept to compare against.
 2. Reactive
-    * This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior. That is, no internal state is saved.
+    * This options consists of behaviors that change based on game state.  As soon as the game state changes, so does the behavior. That is, no internal state is saved. The robots purely and instantly act based on the positions of the robots and ball.
 3. Deliberative
-    * This option consists of a hierarchy of skills and plays that have an internal state and a software hierarchical organization.
+    * This option consists of a hierarchy of skills and plays that have an internal state and a software hierarchical organization. A deliberative AI can make decisions based on what it wants to accomplish and perform more complex strategies by saving an internal state.
 4. Hybrid
-    * This option consists of a mixture of Hybrid and Deliberative strategies.
+    * This option consists of a mixture of Hybrid and Deliberative strategies. This allows a robot to have a safety net of reactive logic while being able to utilize the organization and internal state.
 
 #### Concept Evaluation Methodology ####
 1. Speed of Response
