@@ -75,10 +75,6 @@ The design that we propose to use is shown below.
 
 As shown, the camera will be connected to a dedicated PC. This Computer Vision PC will determine the robot locations/orientations and the location of the ball. Then, the Vision PC will transmit this data over WiFi to the ODROID-U3 housed on each robot. The ODROID-U3 will use Robot Operating System (ROS) to communicate between subsystems and make high-level strategic choices. For example, the artificial intelligence will have functions to move, spin, dribble, kick, and pass. It will also have the data and algorithms necessary to determine playing strategies and communicate with the other robot. The main board will then communicate with the motors via UART to the RoboClaw boards. The RoboClaw will then control the actual motors.
 
-### Alternatives ###
-
-TODO: Are there any other alternatives we can list here???
-
 ## Critical Design Areas ##
 We determined that the following three subsystems were critical to the success of the our robots. These were (1) the kicking system, (2) the materials used, and (3) the structure of our artificial intelligence. These are explained below.
 
