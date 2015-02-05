@@ -10,11 +10,11 @@ Luna: Got all 3 motors working in coordination
 Andrew: Working on power levels. 
 
 To Do:
-* [ ] Luke & Clover: Recognize the middle of the field.
-* [ ] Team: Create the CG&S Document for business class.
-* [ ] Ammon: Work on ROS. We want software to be able to communicate with the motors.
-* [ ] Andrew: Make voltage working, get package components done and charge batteries.
-* [ ] Luna: Work on the motion control.
+* [x] Luke & Clover: Recognize the middle of the field.
+* [x] Team: Create the CG&S Document for business class.
+* [x] Ammon: Work on ROS. We want software to be able to communicate with the motors.
+* [x] Andrew: Make voltage working, get package components done and charge batteries.
+* [x] Luna: Work on the motion control.
 
 
 ## 22 January 2014 ##
@@ -23,19 +23,19 @@ Today we worked on trying to fit in the parts of the robot into a single layer. 
 Also, Clover Wu has joined our team from China!  Welcome Clover!
 
 To Accomplish all the skills, we need these things to be working:
-* [ ] Computer Vision: Be able to identify our robot, the center of the field, and the location of the goal.
-* [ ] Motion Control: Needs to be able to take software commands to spin and move to a direction.
-* [ ] System Architecture: Communication must work and basic software must be setup to allow us to send different commands (e.g., spin, move to center, move in a box.
-* [ ] Mechanics: Robot must be completely assembled and have the correct top colors to be recognized by computer vision.
+* [x] Computer Vision: Be able to identify our robot, the center of the field, and the location of the goal.
+* [x] Motion Control: Needs to be able to take software commands to spin and move to a direction.
+* [x] System Architecture: Communication must work and basic software must be setup to allow us to send different commands (e.g., spin, move to center, move in a box.
+* [x] Mechanics: Robot must be completely assembled and have the correct top colors to be recognized by computer vision.
 
 To Do:
-* [ ] Luke: Work on OpenCV Programs
+* [x] Luke: Work on OpenCV Programs
 * [x] Luke: Finalize FSD and update webpage
 * [x] Team: Create >5 Concepts to email to Doug Clifford.
 * [X] Luke: Make a tab to keep track of the spendings. HERE:[[Expenses]]
 * [x] Luna: Get all 3 motors working in coordination.
-* [ ] Ammon: Work on ROS. We want software to be able to communicate with the motors.
-* [ ] Andrew: Finish Robot Assembly and pass on to Luna for her development.
+* [x] Ammon: Work on ROS. We want software to be able to communicate with the motors.
+* [x] Andrew: Finish Robot Assembly and pass on to Luna for her development.
 
 ## 20 January 2014 ##
 In the meeting today we watched a simulation test we did with another team and reflected on the results. Talked about what kinds of the kicker/solenoid we will use.
@@ -45,7 +45,7 @@ In the meeting today we watched a simulation test we did with another team and r
 To Do:
 * [x] Andrew: Assemble the robot layers
 * [x] Ammon: Fine-tune simulator and investigate ROS (**VICTORY!!!**)
-* [ ] Luke: Create sample OpenCV programs
+* [x] Luke: Create sample OpenCV programs
 * [x] Luke: Complete preliminary FSD (then email Andrew)
 * [x] Luna: Work on getting motors to spin.
 
