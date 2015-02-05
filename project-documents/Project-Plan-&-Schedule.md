@@ -1,5 +1,8 @@
 # Project Plan & Schedule #
 
+<iframe width="500" height="500" frameborder="0" src="https://docs.google.com/spreadsheet/pub?key=0AlPhjj5PHLKldEhMaERQdlg2VGNETXgyR254bXBKUWc&single=true&gid=0&output=html&widget=true"></iframe>
+
+
 ## Development Schedule ##
 January 7:  
 * Obtain all electronics and parts from the Shop.  
