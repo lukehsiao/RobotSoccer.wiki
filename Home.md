@@ -3,11 +3,30 @@ This wiki is for organizing meeting notes, progress reports, project control doc
 
 ## Quick navigation
 
-| About<br>Robot Soccer            | Project & Team Pages            | Setup Guide          | Technical Documentation   |
-|------------------------------|---------------------------------|----------------------|---------------------------|
-| [[/images/help.png]]         | [[/images/users.png]]           | [[/images/tools.png]]| [[/images/database.png]]  |
-| [[Functional Specification]] | [[Project Plan & Schedule]]     | Coming soon...       | Coming soon...            |
-| Introducing RobotSoccer - why we built it and what it does | Quick Links:<ul><li>[[Progress Reports]]</li><li>[[Meeting Notes|Project Meeting Notes]]</li><li>[[Business Homework]]</li></ul>| A step-by-step guide to running RobotSoccer | Detailed technical documentation about RobotSoccer |
+### [[/images/help.png]] About Robot Soccer
+  * [[Functional Specification]]
+  * [[Concept Generation & Selection Document]]
+
+
+### [[/images/users.png]] Project & Team Pages
+
+Quick Links:
+  * [[Project Plan & Schedule]]
+  * [[Expenses]]
+  
+
+### [[/images/tools.png]] Setup Guide
+
+Helpful Links:
+  * [[How to get Internet and SSH on the RPi or Odroid]]
+
+### [[/images/database.png]] Technical Documentation
+
+Quick Links:
+  * [[Progress Reports]]
+  * [[Meeting Notes|Project Meeting Notes]]
+  * [[Business Homework]]
+  
 
 ## Questions or need help?
 
