@@ -5,14 +5,15 @@ This wiki is for organizing meeting notes, progress reports, project control doc
 
 ### [[/images/help.png]] About Robot Soccer
   * [[Functional Specification]]
-  * [[Concept Generation & Selection Document]]
-
 
 ### [[/images/users.png]] Project & Team Pages
 
 Quick Links:
   * [[Project Plan & Schedule]]
   * [[Expenses]]
+  * [[Progress Reports]]
+  * [[Meeting Notes|Project Meeting Notes]]
+  * [[Business Homework]]
   
 
 ### [[/images/tools.png]] Setup Guide
@@ -21,11 +22,10 @@ Helpful Links:
   * [[How to get Internet and SSH on the RPi or Odroid]]
 
 ### [[/images/database.png]] Technical Documentation
+  * [[Concept Generation & Selection Document]]
 
 Quick Links:
-  * [[Progress Reports]]
-  * [[Meeting Notes|Project Meeting Notes]]
-  * [[Business Homework]]
+
   
 
 ## Questions or need help?
