@@ -22,9 +22,8 @@ Helpful Links:
   * [[How to get Internet and SSH on the RPi or Odroid]]
 
 ### [[/images/database.png]] Technical Documentation
-  * [[Concept Generation & Selection Document]]
-
 Quick Links:
+  * [[Concept Generation & Selection Document]]
 
   
 
