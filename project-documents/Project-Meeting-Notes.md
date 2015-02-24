@@ -17,7 +17,8 @@ To Do:
 * [ ] Luke: Correct Fish-eye
 * [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
 * [ ] Ammon: Camera streaming, launch file for ROS nodes. Start working w/ AI.
-* [ ] Andrew: Kicker
+* [ ] Ammon: Find the timestamp in ROS messages
+* [ ] Andrew: Kicker & Kalman Filters
 * [ ] Luna: Movement libraries in Python.
 
 ## 10 February 2015 ##
