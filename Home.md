@@ -9,10 +9,10 @@ Quick Links:
 
 ### [[/images/users.png]] Project & Team Pages
 Quick Links:
+  * [[Meeting Notes|Project Meeting Notes]]
   * [[Project Plan & Schedule]]
   * [[Expenses]]
   * [[Progress Reports]]
-  * [[Meeting Notes|Project Meeting Notes]]
   * [[Business Homework]]
   
 
