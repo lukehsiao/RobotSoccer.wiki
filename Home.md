@@ -20,6 +20,7 @@ Quick Links:
 
 Helpful Links:
   * [[How to get Internet and SSH on the RPi or Odroid]]
+  * [[How to Setup the Robot for Motion Development]]
 
 ### [[/images/database.png]] Technical Documentation
 Quick Links:
