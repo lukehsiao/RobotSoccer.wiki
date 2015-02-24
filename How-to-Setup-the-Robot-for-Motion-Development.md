@@ -16,10 +16,17 @@
 
 ### How do I run ROS on the robots?
 
+Before you do anything, calibrate the PID controllers by running
+```
+  $ rossetup
+  $ rosrun robot_soccer calibratepid.py
+```
+This fine-tunes the PID matrices. Otherwise, the robot will go all over the place.
+
 ```
   $ catmake
   $ rossetup
-  $ rosrun robot_soccer motion_control 
+  $ rosrun robot_soccer motor_control.py 
 ```
 
 ## Shutdown
