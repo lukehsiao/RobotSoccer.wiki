@@ -15,9 +15,13 @@
   ~/home/odroid/catkin_ws/src/robot_soccer/scripts
 
 ### How do I run ROS on the robots?
+
+```
   $ catmake
   $ rossetup
   $ rosrun robot_soccer motion_control 
+```
+
 ## Shutdown
 
 ### How do I shut everything down safely when I'm done?
