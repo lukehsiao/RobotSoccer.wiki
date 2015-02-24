@@ -3,23 +3,27 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ---
 
-## 10 February 2015 ##
-
-
+## 24 February 2015 ##
+Tomorrow is the skills competition, but due to the somewhat ridiculous lack of organization for the class, the cameras have been a huge bottleneck for development. 
 
 To Do:
-* [ ] Team: Gantt Chart for 490 Business Lecture
-* [ ] Clover: Learn how to do camera calibration to correct for the fish-eye effect.
+* [ ] Luke: Correct Fish-eye
+* [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
+* [ ] Ammon: Camera streaming, launch file for ROS nodes. Start working w/ AI.
+* [ ] Andrew: Kicker
+* [ ] Luna: Movement libraries in Python.
+
+## 10 February 2015 ##
+To Do:
+* [x] Team: Gantt Chart for 490 Business Lecture
+* [x] Clover: Learn how to do camera calibration to correct for the fish-eye effect.
 * [ ] Luke: Correct Fish-eye
 * [ ] Ammon: Camera streaming, launch file for ROS nodes. Start working w/ AI.
 * [ ] Andrew: Kicker
 * [ ] Luna: Movement libraries in Python.
 
 
-
-
 ## 23 January 2015 ##
-
 Ammon: ROS demo.
 Luke & Clover : OpenCV installed and got some basic programming.
 Luna: Got all 3 motors working in coordination
@@ -53,6 +57,7 @@ To Do:
 * [x] Ammon: Work on ROS. We want software to be able to communicate with the motors.
 * [x] Andrew: Finish Robot Assembly and pass on to Luna for her development.
 
+
 ## 20 January 2015 ##
 In the meeting today we watched a simulation test we did with another team and reflected on the results. Talked about what kinds of the kicker/solenoid we will use.
 * [x] Complete [[Preliminary Functional specifications|Functional Specification]].
@@ -71,12 +76,12 @@ Meeting today was used to work on "Team Discussion Assignment" as well as the si
 * [x] Complete Team Discussion Assignment.
 
 
-
 ## 13 January 2015 ##
 Meeting today was primarily to work on simulation and Wiki pages.
 * [x] Write the body of facts. 
 * [x] Merge individual modifications into the github master branch.
 * [x] Start working on [[FSD|Functional Specification]] on the website Wiki.
+
 
 ## 8 January 2015 ##
 This initial meeting was used to discuss roles, and organize our team. Luke will manage the GitHub pages, and Ammon will manage the [Trello Page](https://trello.com/b/nw9WNrz2/robot-soccer). We also began preparing for the simulink competition.
@@ -87,7 +92,5 @@ This initial meeting was used to discuss roles, and organize our team. Luke will
 * [x] Began working on simulation. Added defensive skill.
 
 
-
 ## 6 January 2015 ##
 Decided to use GitHub for project management and created the organization, repository, and wiki.
-
