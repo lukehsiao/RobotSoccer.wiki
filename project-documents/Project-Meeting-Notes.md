@@ -3,6 +3,20 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ---
 
+## 26 February 2015 ##
+Tomorrow is the skills competition, but due to the somewhat ridiculous lack of organization for the class, the cameras have been a huge bottleneck for development. 
+
+Completed:
+
+
+To Do:
+* [ ] Andrew: Send in Business Homework Discussion Questions
+* [ ] TEAM: Finish Test Plan for Business Lecture
+* [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
+* [ ] Ammon: Launch file for ROS nodes. Start working w/ AI.
+* [ ] Andrew: Kicker & Kalman Filters
+* [ ] Luna: Enhance movement libraries in Python in prep for next competition
+
 ## 24 February 2015 ##
 Tomorrow is the skills competition, but due to the somewhat ridiculous lack of organization for the class, the cameras have been a huge bottleneck for development. 
 
@@ -12,9 +26,9 @@ Completed:
 * [x] Luke & Clover: Implemented a calibration routine at the startup of the vision code to allow us to easily tune the colors and filters for runtime.
 * [x] Luke: Created Wiki page on how to get internet and SSH into the odroid/rpi
 * [x] Luke: Added several issues and solutions (e.g. how to update ROS if the odroid IP changes)
+* [x] Ammon/Andrew: Find the timestamp in ROS messages
 
 To Do:
-* [ ] Luke: Correct Fish-eye
 * [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
 * [ ] Ammon: Camera streaming, launch file for ROS nodes. Start working w/ AI.
 * [ ] Ammon: Find the timestamp in ROS messages
