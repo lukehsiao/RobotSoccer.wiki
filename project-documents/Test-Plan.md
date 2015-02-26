@@ -20,7 +20,8 @@ For this test, we will measure the maximum speed of the robot when it is traveli
 #### Measurement Technique
 Like the 40-yard dash, we will measure the robot's maximum speed going in the forward direction. We will use tape to mark a 1 meter distance on the soccer field underneath the ceiling-mounted webcam. Then, we will begin recording video through the webcam. By using a simple Python script, we will command the robot to move straight forward at maximum speed, and then stop it after it passes through the marked meter and stop the recording.
 
-Then, we can use the video recording to measure the precise time it took for the robot to travel a meter of distance, and calculate its speed using the formula **speed = distance/time**.
+Then, we can use the video recording to measure the precise time it took for the robot to travel a meter of distance, and calculate its speed using the formula:  
+**speed = distance/time**.
 
 We can then repeat the process several times and determine the average.
 
