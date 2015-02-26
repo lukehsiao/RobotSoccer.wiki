@@ -1,3 +1,12 @@
+### February 26, 2015 - Discussion Questions
+
+1. Which would you choose? A sure $100, or a coin flip for $200 or nothing.  
+    * A sure $100. 
+2. Which would you now choose?  A sure loss of $100, or a coin flip for a loss of $200 or $0?
+    * A sure loss of $100.
+3. What is the difference in the two scenarios?
+    * In one case, we are gaining, which puts us in the mindset that any gain is good and there is no need to bring chance into it. In the second, most people probably will take the chance so that they might not lose any money. Our team decided that we'd rather eliminate the risks. In a real design process, we think it's better to have no risk so you can design around losses, rather than have unexpected results.
+
 ### January 22nd, 2015 - Concept Generation
 There are several different subsystems in our Robot, and we have considered alternatives for many of them. Of few of these are listed below.
 
