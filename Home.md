@@ -1,4 +1,4 @@
-## Quick navigation
+## Quick Navigation
 
 ### [[/images/help.png]] About Robot Soccer
 Quick Links:  
