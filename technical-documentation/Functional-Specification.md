@@ -82,7 +82,7 @@ Measurable engineering characteristics and target values are critical for our de
 |    5     | 10       | Maximum total cost of all components of both robots                       | <25   | <50     | USD                |
 |    6     | 14       | Maximum number of physical components in each robot                       | <10   | <15     | components         |
 |    7     | 7,6      | Maximum speed of robot in one direction                                   | >200  | >100    | cm/s               |
-|    8     | 14,11,12 | Number of lines of code (total)                                           | 2000  | <3500   | lines              |
+|    8     | 14,11,12 | Number of lines of code (total)                                           | <2000  | <3500   | lines              |
 |    9     | 7,4      | Maximum weight of a single robot                                          | <5    | <8      | kg                 |
 |    10    | 4        | Minimum battery life while robot spins in place                           | >60   | >30     | minutes            |
 |    11    | 16,7     | Maximum distance from ball to dribbler while moving at top speed          | <2    | <5      | cm                 |
