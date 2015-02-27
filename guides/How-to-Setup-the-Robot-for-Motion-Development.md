@@ -5,7 +5,7 @@
   again unplug when it "sings" again.
 
 ### How do I boot up the robot and connect to the network?
-  push the button on the side of the robot. connect to Robot Soccer Wifi. 
+  push the button on the side of the robot to power. connect to Robot Soccer Wifi. 
     terminal: ssh odroid@192.168.1.42
     folder: open a folder, click on the "connect to server" under network. sftp://odroid@192.168.1.42/home/odroid is the server name.
 
@@ -32,4 +32,4 @@ This fine-tunes the PID matrices. Otherwise, the robot will go all over the plac
 ## Shutdown
 
 ### How do I shut everything down safely when I'm done?
-  save your work and push the button again.
+  save your work and push the button on the side of the robot again.
