@@ -16,6 +16,6 @@ gruwella@gmail.com
 808.389.4367  
 lunazhang93@gmail.com  
 
-**Clover Wu**  
+**[Clover Wu](https://github.com/5wuxiaob3)**  
 385.309.9880  
 wuxiaob3@mail2.sysu.edu.cn  
