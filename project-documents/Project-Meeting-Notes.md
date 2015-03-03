@@ -4,6 +4,12 @@ This page contains minutes for all the team's project meetings, organized by dat
 ---
 
 ## 3 March 2015 ##
+Today was pivotal in that we established the structure of our software architecture. We've split into three primary levels of abstraction:
+  * Kalman Filter (Andrew): In charge of moving to a given point and a given angle accurately. Then, provided the best possible predicted values to the higher levels
+  * Skills (Luna): In charge of path-finding and basic skills (e.g. move behind ball, or go to point)
+  * Plays (Ammon & Clover): Utilize the skills to develop strategies and plays on a high level.
+
+We've created a chart (in progress) which can be found here: [Robot Soccer AI](https://www.lucidchart.com/invitations/accept/87cf4f97-4e40-42c8-8853-15a71f461e4e)
 
 Completed:
 * [x] Andrew: First implementation of Kalman filter is done
