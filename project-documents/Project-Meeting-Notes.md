@@ -3,6 +3,18 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ---
 
+## 3 March 2015 ##
+
+Completed:
+* [x] Andrew: First implementation of Kalman filter is done
+
+To Do:
+* [ ] TEAM: Finish Test Plan for Business Lecture
+* [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
+* [ ] Ammon: Launch file for ROS nodes. Start working w/ AI.
+* [ ] Andrew: Kicker & Kalman Filters (synchronize clocks
+* [ ] Luna: Enhance movement libraries in Python in prep for next competition
+
 ## 26 February 2015 ##
 Tomorrow is the skills competition, but due to the somewhat ridiculous lack of organization for the class, the cameras have been a huge bottleneck for development. 
 
