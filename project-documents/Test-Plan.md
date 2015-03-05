@@ -30,13 +30,13 @@ We expect our robot to perform just under 200cm/s ideal due to our experience wi
 
 ### Actual Results
 
-| Trial #  |   Speed  |
-|:--------:|:---------|
-|    1     |  183cm/s |
-|    2     |  183cm/s |
-|    3     |  183cm/s |
-|    4     |  183cm/s |
-|    5     |  183cm/s |
+| Trial #  |   Speed   |
+|:--------:|:---------:|
+|    1     |  183cm/s  |
+|    2     |  183cm/s  |
+|    3     |  183cm/s  |
+|    4     |  183cm/s  |
+|    5     |  183cm/s  |
 
 The statistical data from our trials is shown below:
   * **Mean**:
