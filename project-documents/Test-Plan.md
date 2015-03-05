@@ -41,3 +41,8 @@ We expect our robot to perform just under 200cm/s ideal due to our experience wi
 The statistical data from our trials is shown below:
   * **Mean**: 101.56 cm/s
   * **Standard Deviation**: 0.12 cm/s
+
+### Analysis
+We noted that our maximum speed of 101.56 cm/s was just barely above our marginal value, and only half of our ideal value. Although we meet our minimum specifications, we have realized through doing this test that to really have a competitive edge in the competition, we may need to be able to increase the speed of our robot. 
+
+Because we have not had actual competitions to compare speeds with our competitors robots, we will not know for sure until after our competition. If our opponents speed is still slow in comparison to our own, we can consider this metric met. Otherwise, we will have to identify ways to improve the speed of our robot.
