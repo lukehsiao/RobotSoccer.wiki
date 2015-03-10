@@ -3,6 +3,22 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ---
 
+## 10 March 2015 ##
+As a class, we've progressed to the point of nearly having well-defined jersey specifications. We've decided the general space and the individual colors for each. 
+
+At this point, our challenge is getting everything moving correctly, and working on the [software architecture](https://www.lucidchart.com/invitations/accept/87cf4f97-4e40-42c8-8853-15a71f461e4e).
+
+Completed:
+* [x] Luke: Added code for multiple robots and fine-tuned camera undistortion
+* [x] Andrew: Created code to pull timestamps from images and improved PID calibration.
+
+To Do:
+* [ ] TEAM: Finish Test Plan for Business Lecture
+* [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
+* [ ] Ammon: Create strategies based on Luna's skills
+* [ ] Andrew: Kicker & Kalman Filters (synchronize clocks
+* [ ] Luna: Enhance movement libraries in Python in prep for next competition
+
 ## 3 March 2015 ##
 Today was pivotal in that we established the structure of our software architecture. We've split into three primary levels of abstraction:
   * Kalman Filter (Andrew): In charge of moving to a given point and a given angle accurately. Then, provided the best possible predicted values to the higher levels
