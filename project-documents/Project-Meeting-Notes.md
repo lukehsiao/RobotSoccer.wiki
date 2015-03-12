@@ -3,6 +3,17 @@ This page contains minutes for all the team's project meetings, organized by dat
 
 ---
 
+## 12 March 2015 ##
+Design Review 2 is done. Andrew has done a lot of work with the Kalman filters and has significantly enhanced our calibration scripts. We also were able to win at the first 1v1 robot competition! 
+
+Completed:
+
+To Do:
+* [ ] Luke: Add home/away and saving settings to Vision Code, then *optimize like crazy*.
+* [ ] Andrew: Kicker & Kalman Filters (synchronize clocks)
+* [ ] Luna: Enhance movement libraries in Python in prep for next competition
+* [ ] TEAM: Make another backup of the Odroid SD Card
+
 ## 10 March 2015 ##
 As a class, we've progressed to the point of nearly having well-defined jersey specifications. We've decided the general space and the individual colors for each. 
 
@@ -11,12 +22,11 @@ At this point, our challenge is getting everything moving correctly, and working
 Completed:
 * [x] Luke: Added code for multiple robots and fine-tuned camera undistortion
 * [x] Andrew: Created code to pull timestamps from images and improved PID calibration.
-
+* [x] TEAM: Finish Test Plan for Business Lecture
+* [x] Ammon: Create strategy for 1v1 based on Luna's skills
 To Do:
-* [ ] TEAM: Finish Test Plan for Business Lecture
 * [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
-* [ ] Ammon: Create strategies based on Luna's skills
-* [ ] Andrew: Kicker & Kalman Filters (synchronize clocks
+* [ ] Andrew: Kicker & Kalman Filters (synchronize clocks)
 * [ ] Luna: Enhance movement libraries in Python in prep for next competition
 
 ## 3 March 2015 ##
