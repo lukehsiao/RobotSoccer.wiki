@@ -16,6 +16,7 @@ Quick Links:
 Quick Links:
   * [[How to get Internet and SSH on the RPi or Odroid]]
   * [[How to Setup the Robot for Motion Development]]
+  * [[How to run the vision code for ROS]]
 
 ### [[/images/database.png]] Technical Documentation
 Quick Links:  
