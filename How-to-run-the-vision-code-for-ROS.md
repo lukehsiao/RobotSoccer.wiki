@@ -5,11 +5,8 @@ We've been using the Eclipse IDE for vision code development for convenience. Ho
 
 ### How to build and run from terminal:
 1. Open terminal and change directory to /Documents/RobotSoccer/catkin_ws
-2. Build the files by running 
-    ```
-    catmake
-    ```
-3. Make sure the roscore is running in a separate terminal.
+2. Build the files by running ```catmake```  
+3. Make sure the roscore is running in a separate terminal. To do this, open a separate terminal, change to the same directory, and run ```roscore```.
 4. Run ```rossetup```
 5. Run ```rosrun robot_soccer computer_vision```
 
