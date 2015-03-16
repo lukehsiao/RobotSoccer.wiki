@@ -17,6 +17,7 @@ Quick Links:
   * [[How to get Internet and SSH on the RPi or Odroid]]
   * [[How to Setup the Robot for Motion Development]]
   * [[How to run the vision code for ROS]]
+  * [[How to view IP Addresses on Robot Soccer]]
 
 ### [[/images/database.png]] Technical Documentation
 Quick Links:  
