@@ -9,6 +9,7 @@ HIGH PRIORITY To Do:
 * [ ] Refactor Python code (use subfolders)
 * [ ] Add ball prediction to the location management (we don't want to miss the ball like last time!)
 * [ ] Implement the kicker (nearly done)
+* [ ] Vision: give coordinates of the center of the robots
 * [ ] Fine tune behavior when robot/ball is right next to goal (add angle!)
 
 
