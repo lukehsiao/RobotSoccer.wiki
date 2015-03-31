@@ -2,6 +2,15 @@
 This page contains minutes for all the team's project meetings, organized by date.  
 
 ---
+## 31 March 2015 ##
+It's been too long since we've met. We're still the #1 spot, but we have some high priority tasks to accomplish in order to keep it that way.
+
+HIGH PRIORITY To Do:
+* [ ] Refactor Python code (use subfolders)
+* [ ] Add ball prediction to the location management (we don't want to miss the ball like last time!)
+* [ ] Implement the kicker (nearly done)
+* [ ] Fine tune behavior when robot/ball is right next to goal (add angle!)
+
 
 ## 12 March 2015 ##
 Design Review 2 is done. Andrew has done a lot of work with the Kalman filters and has significantly enhanced our calibration scripts. We also were able to win at the first 1v1 robot competition! 
@@ -12,7 +21,7 @@ To Do:
 * [ ] Luke: Add home/away and saving settings to Vision Code, then *optimize like crazy*.
 * [ ] Andrew: Kicker & Kalman Filters (synchronize clocks)
 * [ ] Luna: Enhance movement libraries in Python in prep for next competition
-* [ ] TEAM: Make another backup of the Odroid SD Card
+* [x] TEAM: Make another backup of the Odroid SD Card
 
 ## 10 March 2015 ##
 As a class, we've progressed to the point of nearly having well-defined jersey specifications. We've decided the general space and the individual colors for each. 
