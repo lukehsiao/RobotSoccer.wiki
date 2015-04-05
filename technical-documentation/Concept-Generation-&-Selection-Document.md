@@ -2,26 +2,26 @@
 Robot Soccer | Team Vektor Krum
 
 ## Introduction ##
-The goal of this project is to develop two autonomous soccer-playing robots. These two-robot teams will compete with each other on a 10 feet by 5 feet field. Both sides of the field will contain goals that are 2 feet wide.
+The goal of this project is to develop an autonomous soccer-playing robot. These robots will compete with each other on a 10 feet by 5 feet field. Both sides of the field will contain goals that are 2 feet wide.
 
 Robot soccer requires true system-level design. Our team must integrate a wireless communication system, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Second, the overall project is much too ambitious for a single student, so teamwork is essential.
 
 ### Purpose ###
-The purpose of this document is to outline the process we used to make important design decisions regarding our team of Robots. This document also specifies the facts and the critical assumption we made while creating our design. We incorporated the priorities and specifications we outlined in the Functional Specification Document. For critical design areas like the kicking system and materials, we evaluated several different options, weighed each criteria on it's importance, and compared alternative concepts to a baseline. This document contains the reasoning behind our decisions and explanations of how we made our final design choices.
+The purpose of this document is to outline the process we used to make important design decisions regarding our robots. This document also specifies the facts and the critical assumption we made while creating our design. We incorporated the priorities and specifications we outlined in the Functional Specification Document. For critical design areas like the kicking system and materials, we evaluated several different options, weighed each criteria on it's importance, and compared alternative concepts to a baseline. This document contains the reasoning behind our decisions and explanations of how we made our final design choices.
 
 ### Process Description ###
 For each of the critical design areas of our robot, we determined a set of criteria from our functional specifications and customer needs. We used these criteria to weigh various metrics and how well they met our specifications. We then compared several different alternative designs using the same set of criteria. From this data, we generated a scoring matrix to visually show which criteria was used, what baseline was used, and how effective each alternative was. The alternative concept with the highest score based on our criteria was selected and used in our final product.
 
 ## Body of Facts ##
-This section contains both facts and assumptions that were made during the design of our Robot.
+This section contains both facts and assumptions that were made during the design of our robot.
 
 ### Facts ###
 To compete in BYU's Robot Soccer Competition:
-  * Build a pair of competitive autonomous robots.
+  * Build a a competitive, autonomous, soccer-playing robot.
   * Develop a computer vision algorithm that takes frames from an overhead camera of the entire playing field and be able to extract important location information.
   * Compete on a 10ft x 5ft, walled soccer field.
-  * Ensure robots fit within an 8"x8"x10" cylinder.
-  * Design a jersey that can accept a home or away team color. Each team will be assigned a different color.
+  * Ensure robots fit within an 8"x10" cylinder.
+  * Design a jersey that jersey specifications and colors. Each robot will be assigned a different color.
   * Robots will not observe the off sides rule.
   * Robots must be robust. Parts being dropped on the field is a violation.
   * Robots cannot damage other robots, the ball, field, or spectators.
@@ -45,8 +45,8 @@ In order to accomplish this we will need subsystems that support the following:
   
 **Computer Vision**:
 Using the camera feed from the overhead camera, be able to:
-  * Identify the location and orientation of both enemy team robots.
-  * Identify the location and orientation of both home team robots.
+  * Identify the location and orientation of the enemy team robot.
+  * Identify the location and orientation of the home team robot.
   * Identify the location of the ball.
   * Identify the boundaries of the playing field.
   * Be able to differentiate between home and away teams, as well and the two robots on each time.
