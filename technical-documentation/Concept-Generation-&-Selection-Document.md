@@ -52,7 +52,6 @@ Using the camera feed from the overhead camera, be able to:
   * Be able to differentiate between home and away teams, as well and the two robots on each time.
   
 **System Architecture and Artificial Intelligence**:
-  * Coordinate motion between the two robots productively.
   * Be able to intelligently determine the best strategy to take given the score and computer vision data.
   * Outperform opponents.
   * Use filters to estimate state positions of the field.
