@@ -66,7 +66,6 @@ Priority: 1 = Very High, 2 = High, 3 = Moderate, 4 = Low
 |   12   | High cross compatibility with common protocols         | Common communication standards and software are used (e.g., WiFi, Linux, C++)   |     4    |
 |   13   | The system is simple                                   | Software has a minimal amount of code and the robot has minimal components.     |     2    |
 |   14   | Vision algorithms are accurate and fast                | Computer vision software can precisely and accurate location robots and ball.   |     1    |
-|   15   | Robots can dribble the ball                            | Robot must maintain control of the ball when maneuvering.                       |     1    |
 
 
 ## Product Specifications ##
