@@ -29,9 +29,9 @@ Design Review 2 is done. Andrew has done a lot of work with the Kalman filters a
 Completed:
 
 To Do:
-* [ ] Luke: Add home/away and saving settings to Vision Code, then *optimize like crazy*.
-* [ ] Andrew: Kicker & Kalman Filters (synchronize clocks)
-* [ ] Luna: Enhance movement libraries in Python in prep for next competition
+* [x] Luke: Add home/away and saving settings to Vision Code, then *optimize like crazy*.
+* [x] Andrew: Kicker & Kalman Filters (synchronize clocks)
+* [x] Luna: Enhance movement libraries in Python in prep for next competition
 * [x] TEAM: Make another backup of the Odroid SD Card
 
 ## 10 March 2015 ##
@@ -61,7 +61,7 @@ Completed:
 * [x] Andrew: First implementation of Kalman filter is done
 
 To Do:
-* [ ] TEAM: Finish Test Plan for Business Lecture
+* [x] TEAM: Finish Test Plan for Business Lecture
 * [ ] Luke: Study Kalman filters and gain a basic understanding of what everyone else is working on.
 * [ ] Ammon: Launch file for ROS nodes. Start working w/ AI.
 * [ ] Andrew: Kicker & Kalman Filters (synchronize clocks
@@ -103,8 +103,8 @@ To Do:
 To Do:
 * [x] Team: Gantt Chart for 490 Business Lecture
 * [x] Clover: Learn how to do camera calibration to correct for the fish-eye effect.
-* [ ] Luke: Correct Fish-eye
-* [ ] Ammon: Camera streaming, launch file for ROS nodes. Start working w/ AI.
+* [x] Luke: Correct Fish-eye
+* [x] Ammon: Camera streaming, launch file for ROS nodes. Start working w/ AI.
 * [ ] Andrew: Kicker
 * [ ] Luna: Movement libraries in Python.
 
