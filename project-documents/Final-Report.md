@@ -1,33 +1,33 @@
 # Final Report
 
-  ## Executive Summary
+## Executive Summary
 
-  ## Introduction
+## Introduction
 
-    ### Project Description
+### Project Description
 
-    ### Purpose
+### Purpose
 
-    ### Standards
+### Standards
 
-    ### Block Diagram of Final Design
+### Block Diagram of Final Design
 
-  ## Project Breakdown
+## Project Breakdown
 
-    ### Mechanical System
+### Mechanical System
 
-    ### Computer Vision
+### Computer Vision
 
-    ### Motion Control
+### Motion Control
 
-    ### Artificial Intelligence
+### Artificial Intelligence
 
-  ## Conclusion
+## Conclusion
 
-  ## Appendix A: Functional Specification Document
+## Appendix A: Functional Specification Document
 
-  ## Appendix B: Concept Generation & Selection Document
+## Appendix B: Concept Generation & Selection Document
 
-  ## Appendix C: Project Schedule
+## Appendix C: Project Schedule
 
-  ## Appendix D: Outline of GitHub Repository and Platform
+## Appendix D: Outline of GitHub Repository and Platform
