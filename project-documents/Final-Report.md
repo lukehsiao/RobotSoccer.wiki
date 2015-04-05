@@ -122,9 +122,12 @@ Within the system architecture, software played an important role in the functio
 ## Conclusion
 
 ## Appendix A: Functional Specification Document
+[[Functional Specification]]
 
 ## Appendix B: Concept Generation & Selection Document
+[[Concept Generation & Selection Document]]
 
 ## Appendix C: Project Schedule
+[TODO, add link]
 
 ## Appendix D: Outline of GitHub Repository and Platform
