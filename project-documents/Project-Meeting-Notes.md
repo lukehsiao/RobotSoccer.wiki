@@ -2,6 +2,16 @@
 This page contains minutes for all the team's project meetings, organized by date.  
 
 ---
+## 2 April 2015 ##
+We lost a competition for the first time this week! We have the kicker implemented, and it is pretty smooth and powerful. However, the algorithm does not allow our robot to defend as aggressively, giving other teams enough time to score w/ their more basic algorithms. We've also finalized the decision that the last competition will be 1 v 1.
+
+To Do:
+* [ ] Improve our tactics to be more competitive.
+* [ ] Add ball prediction to the location management (we don't want to miss the ball like last time!)
+* [ ] Trim down our metrics to adapt for the change in the final competition (moving to 1v1).
+* [ ] Create Final Presentation
+* [ ] Create Final Report
+
 ## 31 March 2015 ##
 It's been too long since we've met. We're still the #1 spot, but we have some high priority tasks to accomplish in order to keep it that way.
 
