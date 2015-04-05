@@ -6,11 +6,11 @@ This page contains minutes for all the team's project meetings, organized by dat
 It's been too long since we've met. We're still the #1 spot, but we have some high priority tasks to accomplish in order to keep it that way.
 
 HIGH PRIORITY To Do:
-* [ ] Refactor Python code (use subfolders)
+* [x] Refactor Python code (use subfolders)
 * [ ] Add ball prediction to the location management (we don't want to miss the ball like last time!)
-* [ ] Implement the kicker (nearly done)
-* [ ] Vision: give coordinates of the center of the robots
-* [ ] Fine tune behavior when robot/ball is right next to goal (add angle!)
+* [x] Implement the kicker (nearly done)
+* [x] Vision: give coordinates of the center of the robots
+* [x] Fine tune behavior when robot/ball is right next to goal (add angle!)
 
 
 ## 12 March 2015 ##
