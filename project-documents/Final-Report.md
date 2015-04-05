@@ -46,6 +46,25 @@ Within the system architecture, software played an important role in the functio
 
 #### Artificial Intelligence
 
+## Summary of Metrics
+
+| Metric # | Req. #   | Metric                                                                    | Ideal | Margin  |  Units             |
+|:--------:|:---------|:--------------------------------------------------------------------------|:-----:|:-------:|:------------------:|
+|    1     | 2,5      | Goals scored minus conceded goals                                         | >2    | >0      | goals              |
+|    2     | 5        | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | percent            |
+|    3     | 3,14,5   | Maximum difference between calculated positions and actual positions      | <1    | <5      | cm                 |
+|    4     | 9        | Maximum total cost of all components of both robots                       | <25   | <50     | USD                |
+|    5     | 13       | Maximum number of physical components in each robot                       | <10   | <15     | components         |
+|    6     | 6,5      | Maximum speed of robot in one direction                                   | >200  | >100    | cm/s               |
+|    7     | 13,10,11 | Number of lines of code (total)                                           | <5000 | <8000   | lines              |
+|    8     | 6,4      | Maximum weight of a single robot                                          | <5    | <8      | kg                 |
+|    9     | 4        | Minimum battery life while robot spins in place                           | >60   | >30     | minutes            |
+|    10    | 7        | Minimum weight that robot can withstand uninjured                         | >8    | >5      | kgs                |
+|    11    | 3        | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | percent            |
+|    12    | 1        | Compliance to the rules                                                   | 100   | 100     | percent            |
+|    13    | 8        | Beta customer ratings on product aesthetics                               | >8    | >6      | scale from 1 to 10 |
+|    14    | 12       | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | percent            |
+
 ## Conclusion
 
 ## Appendix A: Functional Specification Document
