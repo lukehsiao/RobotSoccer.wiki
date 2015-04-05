@@ -3,6 +3,7 @@
 ### [[/images/help.png]] About Robot Soccer
 Quick Links:  
   * [[Functional Specification]]
+  * [[Final Report]]
 
 ### [[/images/users.png]] Project & Team Pages
 Quick Links:
