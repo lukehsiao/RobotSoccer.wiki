@@ -50,6 +50,115 @@ The table below specifies our customers requirements. We have ranked them by pri
 
 Priority: 1 = Very High, 2 = High, 3 = Moderate, 4 = Low
 
+<table>
+<thead>
+<tr>
+<th align="center">Req. #</th>
+<th align="left">Customer Statement</th>
+<th align="left">Interpreted Need</th>
+<th align="center">Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="left">Follow the rules of the game</td>
+<td align="left">Robot's AI must abide the BYU competition rules.</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="left">Win the game</td>
+<td align="left">Robot must be competitive and be able to score on the opposing team.</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="left">Be able to kick into the goal from any field position</td>
+<td align="left">Robot must be able to find goal and kick with enough strength to reach the goal.</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="left">Batteries last the whole match</td>
+<td align="left">Robot should be power efficient to maximize battery life.</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="left">Robots work together as a team</td>
+<td align="left">Robots should be aware of each other and use coordinated 2-robot tactics.</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="left">Robots can block shots from going in goal</td>
+<td align="left">Robots can maneuver between ball and goal from any arbitrary position.</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="left">Robots are agile and move quickly</td>
+<td align="left">Robots can move in any direction, change direction quickly, and have high speed.</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="left">Robots are robust</td>
+<td align="left">Robots can survive being hit by ball or other robots without issues.</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="left">Robots look cool</td>
+<td align="left">Robots appearance well designed and constructed with precision.</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="left">Robots are not expensive</td>
+<td align="left">Robots use commercially available, low-cost components.</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="left">Robots have an easy to use API</td>
+<td align="left">Software is well organized and clear documentation is available.</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="center">12</td>
+<td align="left">Easy to add and modify tactics</td>
+<td align="left">Software is extensible so tactics can be added/modified without breaking it.</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="center">13</td>
+<td align="left">High cross compatibility with common protocols</td>
+<td align="left">Common communication standards and software are used (e.g., WiFi, Linux, C++)</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="center">14</td>
+<td align="left">The system is simple</td>
+<td align="left">Software has a minimal amount of code and the robot has minimal components.</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="center">15</td>
+<td align="left">Vision algorithms are accurate and fast</td>
+<td align="left">Computer vision software can precisely and accurate location robots and ball.</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">16</td>
+<td align="left">Robots can dribble the ball</td>
+<td align="left">Robot must maintain control of the ball when maneuvering.</td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+
 | Req. # | Customer Statement                                     |  Interpreted Need                                                               | Priority |
 |:------:|:-------------------------------------------------------|:--------------------------------------------------------------------------------|:--------:|
 |   1    | Follow the rules of the game                           | Robot's AI must abide the BYU competition rules.                                |     1    |
