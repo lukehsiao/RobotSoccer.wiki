@@ -23,6 +23,8 @@ Quick Links:
   * [[How to run the vision code for ROS]]
   * [[How to view IP Addresses on Robot Soccer]]
 
+If you couldn't find a guide to your issue here, be sure to check the [GitHub Issues](https://github.com/lukehsiao/RobotSoccer/issues)
+
 ### [[/images/database.png]] Technical Documentation
 Quick Links:  
   * [[Concept Generation & Selection Document]]
