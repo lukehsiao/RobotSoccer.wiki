@@ -1,12 +1,12 @@
 # Functional Specification Document for Robot Soccer #
 
 ## Introduction ##
-This document defines the features and specifications of a pair of soccer-playing robots. It also analyzes customer needs and how well the product meets these needs. This document serves as an outline for our product, and will be updated as new information becomes available. Our customers are interdisciplinary researchers who will use this robot to study control systems, system architecture, robotics, and artificial intelligence.
+This document defines the features and specifications of a soccer-playing robot. It also analyzes customer needs and how well the product meets these needs. This document serves as an outline for our product, and will be updated as new information becomes available. Our customers are interdisciplinary researchers who will use this robot to study control systems, system architecture, robotics, and artificial intelligence.
 
 #### Background ####
 Robot Soccer is an international phenomenon, with elite teams from all over the world gather to pit technique, strategy, and brawn against each other to earn victory on the soccer field. There are currently two international organizations that regulate robot soccer competitions: The [Federation of International Robot-soccer Association](http://en.wikipedia.org/wiki/Federation_of_International_Robot-soccer_Association) (FIRA) and [RoboCup](http://en.wikipedia.org/wiki/RoboCup). Both of these organizations were founded in 1997 and have continued to gain international popularity.
 
-Brigham Young University also hosts a robot soccer competition. Our robot soccer project is designed to be a dominant and competitive team in our BYU competition. This project is the second iteration of the senior project since it was put on hiatus and will involve completely new hardware components.
+Brigham Young University also hosts a robot soccer competition. Our robot soccer project is designed to be a dominant and competitive team in our BYU competition. This project is the second iteration of the senior project since it was put on hiatus and will involve completely new hardware components. Note that this semester, the final competition will be 1v1 rather than the original 2v2 to allow us time to properly develop and explore the new hardware components.
 
 #### Product Description ####
 Robot soccer requires true system-level design. Our team must integrate a wireless communication system, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Second, the overall project is much too ambitious for a single student, so teamwork is essential.
@@ -15,11 +15,11 @@ The overall layout of the project is shown in the figure below.
 
 [[/images/block-diagram.jpg]]
 
-The robots will be competing 2 vs. 2 on small, walled soccer field. The field will be approximately 5 feet wide by 10 feed long. Goals will be 2 feet wide. An overhead camera will provide images to each team's base computer to allow algorithms to compute the location and orientation of the four robots and the ball. This information will then be streamed via wireless communication to the individual robots, who posses the artificial intelligence to analyze the data and make a competitive play.
+The robots will be competing 1 vs. 1 on a small, walled soccer field. The field will be approximately 5 feet wide by 10 feed long. Goals will be 2 feet wide. An overhead IP camera will provide a video stream to each team's base computer to allow vision algorithms to compute the location and orientation of the two robots and the ball. This information will then be streamed via WiFi to the individual robots, who posses the artificial intelligence to analyze the data and make a competitive play.
 
-Our project is to design the robot system, as well as the image processing software. These robots will be completely autonomous and will require no human interaction after being activated and placed on the playing field. The scope of our project will involve mechanical design, computer vision, motion control systems, artificial intelligence, and system architecture. Most importantly, all of these systems will work seamlessly together while following the pre-programmed game rules.
+Our project is to design the robot system, as well as the computer vision software. These robots will be completely autonomous and will require no human interaction after being activated and placed on the playing field. The scope of our project will involve mechanical design, computer vision, motion control systems, artificial intelligence, and system architecture. Most importantly, all of these systems will work seamlessly together while following the pre-programmed game rules.
 
-Our robots will consist of several subsystems. Processing will be done on an [ODROID-U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275) running Linux off of a microSD card. We will use Robot Operating System (ROS) to allow inter-process communication. All our robots will be equipped with a USB WiFi adapter to allow communication. Our robots will be powered by two 7.2 V NiMH batteries connected in series. Mobility will be provided by 3 omnidirectional wheels driven by motors. The [Roboclaw 2x5A board](https://www.pololu.com/product/1495) will be used to control the motors. Finally, the robot will include a solenoid-powered kicker and dribbling bar to allow it to control and shoot the ball.
+Our robots will consist of several subsystems. Processing will be done on an [ODROID-U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275) running Ubuntu Linux from a microSD card. We will use Robot Operating System (ROS) to allow inter-process communication. All our robots will be equipped with a USB WiFi adapter to allow communication. Our robots will be powered by two 7.2 V NiMH batteries connected in series. Mobility will be provided by 3 omnidirectional wheels driven by motors. The [Roboclaw 2x5A board](https://www.pololu.com/product/1495) will be used to control the motors. Finally, the robot will include a solenoid-powered kicker to allow it to shoot the ball at a distance.
 
 ## Project Requirements ##
 Our project will need to meet requirements specified by both the BYU robot soccer competition and our customers. To design the best product possible, we gathered input from our customers and studied the competition rules. Our customers have provided several different constraints. Some are more important to the success of the project than others. Furthermore, some would require more resources than we have available for this project in our current time frame. 
@@ -43,6 +43,7 @@ One set of requirements come directly from the rules of the BYU robot soccer com
   * We will not observe the traditional off-sides rule.
   * Robots cannot drop parts on the field
   * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
+  * Robots must be able to be "reset" in under 15 seconds to resume play after time-outs or halves of the game. 
 
 #### Point Evaluation of Customer Needs ####
 The table below specifies our customers requirements. We have ranked them by priority. 
