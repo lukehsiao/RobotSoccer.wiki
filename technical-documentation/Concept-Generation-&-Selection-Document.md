@@ -43,13 +43,13 @@ In order to accomplish this we will need subsystems that support the following:
   * Interpret the encoders on the RoboClaw to allow precise movements.
   * Plan and execute routes quickly.
   
-**Computer Vision**:
+**Computer Vision**:  
 Using the camera feed from the overhead camera, be able to:
   * Identify the location and orientation of the enemy team robot.
   * Identify the location and orientation of the home team robot.
   * Identify the location of the ball.
   * Identify the boundaries of the playing field.
-  * Be able to differentiate between home and away teams, as well and the two robots on each time.
+  * Be able to differentiate between home and away teams.
   
 **System Architecture and Artificial Intelligence**:
   * Be able to intelligently determine the best strategy to take given the score and computer vision data.
