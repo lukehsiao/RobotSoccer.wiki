@@ -98,6 +98,9 @@ The subsections below highlight the major design areas associated with our robot
 ##### Description
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
+###### Fabrication Processing
+[TODO describe how the robot was made (what tools, etc)]
+
 ##### Challenges and Solutions
 1. How to implement the kicking system.
 2. Converting between different logic levels and voltages.  
