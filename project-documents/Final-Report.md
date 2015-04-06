@@ -85,11 +85,11 @@ One set of requirements come directly from the rules of the BYU robot soccer com
       * Penalties and warnings will be called at the sole discretion of the referee.
 
 #### Block Diagram of Final Design
-###### System Architecture
+##### System Architecture
 The overall system architecture is outline by the block diagram below.
 [[/images/functional_diagram.png]]
 
-###### Software Architecture
+##### Software Architecture
 Within the system architecture, software played an important role in the function of our robot. To maximize our ability to develop robust artificial intelligence algorithms, we utilized the software architecture below.
 [[/images/software_architecture.png]]
 
@@ -99,10 +99,10 @@ The overall goal of the project was to build an intelligent, autonomous robot. I
 The subsections below highlight the major design areas associated with our robot. Each area is described and major design challenges and our solutions are outlined. [TODO the more figures/pictures the better]
 
 #### Mechanical System
-###### Description
+##### Description
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
-###### Challenges and Solutions
+##### Challenges and Solutions
 1. How to implement the kicking system.
 2. Converting between different logic levels and voltages.  
 3. Manufacturing the robot and 3D printed shell.  
@@ -110,10 +110,10 @@ This subsection encapsulates the design and fabrication of our physical robot an
 
 
 #### Computer Vision
-###### Description
+##### Description
 Luke Hsiao lead development on our Computer Vision algorithms. This subsection was responsible for all of the processing from connecting and getting video from the overhead IP camera to sending relevant location data to our robot. The task was accomplished using a multi-threaded C++ program and the OpenCV libaries.
 
-###### Challenges and Solutions
+##### Challenges and Solutions
 1. Latency between getting an image and sending data.  
     * Solution: By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduces our latency to about 100ms.
 2. Easily recognizing all of the different robots.  
@@ -123,10 +123,10 @@ Luke Hsiao lead development on our Computer Vision algorithms. This subsection w
 
 
 #### Motion Control
-###### Description
+##### Description
 Luna Zhang led motion control development. Motion control was responsible for creating low-level movement libraries that communicated with the RoboClaws. These libraries would provide very basic skills that the higher-level AI code could then utilize. 
 
-###### Challenges and Solutions
+##### Challenges and Solutions
 1. PID Control of the RoboClaws.  
 2. Kalman Filtering  
 3. Closed loop processing  
@@ -134,10 +134,10 @@ Luna Zhang led motion control development. Motion control was responsible for cr
     * Solution: [TODO talk about the matrix multiplication stuff]
 
 #### Artificial Intelligence
-###### Description
+##### Description
 Ammon Gruwell led the development of our AI. AI was responsible for developing higher-level gameplay tactics and decision-making utilizing the lower-level utilities provided by motion control. In addition, Ammon created our ROS architecture to ensure that all of our systems could communicate properly.
 
-###### Challenges and Solutions
+##### Challenges and Solutions
 1. Communication between ROS nodes.  
 2. Organization of AI software in Python.  
 3. Communication between processes within AI.   
@@ -165,6 +165,9 @@ After the development of our robot, we followed our test plan to quantitively de
 
 ## Conclusion
 [TODO What went well, what areas would we do differently?]
+
+#### Thing 1
+#### Thing 2
 
 ## Appendix A: Functional Specification Document
 [[Functional Specification]]
