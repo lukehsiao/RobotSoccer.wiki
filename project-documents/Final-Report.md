@@ -158,7 +158,7 @@ Within the system architecture, software played an important role in the functio
 
 
 ## Summary of Metrics
-After the development of our robot, we followed our test plan to quantitively determine how well our product met the functional specifications and metrics we determined in the early stages of development. The table below shows our actual values side-by-side our ideal and marginal values.  
+After the development of our robot, we followed our test plan to quantitatively determine how well our product met the functional specifications and metrics we determined in the early stages of development. The table below shows our actual values side-by-side our ideal and marginal values.  
 
 | Metric # | Metric                                                                    | Ideal | Margin  | **Actual** |  Units             |
 |:--------:|:--------------------------------------------------------------------------|:-----:|:-------:|:----------:|:------------------:|
