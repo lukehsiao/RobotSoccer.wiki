@@ -133,7 +133,7 @@ Luna Zhang led motion control development. Motion control was responsible for cr
 
 ###### Software/Hardware Interfacing
 [TODO what language was used? Why? Libraries needed? etc]
-[TODO add Andrews diagram of python processes here]
+[[/images/ai-diagram.png]]
 
 ##### Challenges and Solutions
 1. PID Control of the RoboClaws.  
