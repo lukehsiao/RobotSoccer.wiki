@@ -192,6 +192,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 [[Concept Generation & Selection Document]]
 
 ## Appendix C: Project Schedule
+Open image in new tab to see it full resolution.  
 [[/images/project-timeline.png]]
 
 ## Appendix D: Outline of GitHub Repository and Platform
