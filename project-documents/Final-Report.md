@@ -196,3 +196,12 @@ Open image in new tab to see it full resolution.
 [[/images/project-timeline.png]]
 
 ## Appendix D: Outline of GitHub Repository and Platform
+#### Why we chose GitHub
+##### Extensive Wiki Support
+Because we knew that the robot soccer project has kinks and unexpected challenges that are still being ironed out, we decided to go with a GitHub Wiki for our project/team documents from the get to. This way, it is not only easy to find and update documentation (rather than trying to track down the correct Word file), it will be open-source and available to future generations of students in this senior project to learn from and expand on.
+
+##### Issue Tracking
+On of the biggest challenges in engineering is keeping track of bugs and what their solutions were. GitHub has this functionality built in with great features like image uploading, tracking, code highlighting, etc. By using GitHub Issues, we have a permanent, searchable archive of the issues we encountered and what we needed to do to resolve them. This will also be a valuable resource for future engineers.
+
+##### Version Control
+When working as an engineering team, it's vital that everyone has the correct code, and that bug fixes can get distributed quickly. In addition, it's also crucial to be able to revert changes in case implementing a new idea results in breaking the old code. GitHub is a de facto industry standard for version control, with detailed commits, branching, version comparisons, and the ability to revert back to previous checkpoints.
