@@ -103,8 +103,8 @@ The subsections below highlight the major design areas associated with our robot
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
 ###### Challenges and Solutions
-1.
-2.
+1.  
+2.  
 
 
 #### Computer Vision
@@ -113,6 +113,7 @@ Luke Hsiao lead development on our Computer Vision algorithms. This subsection w
 
 ###### Challenges and Solutions
 1. Latency between getting an image and sending data.  
+    * Solution:?
 2. Easily recognizing all of the different robots.  
 3. Calibrating vision settings between runs.  
 
@@ -123,8 +124,8 @@ Luke Hsiao lead development on our Computer Vision algorithms. This subsection w
 ###### Challenges and Solutions
 
 #### Artificial Intelligence
-
 ###### Description
+Ammon Gruwell led the development of our AI. AI was responsible for developing higher-level gameplay tactics and decision-making utilizing the lower-level utilities provided by motion control. In addition, Ammon created our ROS architecture to ensure that all of our systems could communicate properly.
 
 ###### Challenges and Solutions
 
