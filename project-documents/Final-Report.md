@@ -1,7 +1,10 @@
 # Final Report
 
 ## Executive Summary
-[TODO add executive summary here]
+[TODO add executive summary here. Should provide a quick overview of the report and project.]
+
+## Table of Contents
+[TODO need to add a table of contents here...Can't do it in markdown. Need to do it on the document we turn in though.]
 
 ## Introduction
 
@@ -91,7 +94,7 @@ Within the system architecture, software played an important role in the functio
 [[/images/software_architecture.png]]
 
 ## Project Breakdown
-
+The subsections below highlight the major design areas associated with our robot. Each area is described and major design challenges and our solutions are outlined. [TODO the more figures/pictures the better]
 #### Mechanical System
 
 #### Computer Vision
@@ -102,24 +105,25 @@ Within the system architecture, software played an important role in the functio
 
 ## Summary of Metrics
 
-| Metric # | Req. #   | Metric                                                                    | Ideal | Margin  |  Units             |
-|:--------:|:---------|:--------------------------------------------------------------------------|:-----:|:-------:|:------------------:|
-|    1     | 2,5      | Goals scored minus conceded goals                                         | >2    | >0      | goals              |
-|    2     | 5        | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | percent            |
-|    3     | 3,14,5   | Maximum difference between calculated positions and actual positions      | <1    | <5      | cm                 |
-|    4     | 9        | Maximum total cost of all components of both robots                       | <25   | <50     | USD                |
-|    5     | 13       | Maximum number of physical components in each robot                       | <10   | <15     | components         |
-|    6     | 6,5      | Maximum speed of robot in one direction                                   | >200  | >100    | cm/s               |
-|    7     | 13,10,11 | Number of lines of code (total)                                           | <5000 | <8000   | lines              |
-|    8     | 6,4      | Maximum weight of a single robot                                          | <5    | <8      | kg                 |
-|    9     | 4        | Minimum battery life while robot spins in place                           | >60   | >30     | minutes            |
-|    10    | 7        | Minimum weight that robot can withstand uninjured                         | >8    | >5      | kgs                |
-|    11    | 3        | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | percent            |
-|    12    | 1        | Compliance to the rules                                                   | 100   | 100     | percent            |
-|    13    | 8        | Beta customer ratings on product aesthetics                               | >8    | >6      | scale from 1 to 10 |
-|    14    | 12       | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | percent            |
+| Metric # | Metric                                                                    | Ideal | Margin  | **Actual** |  Units             |
+|:--------:|:--------------------------------------------------------------------------|:-----:|:-------:|:----------:|:------------------:|
+|    1     | Goals scored minus conceded goals                                         | >2    | >0      | **>2**     | goals              |
+|    2     | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | >99    | percent            |
+|    3     | Maximum difference between calculated positions and actual positions      | <1    | <5      | <1     | cm                 |
+|    4     | Maximum total cost of all components of robot                             | <25   | <50     | <25    | USD                |
+|    5     | Maximum number of physical components in the robot                        | <10   | <15     | <10    | components         |
+|    6     | Maximum speed of robot in one direction                                   | >200  | >100    | >200   | cm/s               |
+|    7     | Number of lines of code (total)                                           | <5000 | <8000   | <5000  | lines              |
+|    8     | Maximum weight of a single robot                                          | <5    | <8      | <5     | kg                 |
+|    9     | Minimum battery life while robot spins in place                           | >60   | >30     | >60    | minutes            |
+|    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | >8     | kgs                |
+|    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | >99    | percent            |
+|    12    | Compliance to the rules                                                   | 100   | 100     | 100    | percent            |
+|    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | >8     | scale from 1 to 10 |
+|    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | 100    | percent            |
 
 ## Conclusion
+[TODO What went well, what areas would we do differently?]
 
 ## Appendix A: Functional Specification Document
 [[Functional Specification]]
