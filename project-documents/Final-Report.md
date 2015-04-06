@@ -98,7 +98,7 @@ The subsections below highlight the major design areas associated with our robot
 ##### Description
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
-###### Fabrication Processing
+###### Fabrication Process
 [TODO describe how the robot was made (what tools, etc)]
 
 ##### Challenges and Solutions
@@ -132,6 +132,7 @@ Luna Zhang led motion control development. Motion control was responsible for cr
 
 ###### Software/Hardware Interfacing
 [TODO what language was used? Why? Libraries needed? etc]
+[TODO add Andrews diagram of python processes here]
 
 ##### Challenges and Solutions
 1. PID Control of the RoboClaws.  
