@@ -180,7 +180,9 @@ After the development of our robot, we followed our test plan to quantitively de
 ## Conclusion
 [TODO What went well, what areas would we do differently?]
 
-#### Thing 1
+#### Importance of Having Well-defined Constraints
+[TODO discuss the benefits of having a defined vision spec, or a well-tested IP camera, etc at the get go, rather than halfway through the semester]
+
 #### Thing 2
 
 ## Appendix A: Functional Specification Document
