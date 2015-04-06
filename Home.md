@@ -29,7 +29,7 @@ If you couldn't find a guide to your issue here, be sure to check the [GitHub Is
 Quick Links:  
   * [[Concept Generation & Selection Document]]
   * [Software Architecture Block Diagram](http://lukehsiao.github.io/RobotSoccer/images/RobotSoccer_SoftwareArchitecture.png)
-  * [AI: Software Architecture](/images/database.png)
+  * [AI: Software Architecture](/images/software_architecture.png)
 
   
 
