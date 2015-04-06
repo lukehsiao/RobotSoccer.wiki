@@ -205,3 +205,6 @@ On of the biggest challenges in engineering is keeping track of bugs and what th
 
 ##### Version Control
 When working as an engineering team, it's vital that everyone has the correct code, and that bug fixes can get distributed quickly. In addition, it's also crucial to be able to revert changes in case implementing a new idea results in breaking the old code. GitHub is a de facto industry standard for version control, with detailed commits, branching, version comparisons, and the ability to revert back to previous checkpoints.
+
+#### Repository Organization
+In the root of our repository, you users can find the code for each of the subsections we outlined in our report.
