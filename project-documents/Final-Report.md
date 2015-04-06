@@ -103,8 +103,10 @@ The subsections below highlight the major design areas associated with our robot
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
 ###### Challenges and Solutions
-1.  
-2.  
+1. How to implement the kicking system.
+2. Converting between different logic levels and voltages.  
+3. Manufacturing the robot and 3D printed shell.  
+4. Fitting and mounting the components in an optimal way.  
 
 
 #### Computer Vision
@@ -113,23 +115,36 @@ Luke Hsiao lead development on our Computer Vision algorithms. This subsection w
 
 ###### Challenges and Solutions
 1. Latency between getting an image and sending data.  
-    * Solution:?
+    * Solution: By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduces our latency to about 100ms.
 2. Easily recognizing all of the different robots.  
 3. Calibrating vision settings between runs.  
+4. Lack of a standardized Vision Jersey.  
+5. Lack of a reliable overhead camera.  
 
 
 #### Motion Control
 ###### Description
+Luna Zhang led motion control development. Motion control was responsible for creating low-level movement libraries that communicated with the RoboClaws. These libraries would provide very basic skills that the higher-level AI code could then utilize. 
 
 ###### Challenges and Solutions
+1. PID Control of the RoboClaws.  
+2. Kalman Filtering  
+3. Closed loop processing  
+4. Converting vision data into useful information.  
+    * Solution: [TODO talk about the matrix multiplication stuff]
 
 #### Artificial Intelligence
 ###### Description
 Ammon Gruwell led the development of our AI. AI was responsible for developing higher-level gameplay tactics and decision-making utilizing the lower-level utilities provided by motion control. In addition, Ammon created our ROS architecture to ensure that all of our systems could communicate properly.
 
 ###### Challenges and Solutions
+1. Communication between ROS nodes.  
+2. Organization of AI software in Python.  
+3. Communication between processes within AI.   
+
 
 ## Summary of Metrics
+After the development of our robot, we followed our test plan to quantitively determine how well our product met the functional specifications and metrics we determined in the early stages of development. The table below shows our actual values side-by-side our ideal and marginal values.  
 
 | Metric # | Metric                                                                    | Ideal | Margin  | **Actual** |  Units             |
 |:--------:|:--------------------------------------------------------------------------|:-----:|:-------:|:----------:|:------------------:|
