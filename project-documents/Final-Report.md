@@ -89,10 +89,6 @@ One set of requirements come directly from the rules of the BYU robot soccer com
 The overall system architecture is outline by the block diagram below.
 [[/images/functional_diagram.png]]
 
-##### Software Architecture
-Within the system architecture, software played an important role in the function of our robot. To maximize our ability to develop robust artificial intelligence algorithms, we utilized the software architecture below.
-[[/images/software_architecture.png]]
-
 ## Project Breakdown
 The overall goal of the project was to build an intelligent, autonomous robot. In order to accomplish this goal, we broke down the design of our robot into four primary subsections: mechanical system, computer vision, motion control, and artificial intelligence. Each of our team members had subsection for which they were primarily responsible for. However, we also worked together to tackle challenges within subsections together.
 
@@ -111,7 +107,12 @@ This subsection encapsulates the design and fabrication of our physical robot an
 
 #### Computer Vision
 ##### Description
-Luke Hsiao lead development on our Computer Vision algorithms. This subsection was responsible for all of the processing from connecting and getting video from the overhead IP camera to sending relevant location data to our robot. The task was accomplished using a multi-threaded C++ program and the OpenCV libaries.
+Luke Hsiao lead development on our Computer Vision algorithms. This subsection was responsible for all of the processing from connecting and getting video from the overhead IP camera to sending relevant location data to our robot. 
+
+###### Software Architecture
+The task was accomplished using a multi-threaded C++ program and the OpenCV libaries and shown in the figure below [TODO]. C++ was chosen because it was familiar to all of our team members, and examples of implementing OpenCV functions were readily available. Our vision processing algorithm is shown in the block diagram below:
+
+[[/images/vision-diagram.png]]
 
 ##### Challenges and Solutions
 1. Latency between getting an image and sending data.  
@@ -126,6 +127,9 @@ Luke Hsiao lead development on our Computer Vision algorithms. This subsection w
 ##### Description
 Luna Zhang led motion control development. Motion control was responsible for creating low-level movement libraries that communicated with the RoboClaws. These libraries would provide very basic skills that the higher-level AI code could then utilize. 
 
+###### Software/Hardware Interfacing
+[TODO what language was used? Why? Libraries needed? etc]
+
 ##### Challenges and Solutions
 1. PID Control of the RoboClaws.  
 2. Kalman Filtering  
@@ -136,6 +140,12 @@ Luna Zhang led motion control development. Motion control was responsible for cr
 #### Artificial Intelligence
 ##### Description
 Ammon Gruwell led the development of our AI. AI was responsible for developing higher-level gameplay tactics and decision-making utilizing the lower-level utilities provided by motion control. In addition, Ammon created our ROS architecture to ensure that all of our systems could communicate properly.
+
+###### Software Architecture
+Within the system architecture, software played an important role in the function of our robot. To maximize our ability to develop robust artificial intelligence algorithms, we utilized the software architecture below.
+[[/images/software_architecture.png]]
+
+[TODO why python? Why organize it like we did in the figure shown above? etc]
 
 ##### Challenges and Solutions
 1. Communication between ROS nodes.  
