@@ -103,6 +103,7 @@ This subsection encapsulates the design and fabrication of our physical robot an
 
 ##### Challenges and Solutions
 1. How to implement the kicking system.
+    * Solution: [TODO add picture of kicking system]
 2. Converting between different logic levels and voltages.  
 3. Manufacturing the robot and 3D printed shell.  
 4. Fitting and mounting the components in an optimal way.  
