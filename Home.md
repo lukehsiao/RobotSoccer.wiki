@@ -11,6 +11,7 @@ Quick Links:
   * [[Project Plan & Schedule]]
   * [[Expenses]]
   * [[Business Homework]]
+  * [Project Timeline](/lukehsiao/RobotSoccer/wiki/images/project-timeline.png)
   
 
 ### [[/images/tools.png]] Setup Guide
@@ -28,10 +29,9 @@ If you couldn't find a guide to your issue here, be sure to check the [GitHub Is
 ### [[/images/database.png]] Technical Documentation
 Quick Links:  
   * [[Concept Generation & Selection Document]]
-  * [Software Architecture Block Diagram](http://lukehsiao.github.io/RobotSoccer/images/RobotSoccer_SoftwareArchitecture.png)
-  * [AI: Software Architecture](/images/software_architecture.png)
-
-  
+  * [System Diagram](/lukehsiao/RobotSoccer/wiki/images/functional_diagram.png)
+  * [AI: Software Architecture](/lukehsiao/RobotSoccer/wiki/images/software_architecture.png)
+  * [Computer Vision Block Diagram](/lukehsiao/RobotSoccer/wiki/images/vision-diagram.png)  
 
 ## Questions or need help?
 Check out our [[Talk to Us]] page for different ways of getting in touch.
