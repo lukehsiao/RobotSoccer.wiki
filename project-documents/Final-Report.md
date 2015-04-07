@@ -201,16 +201,19 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **>8**     | kgs                |
 |    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **95**     | percent            |
 |    12    | Compliance to the rules                                                   | 100   | 100     | **XX**     | percent            |
-|    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | **7**      | scale from 1 to 10 |
+|    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | **6.5**    | scale from 1 to 10 |
 |    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | **100**    | percent            |
 
 ## Conclusion
+As a team, we were able to meet [TODO] of our metrics and specifications. Although we were successful in the BYU robot soccer competition rounds, we were not able to achieve the ultimate level of play we had initially hoped for. For example, we had initially hoped to have time to create a competitive 2-robot team with refined and controlled tactics. Due to the progress of the class, however, we all agreed to focus on a 1v1 competition to allow teams to work over the challenges faced with just a single robot.
+
 [TODO What went well, what areas would we do differently?]
 
 #### Importance of Having Well-defined Constraints
 [TODO discuss the benefits of having a defined vision spec, or a well-tested IP camera, etc at the get go, rather than halfway through the semester]
 
-#### Thing 2
+#### Value of Technical Lectures
+[TODO discuss how it the lectures for ROS/OpenCV allowed us to get up and running quickly, but the lectures for Kalman filtering went over our heads and hindered proper implementation because so much time was spent instead on derivation.]
 
 ## Appendix A: Functional Specification Document
 [[Functional Specification]]
