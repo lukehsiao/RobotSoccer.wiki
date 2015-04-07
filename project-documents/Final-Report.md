@@ -1,7 +1,17 @@
 # Final Report
 
 ## Executive Summary
-[TODO add executive summary here. Should provide a quick overview of the report and project.]
+Robot Soccer is an international phenomenon, with elite teams from all over the world gather to pit technique, strategy, and brawn against each other to earn victory on the soccer field. There are currently two international organizations that regulate robot soccer competitions: The [Federation of International Robot-soccer Association](http://en.wikipedia.org/wiki/Federation_of_International_Robot-soccer_Association) (FIRA) and [RoboCup](http://en.wikipedia.org/wiki/RoboCup). Both of these organizations were founded in 1997 and have continued to gain international popularity.
+
+The nature of robot soccer requires teams to integrate wireless communication, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Consequently, Brigham Young University has decided to include it as a culminating senior project for electrical and computer engineering undergraduates. This year, BYU will hosted it's own 1v1 robot soccer competition utilizing new hardware components (e.g., new IP camera, Odroid U3, etc.). 
+
+Our purpose was to design, build, and refine a competitive, autonomous soccer-playing robot. Our goals were to successfully engineer an ecosystem and architecture for robot soccer development, and win as many competitions as possible.
+
+The first steps in achieving our goal was to understand the resources and constraints we were placed with. As we began to understand the hardware we were given and the software that was recommended (e.g., ROS, OpenCV), we were able to utilize a "thin-thread" model to begin to develop our system.
+
+Team Vektor Krum won [TODO] of [Total number of competitions]. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
+
+Ultimately, we were able to meet [TODO quantitized number] of our functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
 
 ## Table of Contents
 [TODO need to add a table of contents here...Can't do it in markdown. Need to do it on the document we turn in though.]
@@ -120,12 +130,17 @@ The task was accomplished using a multi-threaded C++ program and the OpenCV liba
 
 ##### Challenges and Solutions
 1. Latency between getting an image and sending data.  
-    * Solution: By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduces our latency to about 100ms.
-2. Easily recognizing all of the different robots.  
-3. Calibrating vision settings between runs.  
-4. Lack of a standardized Vision Jersey.  
-5. Lack of a reliable overhead camera.  
-
+    * Challenge: When the semester started, the BYU robot soccer competition did not have a well-tested solution for an overhead camera. Initially, an obsolete IP camera was provided that could only provide a single image every few seconds. USB webcams were tested and found to be to restricting because of the inability to share a camera between several users. It wasn't until about halfway through the semester that a quality IP camera was purchased that allowed for image calibration and sharing among several users. With the new camera, however, many teams still were seeing a couple of seconds of latency.
+    * Solution: We determined that the latency was caused by the processing being done on images, rather than by the IP camera or network itself. By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduced our latency to about 100ms.
+2. Easily recognizing all of the different robots.
+    * Challenge: The BYU competition did not have a defined standard for how robots were supposed to be marked to allow each team's vision algorithms to identify them. Consequently, each team had a unique style of vision jersey which worked for their algorithms, but didn't enable an opposing team to recognize their robot.
+    * Solution: After gaining experience implementing OpenCV color segmentation, all of the teams gathered and we proposed a standardized vision jersey. After some refinement from other teams, we were able to decide on a standard that was easy to process and allowed each team to recognize all of the robots on the field. 
+    
+    [[TODO /images/vision-jersey.png]]
+    
+3. Calibrating vision settings between runs.
+    * Challenge: When we initially created our vision algorithm, it required running a seperate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
+    * Solution: We created a file-format for saving and restoring calibration settings. At the beginning of each run, the user is allowed to tune the field dimensions and location, tweak the HSV values for each object on the field, and select a team. These settings are saved to a file between runs, allowing them to be easily changed, and allowing a user to skip through the calibration quickly if calibration was performed earlier. Furthermore, we included the ability to change teams (home vs away) in real-time by pressing specified keyboard keys during a competition.
 
 #### Motion Control
 ##### Description
@@ -133,7 +148,8 @@ Luna Zhang led motion control development. Motion control was responsible for cr
 
 ###### Software/Hardware Interfacing
 The programming language we used is Python. Compared to C/C++, it had a more comprehensive matrix library that made the motion control of our three-wheel robot much more simple to implement. In addition, the RoboClaws also provide low-level libraries in Python which simplified the development process. 
-[TODO what language was used? Why? Libraries needed? etc]
+
+In order to utilize the quad-core processor on the Odroid, we split our motion control algorithms into four Python processes as illustrated in the figure below.
 [[/images/ai-diagram.png]]
 
 ##### Challenges and Solutions
