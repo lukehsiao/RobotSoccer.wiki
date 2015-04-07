@@ -9,12 +9,9 @@ Our purpose was to design, build, and refine a competitive, autonomous soccer-pl
 
 The first steps in achieving our goal was to understand the resources and constraints we were placed with. As we began to understand the hardware we were given and the software that was recommended (e.g., ROS, OpenCV), we were able to utilize a "thin-thread" model to begin to develop our system.
 
-Team Vektor Krum placed 1st in 5 of 6 competitions thus far [TODO]. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
+Team Vektor Krum placed 1st in 5 of 6 competitions thus far. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
 
 Ultimately, we were able to meet 13 of our 14 functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
-
-## Table of Contents
-[TODO need to add a table of contents here...Can't do it in markdown. Need to do it on the document we turn in though.]
 
 ## Introduction
 
@@ -122,7 +119,7 @@ We could then put the 3D-printed shell on for protection during competitions:
     [[/images/kicker.jpg]]
 2. Converting between different logic levels and voltages  
     * Challenge: Our entire robot was powered from two 7.2 V NiMH batteries connected in series (a total of 14.4 V). However, several compoentns of our robot required different voltage levels. For example, the ODROID-U3 needs a 5V/2A input.
-    * Solution: To accomplish this task, we created a powerboard that stepped the 14.4V down to 5V for the encoders and Odroid. We also purchased a SparkFun Bi-directional Logic Level Converter which allowed us to convert between 3.3V and 5V signals. [TODO is this correct?]
+    * Solution: To accomplish this task, we created a powerboard that stepped the 14.4V down to 5V for the encoders and Odroid. We also purchased a SparkFun Bi-directional Logic Level Converter which allowed us to convert between 3.3V and 5V signals.
 3. Manufacturing the robot and 3D printed shell  
     * Challenge: We had a limited budget, and needed to be able to prototype robot pieces quickly.
     * Solution: To simplify the fabrication of our robot, we decided to use simple hexagonal plates. Because of their regular shape, it was easy to simply use the materials and tools available in our ECEn shop. To create the shell, we used a 3D printer to print two halves of the shell, which we then glued together. We needed to do it in two pieces because the 3D printer can only print small objects.
