@@ -219,6 +219,9 @@ As a team, we were able to meet [TODO] of our metrics and specifications. Althou
 
 [TODO What went well, what areas would we do differently?]
 
+#### Test-driven Development and Continuous Integration
+Although we wouldn't be able to apply test-driven development and continuous integration techniques to all aspects of our robot, it would have been very valuable to have a rigorous, robust suite of unit tests that would run automatically when changes were made. Once such system would have been Travis CI (www.travis-ci.org), which integrates with GitHub to provide continuous integration. It would have helped speed up our software development and increase our confidence in our code if we could verify that all the code still functioned properly after making changes.
+
 #### Importance of Having Well-defined Constraints
 [TODO discuss the benefits of having a defined vision spec, or a well-tested IP camera, etc at the get go, rather than halfway through the semester]
 
