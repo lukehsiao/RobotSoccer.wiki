@@ -130,7 +130,7 @@ We could then put the 3D-printed shell on for protection during competitions:
 Luke Hsiao lead development on our Computer Vision algorithms. This subsection was responsible for all of the processing from connecting and getting video from the overhead IP camera to sending relevant location data to our robot. 
 
 ###### Software Architecture
-The task was accomplished using a multi-threaded C++ program and the OpenCV libraries and shown in the figure below [TODO]. C++ was chosen because it was familiar to all of our team members, and examples of implementing OpenCV functions were readily available. Our vision processing algorithm is shown in the block diagram below:
+The task was accomplished using a multi-threaded C++ program and the OpenCV libraries. C++ was chosen because it was familiar to all of our team members, allowed for easy object-oriented design, and examples of implementing OpenCV functions were readily available. Our vision processing algorithm is shown in the block diagram below:
 
 [[/images/vision-diagram.png]]
 
@@ -138,7 +138,7 @@ When run, our program allowed the user to select the area of the field and tune 
 
 [[/images/during-calibration.png]]
 
-Ultimately, our vision program outputs relevant data on a cropped field as shown in the figure below:
+Ultimately, our vision program outputs relevant data on a cropped imaged of the field as shown in the figure below:
 [[/images/vision_output.png]]
 
 ##### Challenges and Solutions
@@ -217,16 +217,18 @@ After the development of our robot, we followed our test plan to quantitatively 
 ## Conclusion
 As a team, we were able to meet [TODO] of our metrics and specifications. Although we were successful in the BYU robot soccer competition rounds, we were not able to achieve the ultimate level of play we had initially hoped for. For example, we had initially hoped to have time to create a competitive 2-robot team with refined and controlled tactics. Due to the progress of the class, however, we all agreed to focus on a 1v1 competition to allow teams to work over the challenges faced with just a single robot.
 
-[TODO What went well, what areas would we do differently?]
+Over the course of the semester, we estimate that our team invested over 1000 hours of time in the development of our robot. During this time, we found that there were several items we wished we had approached differently both as a team and as a class. 
 
 #### Test-driven Development and Continuous Integration
 Although we wouldn't be able to apply test-driven development and continuous integration techniques to all aspects of our robot, it would have been very valuable to have a rigorous, robust suite of unit tests that would run automatically when changes were made. Once such system would have been Travis CI (www.travis-ci.org), which integrates with GitHub to provide continuous integration. It would have helped speed up our software development and increase our confidence in our code if we could verify that all the code still functioned properly after making changes.
 
 #### Importance of Having Well-defined Constraints
-[TODO discuss the benefits of having a defined vision spec, or a well-tested IP camera, etc at the get go, rather than halfway through the semester]
+One of the challenges we faced as a class was the lack of clear constraints early on in the semester. Many of the rules were carried over from the previous iteration of robot soccer and had to be modified. Although we learned valuable lessons as a class and as individuals by tackling these issues and proposing potential regulations, it also hindered the speed at which teams could develop their robot.
 
-#### Value of Technical Lectures
-[TODO discuss how it the lectures for ROS/OpenCV allowed us to get up and running quickly, but the lectures for Kalman filtering went over our heads and hindered proper implementation because so much time was spent instead on derivation.]
+#### The Critical Nature of Technical Lectures
+Robot soccer required us to not only utilize the skills and experiences we've gained in our education thus far, but also required us to jump into areas we hadn't yet explored. For example, computer vision or control systems were completely new subjects to many students in our class. Consequently, the technical lectures provided by Dr. Archibald and Dr. Beard were extremely valuable. Although we may have been able to reach the same level of progress on our own, it would have taken significantly more time. For example, the technical lectures on ROS and OpenCV provided both a high-level understanding of concepts and examples of how the concepts would be implemented. In contrast, the lectures of Kalman Filters seemed to provide high-level concepts but then left many students confused by the rigorous derivations and models. As a result, Kalman Filtering seems to be the most difficult challenge to the majority of the class. It may benefit future semesters of students if more time is spent on how implementation of a Kalman Filter could work, and how it could potentially be done in our robot soccer systems. This type of starting point would allow students who didn't take ECEn 483 catch up on concepts by viewing examples, and allow teams to progress more quickly to higher levels of competition.
+
+Overall, this was a deeply challenging and rewarding senior project. It truly was a culminating experience that combined skills we've developed in a broad range of undergraduate classes and added to them. While we would consider ourselves successful relative to the competition this semester, we believe that future semesters will be able to achieve much greater levels of competition and gameplay. We've created documentation, issue tracking, and a code repository specifically to help future generations of engineers get a head start.
 
 ## Appendix A: Functional Specification Document
 [[Functional Specification]]
@@ -235,7 +237,6 @@ Although we wouldn't be able to apply test-driven development and continuous int
 [[Concept Generation & Selection Document]]
 
 ## Appendix C: Project Schedule
-
 [[/images/project-timeline.png]]
 [Click here to view the timeline full-resolution](/lukehsiao/RobotSoccer/wiki/images/project-timeline.png).
 
