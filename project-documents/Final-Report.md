@@ -1,7 +1,17 @@
 # Final Report
 
 ## Executive Summary
-[TODO add executive summary here. Should provide a quick overview of the report and project.]
+Robot Soccer is an international phenomenon, with elite teams from all over the world gather to pit technique, strategy, and brawn against each other to earn victory on the soccer field. There are currently two international organizations that regulate robot soccer competitions: The [Federation of International Robot-soccer Association](http://en.wikipedia.org/wiki/Federation_of_International_Robot-soccer_Association) (FIRA) and [RoboCup](http://en.wikipedia.org/wiki/RoboCup). Both of these organizations were founded in 1997 and have continued to gain international popularity.
+
+The nature of robot soccer requires teams to integrate wireless communication, computer vision, feedback control, real-time programming, artificial intelligence, and mechanical design. Consequently, Brigham Young University has decided to include it as a culminating senior project for electrical and computer engineering undergraduates. This year, BYU will hosted it's own 1v1 robot soccer competition utilizing new hardware components (e.g., new IP camera, Odroid U3, etc.). 
+
+Our purpose was to design, build, and refine a competitive, autonomous soccer-playing robot. Our goals were to successfully engineer an ecosystem and architecture for robot soccer development, and win as many competitions as possible.
+
+The first steps in achieving our goal was to understand the resources and constraints we were placed with. As we began to understand the hardware we were given and the software that was recommended (e.g., ROS, OpenCV), we were able to utilize a "thin-thread" model to begin to develop our system.
+
+Team Vektor Krum placed 1st in [TODO 6 so far] of 8 competitions. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
+
+Ultimately, we were able to meet [TODO quantized number] of our functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
 
 ## Table of Contents
 [TODO need to add a table of contents here...Can't do it in markdown. Need to do it on the document we turn in though.]
@@ -23,35 +33,35 @@ The robots will be competing 1 vs. 1 on a small, walled soccer field. The field 
 
 Our project was to design the robot system, as well as the computer vision software. These robots will be completely autonomous and will require no human interaction after being activated and placed on the playing field. The scope of our project will involve mechanical design, computer vision, motion control systems, artificial intelligence, and system architecture. Most importantly, all of these systems will work seamlessly together while following the pre-programmed game rules.
 
-Our robot consists of several subsystems. Processing was done on an [ODROID-U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275) running Ubuntu Linux from a microSD card. We used Robot Operating System (ROS) to allow inter-process communication. Our robot was equipped with a USB WiFi adapter to allow communication. Our robot is powered by two 7.2 V NiMH batteries connected in series. Mobility is provided by 3 omnidirectional wheels driven by motors. The [Roboclaw 2x5A board](https://www.pololu.com/product/1495) is used to control the motors. Finally, the robot includes a solenoid-powered kicker to allow it to shoot the ball at a distance.
+Our robot consists of several subsystems. Processing was done on an [ODROID-U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275) running Ubuntu Linux from a microSD card. We used Robot Operating System (ROS) to allow inter-process communication. Our robot was equipped with a USB WiFi adapter to allow communication. Our robot is powered by two 7.2 V NiMH batteries connected in series. Mobility is provided by 3 omni-directional wheels driven by motors. The [RoboClaw 2x5A board](https://www.pololu.com/product/1495) is used to control the motors. Finally, the robot includes a solenoid-powered kicker to allow it to shoot the ball at a distance.
 
 #### Purpose
-The purpose of this document is to detail the results of the work that Team Vektor Krum did over the course of Winter Semester 2015. It will include detailed descriptions of the results of the project, review some of the challenges incountered and lessons learned, and discuss what we would do differently if we were approaching this project again.
+The purpose of this document is to detail the results of the work that Team Vektor Krum did over the course of Winter Semester 2015. It will include detailed descriptions of the results of the project, review some of the challenges encountered and lessons learned, and discuss what we would do differently if we were approaching this project again.
 
 #### BYU Competition Rules
 One set of requirements come directly from the rules of the BYU robot soccer competition:  
-  * Robots must fit within a cylinder of 8-inch diameter and 10-inch height
-  * The ball is a standard golf ball, the color will be determined by majority vote.
-  * The playing field is 5 feet wide by 10 feet long. The sides of the field are angled so that a ball cannot get stuck against the sides or corners.
-  * Goals will be 2 feet wide.
-  * Robots must be designed in a way that will not damage other robots, the playing field, or human spectators.
+  1. Robots must fit within a cylinder of 8-inch diameter and 10-inch height
+  2. The ball is a standard golf ball, the color will be determined by majority vote.
+  3. The playing field is 5 feet wide by 10 feet long. The sides of the field are angled so that a ball cannot get stuck against the sides or corners.
+  4. Goals will be 2 feet wide.
+  5. Robots must be designed in a way that will not damage other robots, the playing field, or human spectators.
       * Kickers are not allowed to shoot the ball hard enough to damage other players.
       * Robots must avoid collisions.
       * Any contact with a defender while in the defense area will be a violation
       * Outside the defense area, contact that noticeably changes a player's orientation, position, or motion will be a violation.
-  * We will not observe the traditional off-sides rule.
-  * Robots cannot drop parts on the field
-  * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
-  * Timing
+  6. We will not observe the traditional off-sides rule.
+  7. Robots cannot drop parts on the field
+  8. Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
+  9. Timing
       * A game will consist of two 90 second halves.
       * Half time will be 60 seconds.
       * There will be a 120 second break between games, with at most a 15 second grace period.
       * To signal that a team is ready, one team member raises his/her hand.
-  * Initial/Reset Positioning: At the beginning of play,
+  10. Initial/Reset Positioning: At the beginning of play,
       * The ball will be placed inside the center circle.
       * Teams will place their robots outside of the center circle, but on their half of the field.
       * Teams place their robots first, the ball is placed second.
-  * Time-outs
+  11. Time-outs
       * Each team can take (at most) one 15 sec time-out during each half.
       * Teams request a time-out to the referee. After a request has been made, referees will declare the time-out the first time when:
           * The ball is no longer moving.
@@ -61,11 +71,11 @@ One set of requirements come directly from the rules of the BYU robot soccer com
           * The ball is not inside one of the two goal boxes.
           * Both teams seem to be non-functioning.
       * After each time-out, play will resume from the initial/reset position.
-  * Interacting with Robots/Ball on the Field
+  12. Interacting with Robots/Ball on the Field
       * Teams are not allow to bump, nudge, kick, or touch the ball or the robots during play.
       * The only physical interaction with robots and the ball will be during time-outs or between play.
       * When the clock is running, team members are not allowed to touch their computers.
-  * Scoring
+  13. Scoring
       * A goal is scored when the ball breaks the plane of the back line of the goal box.
       * If a game ends in a tie, there will be a sudden death period lasting at most 90 seconds.
           * Play stops when the first goal is scored.
@@ -73,11 +83,11 @@ One set of requirements come directly from the rules of the BYU robot soccer com
           * There will be a 60 second break between normal play and the sudden death period.
           * If neither team scores during the sudden death period, the match will be determined by a coin toss.
           * The Home team calls the coin toss.
-  * Robot Appearance/Construction
+  14. Robot Appearance/Construction
       * The Uniform must be securely fastened to the top of the robot.
       * All cables, wires, batteries, etc. must remain inside the robot and out of view of the overhead camera.
       * Side panels must be sufficiently sturdy to keep the ball from being lodged inside the robot.
-  * Excessively Aggressive Play
+  15. Excessively Aggressive Play
       * Robots are to avoid collisions with other robots.
       * A robot that repeatedly causes substantive collisions may be penalized for excessively aggressive play.
       * The first offense will receive a verbal warning, with no stoppage of play.
@@ -99,11 +109,17 @@ The subsections below highlight the major design areas associated with our robot
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
 ###### Fabrication Process
-[TODO describe how the robot was made (what tools, etc)]
+After discussing a variety of features and materials as shown in our Concept Generation Document (see Appendix), we decided to construct our robot using aluminum platforms and a 3D-printed shell. This allowed us to pack the internals very compactly:
+[[/images/internal.jpg]]
+
+We could then put the 3D-printed shell on for protection during competitions:
+[[/images/shell.jpg]] 
 
 ##### Challenges and Solutions
 1. How to implement the kicking system.
-    * Solution: [TODO add picture of kicking system]
+    * Challenge: One of the most important features we wanted our robot to have was a powerful kicking system. [TODO add more]
+    * Solution: By using the bottom layer of our robot for RoboClaws and a solenoid-based kicker, we were able to create an accurate and consistent kicking system. We hooked the solenoid to a lever that then pushed a metal plate, as shown below.
+    [[/images/kicker.jpg]]
 2. Converting between different logic levels and voltages.  
 3. Manufacturing the robot and 3D printed shell.  
 4. Fitting and mounting the components in an optimal way.  
@@ -114,18 +130,26 @@ This subsection encapsulates the design and fabrication of our physical robot an
 Luke Hsiao lead development on our Computer Vision algorithms. This subsection was responsible for all of the processing from connecting and getting video from the overhead IP camera to sending relevant location data to our robot. 
 
 ###### Software Architecture
-The task was accomplished using a multi-threaded C++ program and the OpenCV libaries and shown in the figure below [TODO]. C++ was chosen because it was familiar to all of our team members, and examples of implementing OpenCV functions were readily available. Our vision processing algorithm is shown in the block diagram below:
+The task was accomplished using a multi-threaded C++ program and the OpenCV libraries and shown in the figure below [TODO]. C++ was chosen because it was familiar to all of our team members, and examples of implementing OpenCV functions were readily available. Our vision processing algorithm is shown in the block diagram below:
 
 [[/images/vision-diagram.png]]
 
+When run, our program allowed the user to select the area of the field and tune the color calibration of the robots and ball. Team orientation (home/away) could be manipulated in real-time using a keyboard button. Ultimately, our vision program outputs relevant data on a cropped field as shown in the figure below:
+[[/images/vision_output.png]]
+
 ##### Challenges and Solutions
 1. Latency between getting an image and sending data.  
-    * Solution: By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduces our latency to about 100ms.
-2. Easily recognizing all of the different robots.  
-3. Calibrating vision settings between runs.  
-4. Lack of a standardized Vision Jersey.  
-5. Lack of a reliable overhead camera.  
+    * Challenge: When the semester started, the BYU robot soccer competition did not have a well-tested solution for an overhead camera. Initially, an obsolete IP camera was provided that could only provide a single image every few seconds. USB webcams were tested and found to be to restricting because of the inability to share a camera between several users. It wasn't until about halfway through the semester that a quality IP camera was purchased that allowed for image calibration and sharing among several users. With the new camera, however, many teams still were seeing a couple of seconds of latency.
+    * Solution: We determined that the latency was caused by the processing being done on images, rather than by the IP camera or network itself. By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduced our latency to about 100ms.
+2. Easily recognizing all of the different robots.
+    * Challenge: The BYU competition did not have a defined standard for how robots were supposed to be marked to allow each team's vision algorithms to identify them. Consequently, each team had a unique style of vision jersey which worked for their algorithms, but didn't enable an opposing team to recognize their robot.
+    * Solution: After gaining experience implementing OpenCV color segmentation, all of the teams gathered and we proposed a standardized vision jersey. After some refinement from other teams, we were able to decide on a standard that was easy to process and allowed each team to recognize all of the robots on the field. The final vision jersey the class decided on is shown below, where the thinner strip indicates the front of the robot. This circle pattern could then be easily shaped to fit on all of the robots in our competition.
 
+    [[/images/vision_jersey.png]]
+    
+3. Calibrating vision settings between runs.
+    * Challenge: When we initially created our vision algorithm, it required running a separate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
+    * Solution: We created a file-format for saving and restoring calibration settings. At the beginning of each run, the user is allowed to tune the field dimensions and location, tweak the HSV values for each object on the field, and select a team. These settings are saved to a file between runs, allowing them to be easily changed, and allowing a user to skip through the calibration quickly if calibration was performed earlier. Furthermore, we included the ability to change teams (home vs away) in real-time by pressing specified keyboard keys during a competition.
 
 #### Motion Control
 ##### Description
@@ -133,7 +157,8 @@ Luna Zhang led motion control development. Motion control was responsible for cr
 
 ###### Software/Hardware Interfacing
 The programming language we used is Python. Compared to C/C++, it had a more comprehensive matrix library that made the motion control of our three-wheel robot much more simple to implement. In addition, the RoboClaws also provide low-level libraries in Python which simplified the development process. 
-[TODO what language was used? Why? Libraries needed? etc]
+
+In order to utilize the quad-core processor on the Odroid, we split our motion control algorithms into four Python processes as illustrated in the figure below.
 [[/images/ai-diagram.png]]
 
 ##### Challenges and Solutions
@@ -168,24 +193,27 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    2     | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | **XX**     | percent            |
 |    3     | Maximum difference between calculated positions and actual positions      | <1    | <5      | **<1**     | cm                 |
 |    4     | Maximum total cost of all components of robot                             | <25   | <50     | **XX**     | USD                |
-|    5     | Maximum number of physical components in the robot                        | <10   | <15     | **XX**     | components         |
-|    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **100**    | cm/s               |
-|    7     | Number of lines of code (total)                                           | <5000 | <8000   | **XX**     | lines              |
-|    8     | Maximum weight of a single robot                                          | <5    | <8      | **XX**     | kg                 |
+|    5     | Maximum number of physical components in the robot                        | <10   | <20     | **16**     | components         |
+|    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **102**    | cm/s               |
+|    7     | Number of lines of code (total)                                           | <4000 | <6000   | **3000**   | lines              |
+|    8     | Maximum weight of a single robot                                          | <5    | <8      | **2.04**   | kg                 |
 |    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **XX**     | minutes            |
-|    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **XX**     | kgs                |
-|    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **97**     | percent            |
+|    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **>8**     | kgs                |
+|    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **95**     | percent            |
 |    12    | Compliance to the rules                                                   | 100   | 100     | **XX**     | percent            |
-|    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | **7**      | scale from 1 to 10 |
+|    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | **6.5**    | scale from 1 to 10 |
 |    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | **100**    | percent            |
 
 ## Conclusion
+As a team, we were able to meet [TODO] of our metrics and specifications. Although we were successful in the BYU robot soccer competition rounds, we were not able to achieve the ultimate level of play we had initially hoped for. For example, we had initially hoped to have time to create a competitive 2-robot team with refined and controlled tactics. Due to the progress of the class, however, we all agreed to focus on a 1v1 competition to allow teams to work over the challenges faced with just a single robot.
+
 [TODO What went well, what areas would we do differently?]
 
 #### Importance of Having Well-defined Constraints
 [TODO discuss the benefits of having a defined vision spec, or a well-tested IP camera, etc at the get go, rather than halfway through the semester]
 
-#### Thing 2
+#### Value of Technical Lectures
+[TODO discuss how it the lectures for ROS/OpenCV allowed us to get up and running quickly, but the lectures for Kalman filtering went over our heads and hindered proper implementation because so much time was spent instead on derivation.]
 
 ## Appendix A: Functional Specification Document
 [[Functional Specification]]
@@ -194,8 +222,9 @@ After the development of our robot, we followed our test plan to quantitatively 
 [[Concept Generation & Selection Document]]
 
 ## Appendix C: Project Schedule
-Open image in new tab to see it full resolution.  
+
 [[/images/project-timeline.png]]
+[Click here to view the timeline full-resolution](/lukehsiao/RobotSoccer/wiki/images/project-timeline.png).
 
 ## Appendix D: Outline of GitHub Repository and Platform
 #### Why we chose GitHub
