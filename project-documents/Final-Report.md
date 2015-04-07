@@ -11,7 +11,7 @@ The first steps in achieving our goal was to understand the resources and constr
 
 Team Vektor Krum won [TODO] of [Total number of competitions]. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
 
-Ultimately, we were able to meet [TODO quantitized number] of our functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
+Ultimately, we were able to meet [TODO quantized number] of our functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
 
 ## Table of Contents
 [TODO need to add a table of contents here...Can't do it in markdown. Need to do it on the document we turn in though.]
@@ -33,10 +33,10 @@ The robots will be competing 1 vs. 1 on a small, walled soccer field. The field 
 
 Our project was to design the robot system, as well as the computer vision software. These robots will be completely autonomous and will require no human interaction after being activated and placed on the playing field. The scope of our project will involve mechanical design, computer vision, motion control systems, artificial intelligence, and system architecture. Most importantly, all of these systems will work seamlessly together while following the pre-programmed game rules.
 
-Our robot consists of several subsystems. Processing was done on an [ODROID-U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275) running Ubuntu Linux from a microSD card. We used Robot Operating System (ROS) to allow inter-process communication. Our robot was equipped with a USB WiFi adapter to allow communication. Our robot is powered by two 7.2 V NiMH batteries connected in series. Mobility is provided by 3 omnidirectional wheels driven by motors. The [Roboclaw 2x5A board](https://www.pololu.com/product/1495) is used to control the motors. Finally, the robot includes a solenoid-powered kicker to allow it to shoot the ball at a distance.
+Our robot consists of several subsystems. Processing was done on an [ODROID-U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275) running Ubuntu Linux from a microSD card. We used Robot Operating System (ROS) to allow inter-process communication. Our robot was equipped with a USB WiFi adapter to allow communication. Our robot is powered by two 7.2 V NiMH batteries connected in series. Mobility is provided by 3 omni-directional wheels driven by motors. The [RoboClaw 2x5A board](https://www.pololu.com/product/1495) is used to control the motors. Finally, the robot includes a solenoid-powered kicker to allow it to shoot the ball at a distance.
 
 #### Purpose
-The purpose of this document is to detail the results of the work that Team Vektor Krum did over the course of Winter Semester 2015. It will include detailed descriptions of the results of the project, review some of the challenges incountered and lessons learned, and discuss what we would do differently if we were approaching this project again.
+The purpose of this document is to detail the results of the work that Team Vektor Krum did over the course of Winter Semester 2015. It will include detailed descriptions of the results of the project, review some of the challenges encountered and lessons learned, and discuss what we would do differently if we were approaching this project again.
 
 #### BYU Competition Rules
 One set of requirements come directly from the rules of the BYU robot soccer competition:  
@@ -109,7 +109,7 @@ The subsections below highlight the major design areas associated with our robot
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
 ###### Fabrication Process
-After discussing a variety of features and materials as shown in our Concept Generation Document (see Appendix), we decided to construct our robot using aluminium levels and a 3D-printed shell. This allowed us to pack the internals very compactly:
+After discussing a variety of features and materials as shown in our Concept Generation Document (see Appendix), we decided to construct our robot using aluminum levels and a 3D-printed shell. This allowed us to pack the internals very compactly:
 [[/images/internal.jpg]]
 
 We could then put the 3D-printed shell on for protection during competitions:
@@ -130,7 +130,7 @@ We could then put the 3D-printed shell on for protection during competitions:
 Luke Hsiao lead development on our Computer Vision algorithms. This subsection was responsible for all of the processing from connecting and getting video from the overhead IP camera to sending relevant location data to our robot. 
 
 ###### Software Architecture
-The task was accomplished using a multi-threaded C++ program and the OpenCV libaries and shown in the figure below [TODO]. C++ was chosen because it was familiar to all of our team members, and examples of implementing OpenCV functions were readily available. Our vision processing algorithm is shown in the block diagram below:
+The task was accomplished using a multi-threaded C++ program and the OpenCV libraries and shown in the figure below [TODO]. C++ was chosen because it was familiar to all of our team members, and examples of implementing OpenCV functions were readily available. Our vision processing algorithm is shown in the block diagram below:
 
 [[/images/vision-diagram.png]]
 
@@ -148,7 +148,7 @@ When run, our program allowed the user to select the area of the field and tune 
     [[/images/vision_jersey.png]]
     
 3. Calibrating vision settings between runs.
-    * Challenge: When we initially created our vision algorithm, it required running a seperate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
+    * Challenge: When we initially created our vision algorithm, it required running a separate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
     * Solution: We created a file-format for saving and restoring calibration settings. At the beginning of each run, the user is allowed to tune the field dimensions and location, tweak the HSV values for each object on the field, and select a team. These settings are saved to a file between runs, allowing them to be easily changed, and allowing a user to skip through the calibration quickly if calibration was performed earlier. Furthermore, we included the ability to change teams (home vs away) in real-time by pressing specified keyboard keys during a competition.
 
 #### Motion Control
