@@ -9,7 +9,7 @@ Our purpose was to design, build, and refine a competitive, autonomous soccer-pl
 
 The first steps in achieving our goal was to understand the resources and constraints we were placed with. As we began to understand the hardware we were given and the software that was recommended (e.g., ROS, OpenCV), we were able to utilize a "thin-thread" model to begin to develop our system.
 
-Team Vektor Krum placed 1st in [TODO 6 so far] of 8 competitions. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
+Team Vektor Krum placed 1st in 5 of 6 competitions thus far [TODO]. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
 
 Ultimately, we were able to meet all 14 of our 14 functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
 
@@ -121,11 +121,11 @@ We could then put the 3D-printed shell on for protection during competitions:
     * Solution: We determined that a solenoid-based kicker would be best (see Appendix). By using the bottom layer of our robot for RoboClaws and a solenoid-based kicker, we were able to create an accurate and consistent kicking system. We hooked the solenoid to a lever that then pushed a metal plate, as shown below. When we triggered the solenoid using GPIOs, it would contract, pushing the metal plate forward.
     [[/images/kicker.jpg]]
 2. Converting between different logic levels and voltages.  
-    * Challenge: [TODO]
-    * Solution: [TODO]
+    * Challenge: Our entire robot was powered from two 7.2 V NiMH batteries connected in series (a total of 14.4 V). However, several compoentns of our robot required different voltage levels. For example, the ODROID-U3 needs a 5V/2A input.
+    * Solution: To accomplish this task, we created a powerboard that stepped the 14.4V down to 5V for the encoders and Odroid. We also purchased a SparkFun Bi-directional Logic Level Converter which allowed us to convert between 3.3V and 5V signals. [TODO is this correct?]
 3. Manufacturing the robot and 3D printed shell.  
-    * Challenge: [TODO]
-    * Solution: [TODO]
+    * Challenge: We had a limited budget, and needed to be able to prototype robot pieces quickly.
+    * Solution: To simplify the fabrication of our robot, we decided to use simple hexagonal plates. Because of their regular shape, it was easy to simply use the materials and tools available in our ECEn shop. To create the shell, we used a 3D printer to print two halves of the shell, which we then glued together. We needed to do it in two pieces because the 3D printer can only print small objects.
 4. Fitting and mounting the components in an optimal way. 
     * Challenge: [TODO]
     * Solution: [TODO] 
@@ -154,7 +154,6 @@ Ultimately, our vision program outputs relevant data on a cropped imaged of the 
 2. Easily recognizing all of the different robots.
     * Challenge: The BYU competition did not have a defined standard for how robots were supposed to be marked to allow each team's vision algorithms to identify them. Consequently, each team had a unique style of vision jersey which worked for their algorithms, but didn't enable an opposing team to recognize their robot.
     * Solution: After gaining experience implementing OpenCV color segmentation, all of the teams gathered and we proposed a standardized vision jersey. After some refinement from other teams, we were able to decide on a standard that was easy to process and allowed each team to recognize all of the robots on the field. The final vision jersey the class decided on is shown below, where the thinner strip indicates the front of the robot. This circle pattern could then be easily shaped to fit on all of the robots in our competition.
-
     [[/images/vision_jersey.png]]
     
 3. Calibrating vision settings between runs.
