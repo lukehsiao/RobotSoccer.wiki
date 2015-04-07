@@ -117,7 +117,7 @@ Measurable engineering characteristics and target values are critical for our de
 |    1     | 2,5      | Goals scored minus conceded goals                                         | >2    | >0      | goals              |
 |    2     | 5        | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | percent            |
 |    3     | 3,14,5   | Maximum difference between calculated positions and actual positions      | <1    | <5      | cm                 |
-|    4     | 9        | Maximum total cost of all components of robot(-provided materials)        | <25   | <50     | USD                |
+|    4     | 9        | Maximum total cost of additional components of robot                      | <25   | <50     | USD                |
 |    5     | 13       | Maximum number of physical components in the robot                        | <10   | <20     | components         |
 |    6     | 6,5      | Maximum speed of robot in one direction                                   | >200  | >100    | cm/s               |
 |    7     | 13,10,11 | Number of lines of code (total)                                           | <5000 | <8000   | lines              |
@@ -135,7 +135,7 @@ Here, we list a description of each metric and how it will be tested.
 **Metric 1:** This metric is simply a judge of how effective our robot soccer players are. We would like to win each match by a margin of 2 pts. We can gather data after each match.  
 **Metric 2:** This tests the effectiveness of both our computer vision algorithms and the ability of our onboard AI to react to the ball. The robot will be placed at a random location on the home-side of the field. A ball can then be shot towards the goal from the away side of the field with random starting location and varied speeds (with a maximum speed of 1m/s) and we can calculate the percentage of shots block out of 20 shots taken.  
 **Metric 3:** This tests the accuracy of our computer vision algorithms. We will give the robot commands to line up directly behind the ball, facing the goal. We can then measure how well-centered the robot is with the ball and goal.  
-**Metric 4:** We want our robot to be affordable on a student budget. We will track how much we spend on components and record the total.  
+**Metric 4:** We want our robot to be affordable on a student budget. We will track how much we spend on additional components outside of the hardware that was provided us (e.g., Odroid, RoboClaws, motors, etc.) and record the total.  
 **Metric 5:** For simplicity, we want our robot to be made of a few subsystem components as possible. This is simply the total count of these subsystems (e.g., 3 motors, 2 batteries, 1 power board, etc). We count systems as a unit, not minuscule components like resistors/capacitors/wires.  
 **Metric 6:** We want to measure the maximum speed of our robot moving forward in a straight line. To measure this, we can time how long to takes for the robot to travel a pre-measured distance.  
 **Metric 7:** This metric will count the total lines of code we produces for the software and artificial intelligence of the robot (including comments). This just provides a rough measure how our code's simplicity.  
