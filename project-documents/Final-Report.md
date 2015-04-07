@@ -276,9 +276,12 @@ In the root of our repository, users can find the code for each of the subsectio
 ## Appendix E: Video Demonstrations
 
 #### Competition Videos:
+* [L] Competition 6: Team Vektor Krum vs. Team Real Tucanos  
 * [W] [Competition 5: Team Vektor Krum vs. Team Enigma](http://youtu.be/AvpAAfiROfQ)  
 * [W] [Competition 4: Team Vektor Krum vs. Team Final Four](https://youtu.be/YUAoOa7KBp8)  
-* [W] [Competition 2: Team Vektor Krum vs. Team MAN-D](https://youtu.be/J6YwX2FyD6Q)  
+* [W] Competition 3: Team Vektor Krum vs. Team Enigma  
+* [W] [Competition 2: Team Vektor Krum vs. Team MAN-D](https://youtu.be/J6YwX2FyD6Q)   
+* [W] Simulator Competition: Team Vektor Krum vs. Team Real Tucanos  
 
 #### Skill Videos:
 * [Ability to Spin and Move Forward Simultaneously](http://youtu.be/BUipw3fDp9c)  
