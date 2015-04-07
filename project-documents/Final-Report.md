@@ -177,18 +177,15 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
 [[/images/ai-diagram.png]]
 
 ##### Challenges and Solutions
-1. PID Control of the RoboClaws?  
-    * Challenge: The robot would not go straight when we command it to go straight  
-    * Solution: We discovered that the wheels have different drive strength even when we input the same commands. Since RoboClaw has a lower level
 1. PID Control of the RoboClaws  
-    * Challenge: We had no actual way to mathematically calculate P, I, D using any equations we learned.
-    * Solution: We were able to use the feedback from the encoders with a simple calibrate script to get the  optimal P, I, D values every time we make modifications on the robot.
+    * Challenge: The robot would not go straight when we command it to go straight  
+    * Solution: We discovered that the wheels have different drive strength even when we input the same commands. Since RoboClaw has a built-in lower level PID controller, we were able to use the feedback from the encoders with a simple calibrate script to get the optimal PID values every time we make modifications on the robot.
 2. Kalman Filtering  
     * Challenge: [TODO]
     * Solution: [TODO]
-4. Converting World-Coordinate Vision Data into Useful Robot-Coordinate Data    
-    * Challenge: [TODO]
-    * Solution: [TODO]
+4.  Velocity Control for Three Wheel Mobile Robot   
+    * Challenge: difficult to implement and debug using C++ marix libraries
+    * Solution: We had a rough start using C++ matrix libraries to implement the velocity control for our special three wheel robot. Even thought we had a lot more experience in C++, we eventually decided to switch to Python because it has better matrix libraries. Using Python also shortened our development time so that we have more time to optimize our performance.  
 
 #### Artificial Intelligence
 ##### Description
