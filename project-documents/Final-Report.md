@@ -154,7 +154,7 @@ When run, our program allowed the user to select the area of the field and tune 
 4. Fish-eye effect of the IP Camera
     * Challenge: In order to capture the entire playing field from a reasonable height, the overhead IP camera needed a fish-eye lens. This resulted in a distorted image as shown below:
     [[/images/before_undistort.png]]
-    * Solution: OpenCV has the capabilities to undistort and image when provided with the proper calibration matrices. We ran a calibration program using a large checkerboard pattern to find the optimal calibration matrices. The results of the undistortion are shown below:
+    * Solution: OpenCV has the capabilities to undistort and image when provided with the proper calibration matrices. We ran a calibration program using a large checkerboard pattern to find the optimal calibration matrices. Note that the calibration program is included in this repository. The results of the undistortion are shown below:
     [[/images/after_undistort.png]]
     
 #### Motion Control
