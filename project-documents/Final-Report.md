@@ -221,7 +221,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 ## Appendix C: Project Schedule
 
 [[/images/project-timeline.png]]
-[View full-resolution here.](/lukehsiao/RobotSoccer/wiki/images/project-timeline.png)
+[Click here to view the timeline full-resolution](/lukehsiao/RobotSoccer/wiki/images/project-timeline.png).
 
 ## Appendix D: Outline of GitHub Repository and Platform
 #### Why we chose GitHub
