@@ -193,7 +193,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    2     | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | **XX**     | percent            |
 |    3     | Maximum difference between calculated positions and actual positions      | <1    | <5      | **<1**     | cm                 |
 |    4     | Maximum total cost of all components of robot                             | <25   | <50     | **XX**     | USD                |
-|    5     | Maximum number of physical components in the robot                        | <10   | <15     | **15**     | components         |
+|    5     | Maximum number of physical components in the robot                        | <10   | <20     | **16**     | components         |
 |    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **102**    | cm/s               |
 |    7     | Number of lines of code (total)                                           | <4000 | <6000   | **3000**   | lines              |
 |    8     | Maximum weight of a single robot                                          | <5    | <8      | **XX**     | kg                 |
