@@ -40,28 +40,28 @@ The purpose of this document is to detail the results of the work that Team Vekt
 
 #### BYU Competition Rules
 One set of requirements come directly from the rules of the BYU robot soccer competition:  
-  * Robots must fit within a cylinder of 8-inch diameter and 10-inch height
-  * The ball is a standard golf ball, the color will be determined by majority vote.
-  * The playing field is 5 feet wide by 10 feet long. The sides of the field are angled so that a ball cannot get stuck against the sides or corners.
-  * Goals will be 2 feet wide.
-  * Robots must be designed in a way that will not damage other robots, the playing field, or human spectators.
+  1. Robots must fit within a cylinder of 8-inch diameter and 10-inch height
+  2. The ball is a standard golf ball, the color will be determined by majority vote.
+  3. The playing field is 5 feet wide by 10 feet long. The sides of the field are angled so that a ball cannot get stuck against the sides or corners.
+  4. Goals will be 2 feet wide.
+  5. Robots must be designed in a way that will not damage other robots, the playing field, or human spectators.
       * Kickers are not allowed to shoot the ball hard enough to damage other players.
       * Robots must avoid collisions.
       * Any contact with a defender while in the defense area will be a violation
       * Outside the defense area, contact that noticeably changes a player's orientation, position, or motion will be a violation.
-  * We will not observe the traditional off-sides rule.
-  * Robots cannot drop parts on the field
-  * Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
-  * Timing
+  6. We will not observe the traditional off-sides rule.
+  7. Robots cannot drop parts on the field
+  8. Robots are not allowed to fix the ball to their frame or encompass the ball in any way that prevents access by other players.
+  9. Timing
       * A game will consist of two 90 second halves.
       * Half time will be 60 seconds.
       * There will be a 120 second break between games, with at most a 15 second grace period.
       * To signal that a team is ready, one team member raises his/her hand.
-  * Initial/Reset Positioning: At the beginning of play,
+  10. Initial/Reset Positioning: At the beginning of play,
       * The ball will be placed inside the center circle.
       * Teams will place their robots outside of the center circle, but on their half of the field.
       * Teams place their robots first, the ball is placed second.
-  * Time-outs
+  11. Time-outs
       * Each team can take (at most) one 15 sec time-out during each half.
       * Teams request a time-out to the referee. After a request has been made, referees will declare the time-out the first time when:
           * The ball is no longer moving.
@@ -71,11 +71,11 @@ One set of requirements come directly from the rules of the BYU robot soccer com
           * The ball is not inside one of the two goal boxes.
           * Both teams seem to be non-functioning.
       * After each time-out, play will resume from the initial/reset position.
-  * Interacting with Robots/Ball on the Field
+  12. Interacting with Robots/Ball on the Field
       * Teams are not allow to bump, nudge, kick, or touch the ball or the robots during play.
       * The only physical interaction with robots and the ball will be during time-outs or between play.
       * When the clock is running, team members are not allowed to touch their computers.
-  * Scoring
+  13. Scoring
       * A goal is scored when the ball breaks the plane of the back line of the goal box.
       * If a game ends in a tie, there will be a sudden death period lasting at most 90 seconds.
           * Play stops when the first goal is scored.
@@ -83,11 +83,11 @@ One set of requirements come directly from the rules of the BYU robot soccer com
           * There will be a 60 second break between normal play and the sudden death period.
           * If neither team scores during the sudden death period, the match will be determined by a coin toss.
           * The Home team calls the coin toss.
-  * Robot Appearance/Construction
+  14. Robot Appearance/Construction
       * The Uniform must be securely fastened to the top of the robot.
       * All cables, wires, batteries, etc. must remain inside the robot and out of view of the overhead camera.
       * Side panels must be sufficiently sturdy to keep the ball from being lodged inside the robot.
-  * Excessively Aggressive Play
+  15. Excessively Aggressive Play
       * Robots are to avoid collisions with other robots.
       * A robot that repeatedly causes substantive collisions may be penalized for excessively aggressive play.
       * The first offense will receive a verbal warning, with no stoppage of play.
