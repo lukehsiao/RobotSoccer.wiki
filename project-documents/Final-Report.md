@@ -151,6 +151,12 @@ When run, our program allowed the user to select the area of the field and tune 
     * Challenge: When we initially created our vision algorithm, it required running a separate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
     * Solution: We created a file-format for saving and restoring calibration settings. At the beginning of each run, the user is allowed to tune the field dimensions and location, tweak the HSV values for each object on the field, and select a team. These settings are saved to a file between runs, allowing them to be easily changed, and allowing a user to skip through the calibration quickly if calibration was performed earlier. Furthermore, we included the ability to change teams (home vs away) in real-time by pressing specified keyboard keys during a competition.
 
+4. Fish-eye effect of the IP Camera
+    * Challenge: In order to capture the entire playing field from a reasonable height, the overhead IP camera needed a fish-eye lens. This resulted in a distorted image as shown below:
+    [[/images/before_undistort.png]]
+    * Solution: OpenCV has the capabilities to undistort and image when provided with the proper calibration matrices. We ran a calibration program using a large checkerboard pattern to find the optimal calibration matrices. Note that the calibration program is included in our repository. The results of the undistortion are shown below:
+    [[/images/after_undistort.png]]
+    
 #### Motion Control
 ##### Description
 Luna Zhang led motion control development. Motion control was responsible for creating low-level movement libraries that communicated with the RoboClaws. These libraries would provide very basic skills that the higher-level AI code could then utilize. 
@@ -192,7 +198,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    1     | Goals scored minus conceded goals                                         | >2    | >0      | **1.1**    | goals              |
 |    2     | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | **XX**     | percent            |
 |    3     | Maximum difference between calculated positions and actual positions      | <1    | <5      | **<1**     | cm                 |
-|    4     | Maximum total cost of all components of robot                             | <25   | <50     | **XX**     | USD                |
+|    4     | Maximum total cost of all components of robot (-provided materials)       | <25   | <50     | **30.48**  | USD                |
 |    5     | Maximum number of physical components in the robot                        | <10   | <20     | **16**     | components         |
 |    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **102**    | cm/s               |
 |    7     | Number of lines of code (total)                                           | <4000 | <6000   | **3000**   | lines              |
@@ -200,7 +206,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **XX**     | minutes            |
 |    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **>8**     | kgs                |
 |    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **95**     | percent            |
-|    12    | Compliance to the rules                                                   | 100   | 100     | **XX**     | percent            |
+|    12    | Compliance to the rules                                                   | 100   | 100     | **93**     | percent            |
 |    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | **6.5**    | scale from 1 to 10 |
 |    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | **100**    | percent            |
 
