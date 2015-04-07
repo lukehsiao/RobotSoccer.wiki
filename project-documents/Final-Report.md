@@ -191,6 +191,8 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
 ##### Description
 Ammon Gruwell led the development of our AI. AI was responsible for developing higher-level gameplay tactics and decision-making utilizing the lower-level utilities provided by motion control. In addition, Ammon created our ROS architecture to ensure that all of our systems could communicate properly.
 
+If we were able to build or robot more quickly and create robust motion libraries earlier on, we would have been able to spend more time developing soccer tactics and skilled artificial intelligence. However, because of time constraints, our artificial intelligence is still just a simple foundation, and many challenges related to advanced AI(e.g. passing, path planning, advanced object avoidance, etc.) were not yet implemented.
+
 ###### Software Architecture
 Within the system architecture, software played an important role in the function of our robot. To maximize our ability to develop robust artificial intelligence algorithms, we utilized the software architecture below.
 [[/images/software_architecture.png]]
@@ -201,6 +203,9 @@ Like the Motion Control, Python was used to implement our Artificial Intelligenc
 1. Using ROS with Changing IPs 
     * Challenge: Early on in our development, we discovered that the IP addresses of our robot and workstation computer would change frequently, creating puzzling errors in our ROS nodes. 
     * Solution: We simply created network macros that mapped to a specific IP address (e.g., base = 10.4.35.121) and then set the IPs on our robot and workstation and static. This allowed us to reply on our IP addresses, and made it easy to change our IP address in a single location if it did need to be changed.
+2. Ambiguous Standards for Communication
+    * Challenge: Our first competition was based on simulation where our AI algorithm was told ball and robot locations, robot orientations, and the game score. We modeled our AI system based on these constraints. However, no rigorously specified standard has been set. This could allow teams to send velocity data or movement commands directly from their workstation computer.
+    * Solution: We would propose that a standard for what information can be communicated from the workstation computer be created. This may not happen this semester, but would aid in development for future semesters.
 
 
 ## Summary of Metrics
