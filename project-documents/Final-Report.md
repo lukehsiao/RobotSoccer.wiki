@@ -109,7 +109,7 @@ The subsections below highlight the major design areas associated with our robot
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
 ###### Fabrication Process
-After discussing a variety of features and materials as shown in our Concept Generation Document (see Appendix), we decided to construct our robot using aluminum levels and a 3D-printed shell. This allowed us to pack the internals very compactly:
+After discussing a variety of features and materials as shown in our Concept Generation Document (see Appendix), we decided to construct our robot using aluminum platforms and a 3D-printed shell. This allowed us to pack the internals very compactly:
 [[/images/internal.jpg]]
 
 We could then put the 3D-printed shell on for protection during competitions:
