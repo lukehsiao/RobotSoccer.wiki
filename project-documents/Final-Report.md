@@ -176,7 +176,7 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
 
 ##### Challenges and Solutions
 1. PID Control of the RoboClaws  
-    * Challenge: When we would command our robot to move in a straight line, it's path would be inconsistent and erratic. 
+    * Challenge: When we would command our robot to move in a straight line, its path would be inconsistent and erratic. 
     * Solution: We discovered that the wheels have different drive strengths despite being sent identical commands. Since the RoboClaws have built-in PID controllers, we were able to use the feedback from the encoders with a simple calibration script to get the optimal PID values every time we made modifications on the robot. With these calibration PID values, we could move in the directions we expected.
 2. Kalman Filtering  
     * Challenge: Kalman Filters are complex and rely on knowing an accurate base time.
