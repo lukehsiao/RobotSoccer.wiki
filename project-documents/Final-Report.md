@@ -132,6 +132,7 @@ The task was accomplished using a multi-threaded C++ program and the OpenCV liba
 Luna Zhang led motion control development. Motion control was responsible for creating low-level movement libraries that communicated with the RoboClaws. These libraries would provide very basic skills that the higher-level AI code could then utilize. 
 
 ###### Software/Hardware Interfacing
+The programing language we used is Python. Comparing to C/C++, it has a more comprehensive matrix library that makes the motion control of a three-wheel robot a lot easier to implement. In addition, RoboClaws also provide low level libraries in Python which simplifies the development process. 
 [TODO what language was used? Why? Libraries needed? etc]
 [[/images/ai-diagram.png]]
 
