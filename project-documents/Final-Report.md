@@ -177,9 +177,12 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
 [[/images/ai-diagram.png]]
 
 ##### Challenges and Solutions
+1. PID Control of the RoboClaws?  
+    * Challenge: The robot would not go straight when we command it to go straight  
+    * Solution: We discovered that the wheels have different drive strength even when we input the same commands. Since RoboClaw has a lower level
 1. PID Control of the RoboClaws  
-    * Challenge: [TODO]
-    * Solution: [TODO]
+    * Challenge: We had no actual way to mathematically calculate P, I, D using any equations we learned.
+    * Solution: We were able to use the feedback from the encoders with a simple calibrate script to get the  optimal P, I, D values every time we make modifications on the robot.
 2. Kalman Filtering  
     * Challenge: [TODO]
     * Solution: [TODO]
