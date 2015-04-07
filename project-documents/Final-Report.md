@@ -198,15 +198,9 @@ Within the system architecture, software played an important role in the functio
 Like the Motion Control, Python was used to implement our Artificial Intelligence. Python had significant advantages over C++ in terms of integrating easily with our motor control and performing matrix calculations.
 
 ##### Challenges and Solutions
-1. Communication between ROS nodes  
-    * Challenge: [TODO]
-    * Solution: [TODO]
-2. Organization of AI software in Python 
-    * Challenge: [TODO]
-    * Solution: [TODO] 
-3. Communication between processes within AI 
-    * Challenge: [TODO]
-    * Solution: [TODO]  
+1. Using ROS with Changing IPs 
+    * Challenge: Early on in our development, we discovered that the IP addresses of our robot and workstation computer would change frequently, creating puzzling errors in our ROS nodes. 
+    * Solution: We simply created network macros that mapped to a specific IP address (e.g., base = 10.4.35.121) and then set the IPs on our robot and workstation and static. This allowed us to reply on our IP addresses, and made it easy to change our IP address in a single location if it did need to be changed.
 
 
 ## Summary of Metrics
