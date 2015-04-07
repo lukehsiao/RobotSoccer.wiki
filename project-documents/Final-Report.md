@@ -199,7 +199,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    8     | Maximum weight of a single robot                                          | <5    | <8      | **2.04**   | kg                 |
 |    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **XX**     | minutes            |
 |    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **>8**     | kgs                |
-|    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **97**     | percent            |
+|    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **95**     | percent            |
 |    12    | Compliance to the rules                                                   | 100   | 100     | **XX**     | percent            |
 |    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | **7**      | scale from 1 to 10 |
 |    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | **100**    | percent            |
