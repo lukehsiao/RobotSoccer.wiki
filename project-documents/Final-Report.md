@@ -11,7 +11,7 @@ The first steps in achieving our goal was to understand the resources and constr
 
 Team Vektor Krum placed 1st in [TODO 6 so far] of 8 competitions. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
 
-Ultimately, we were able to meet [TODO quantized number] of our functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
+Ultimately, we were able to meet all 14 of our 14 functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
 
 ## Table of Contents
 [TODO need to add a table of contents here...Can't do it in markdown. Need to do it on the document we turn in though.]
@@ -102,7 +102,7 @@ The overall system architecture is outline by the block diagram below.
 ## Project Breakdown
 The overall goal of the project was to build an intelligent, autonomous robot. In order to accomplish this goal, we broke down the design of our robot into four primary subsections: mechanical system, computer vision, motion control, and artificial intelligence. Each of our team members had subsection for which they were primarily responsible for. However, we also worked together to tackle challenges within subsections together.
 
-The subsections below highlight the major design areas associated with our robot. Each area is described and major design challenges and our solutions are outlined. [TODO the more figures/pictures the better]
+The subsections below highlight the major design areas associated with our robot. Each area is described and major design challenges and our solutions are outlined.
 
 #### Mechanical System
 ##### Description
@@ -117,12 +117,18 @@ We could then put the 3D-printed shell on for protection during competitions:
 
 ##### Challenges and Solutions
 1. How to implement the kicking system.
-    * Challenge: One of the most important features we wanted our robot to have was a powerful kicking system. [TODO add more]
-    * Solution: By using the bottom layer of our robot for RoboClaws and a solenoid-based kicker, we were able to create an accurate and consistent kicking system. We hooked the solenoid to a lever that then pushed a metal plate, as shown below.
+    * Challenge: One of the most important features we wanted our robot to have was a powerful kicking system. We knew that a kicker would give our robot a significant competitive edge. However, we needed to determine how to power it, and where it could fit into our chassis.
+    * Solution: We determined that a solenoid-based kicker would be best (see Appendix). By using the bottom layer of our robot for RoboClaws and a solenoid-based kicker, we were able to create an accurate and consistent kicking system. We hooked the solenoid to a lever that then pushed a metal plate, as shown below. When we triggered the solenoid using GPIOs, it would contract, pushing the metal plate forward.
     [[/images/kicker.jpg]]
 2. Converting between different logic levels and voltages.  
+    * Challenge: [TODO]
+    * Solution: [TODO]
 3. Manufacturing the robot and 3D printed shell.  
-4. Fitting and mounting the components in an optimal way.  
+    * Challenge: [TODO]
+    * Solution: [TODO]
+4. Fitting and mounting the components in an optimal way. 
+    * Challenge: [TODO]
+    * Solution: [TODO] 
 
 
 #### Computer Vision
@@ -173,10 +179,14 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
 
 ##### Challenges and Solutions
 1. PID Control of the RoboClaws.  
+    * Challenge: [TODO]
+    * Solution: [TODO]
 2. Kalman Filtering  
-3. Closed loop processing  
+    * Challenge: [TODO]
+    * Solution: [TODO]
 4. Converting vision data into useful information.  
-    * Solution: [TODO talk about the matrix multiplication stuff]
+    * Challenge: [TODO]
+    * Solution: [TODO]
 
 #### Artificial Intelligence
 ##### Description
@@ -190,8 +200,14 @@ Like the Motion Control, Python was used to implement our Artificial Intelligenc
 
 ##### Challenges and Solutions
 1. Communication between ROS nodes.  
-2. Organization of AI software in Python.  
-3. Communication between processes within AI.   
+    * Challenge: [TODO]
+    * Solution: [TODO]
+2. Organization of AI software in Python. 
+    * Challenge: [TODO]
+    * Solution: [TODO] 
+3. Communication between processes within AI. 
+    * Challenge: [TODO]
+    * Solution: [TODO]  
 
 
 ## Summary of Metrics
@@ -215,7 +231,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | **100**    | percent            |
 
 ## Conclusion
-As a team, we were able to meet [TODO] of our metrics and specifications. Although we were successful in the BYU robot soccer competition rounds, we were not able to achieve the ultimate level of play we had initially hoped for. For example, we had initially hoped to have time to create a competitive 2-robot team with refined and controlled tactics. Due to the progress of the class, however, we all agreed to focus on a 1v1 competition to allow teams to work over the challenges faced with just a single robot.
+As a team, we were able to meet all 14 of our 14 metrics and specifications. Although we were successful in the BYU robot soccer competition rounds, we were not able to achieve the ultimate level of play we had initially hoped for. For example, we had initially hoped to have time to create a competitive 2-robot team with refined and controlled tactics. Due to the progress of the class, however, we all agreed to focus on a 1v1 competition to allow teams to work over the challenges faced with just a single robot.
 
 Over the course of the semester, we estimate that our team invested over 1000 hours of time in the development of our robot. During this time, we found that there were several items we wished we had approached differently both as a team and as a class. 
 
