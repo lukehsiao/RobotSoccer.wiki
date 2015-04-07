@@ -134,7 +134,11 @@ The task was accomplished using a multi-threaded C++ program and the OpenCV libr
 
 [[/images/vision-diagram.png]]
 
-When run, our program allowed the user to select the area of the field and tune the color calibration of the robots and ball. Team orientation (home/away) could be manipulated in real-time using a keyboard button. Ultimately, our vision program outputs relevant data on a cropped field as shown in the figure below:
+When run, our program allowed the user to select the area of the field and tune the color calibration of the robots and ball. Team orientation (home/away) could be manipulated in real-time using a keyboard button. A screenshot of color calibration is shown below.
+
+[[/images/during-calibration.png]]
+
+Ultimately, our vision program outputs relevant data on a cropped field as shown in the figure below:
 [[/images/vision_output.png]]
 
 ##### Challenges and Solutions
@@ -182,7 +186,7 @@ Ammon Gruwell led the development of our AI. AI was responsible for developing h
 Within the system architecture, software played an important role in the function of our robot. To maximize our ability to develop robust artificial intelligence algorithms, we utilized the software architecture below.
 [[/images/software_architecture.png]]
 
-[TODO why python? Why organize it like we did in the figure shown above? etc]
+Like the Motion Control, Python was used to implement our Artificial Intelligence. Python had significant advantages over C++ in terms of integrating easily with our motor control and performing matrix calculations.
 
 ##### Challenges and Solutions
 1. Communication between ROS nodes.  
