@@ -183,7 +183,7 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
     * Solution: We created a function to pull timestamps from the IP Camera video feed and timestamped the location data output by our vision algorithms. By comparing timesetamps, we had a good estimate of where we were in time. However, the complexity of implementing Kalman Filters in Python remains a challenge we are working on smoothing out.
 3.  Velocity Control for Three Wheel Mobile Robot   
     * Challenge: We spent a considerable amount of time trying to implement velocity and motion control in C++, but found it difficult to implement the necessary operations.
-    * Solution: We had a rough start using C++ matrix libraries to implement the velocity control for our three-wheeled robot. Even though we all had more experience in C++, we eventually decided to switch to Python because it had more robust matrix libraries. The readability of Python also shortened our development time so that we had more time to iterate and refine our performance.  
+    * Solution: We had a rough start using C++ matrix libraries to implement the velocity control for our three-wheeled robot. Even though we all had more experience in C++, we eventually decided to switch to Python because it had more robust matrix libraries. The readability and simple syntax of Python also shortened our development time so that we had more time to iterate and refine our performance.  
 
 #### Artificial Intelligence
 ##### Description
