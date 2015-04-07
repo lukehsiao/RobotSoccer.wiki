@@ -272,3 +272,10 @@ When working as an engineering team, it's vital that everyone has the correct co
 
 #### Repository Organization
 In the root of our repository, users can find the code for each of the subsections we outlined in our report.
+
+## Appendix E: Video Demonstrations
+
+#### Competition Videos:
+[Competition 5: Team Vektor Krum vs. Team Enigma](http://youtu.be/AvpAAfiROfQ)
+[Competition 4: Team Vektor Krum vs. Team Final Four](https://youtu.be/YUAoOa7KBp8)
+
