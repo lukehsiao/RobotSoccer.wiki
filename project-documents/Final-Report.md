@@ -151,6 +151,12 @@ When run, our program allowed the user to select the area of the field and tune 
     * Challenge: When we initially created our vision algorithm, it required running a separate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
     * Solution: We created a file-format for saving and restoring calibration settings. At the beginning of each run, the user is allowed to tune the field dimensions and location, tweak the HSV values for each object on the field, and select a team. These settings are saved to a file between runs, allowing them to be easily changed, and allowing a user to skip through the calibration quickly if calibration was performed earlier. Furthermore, we included the ability to change teams (home vs away) in real-time by pressing specified keyboard keys during a competition.
 
+4. Fish-eye effect of the IP Camera
+    * Challenge: In order to capture the entire playing field from a reasonable height, the overhead IP camera needed a fish-eye lens. This resulted in a distorted image as shown below:
+    [[/images/before_undistortion.png]]
+    * Solution: OpenCV has the capabilities to undistort and image when provided with the proper calibration matrices. We ran a calibration program using a large checkerboard pattern to find the optimal calibration matrices. The results of the undistortion are shown below:
+    [[/images/after_undistortion.png]]
+    
 #### Motion Control
 ##### Description
 Luna Zhang led motion control development. Motion control was responsible for creating low-level movement libraries that communicated with the RoboClaws. These libraries would provide very basic skills that the higher-level AI code could then utilize. 
