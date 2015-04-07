@@ -118,13 +118,13 @@ We could then put the 3D-printed shell on for protection during competitions:
     * Solution: We determined that a solenoid-based kicker would be best (see Appendix). By using the bottom layer of our robot for RoboClaws and a solenoid-based kicker, we were able to create an accurate and consistent kicking system. We hooked the solenoid to a lever that then pushed a metal plate, as shown below. When we triggered the solenoid using GPIOs, it would contract, pushing the metal plate forward.
     [[/images/kicker.jpg]]
 2. Converting between different logic levels and voltages  
-    * Challenge: Our entire robot was powered from two 7.2 V NiMH batteries connected in series (a total of 14.4 V). However, several compoentns of our robot required different voltage levels. For example, the ODROID-U3 needs a 5V/2A input.
-    * Solution: To accomplish this task, we created a powerboard that stepped the 14.4V down to 5V for the encoders and Odroid. We also purchased a SparkFun Bi-directional Logic Level Converter which allowed us to convert between 3.3V and 5V signals.
+    * Challenge: Our entire robot was powered from two 7.2 V NiMH batteries connected in series (a total of 14.4 V). However, several components of our robot required different voltage levels. For example, the ODROID-U3 needs a 5V/2A input.
+    * Solution: To accomplish this task, we created a power conversion board that stepped the 14.4V down to 5V for the encoders and Odroid. We also purchased a SparkFun Bi-directional Logic Level Converter which allowed us to convert between 3.3V and 5V signals.
 3. Manufacturing the robot and 3D printed shell  
     * Challenge: We had a limited budget, and needed to be able to prototype robot pieces quickly.
     * Solution: To simplify the fabrication of our robot, we decided to use simple hexagonal plates. Because of their regular shape, it was easy to simply use the materials and tools available in our ECEn shop. To create the shell, we used a 3D printer to print two halves of the shell, which we then glued together. We needed to do it in two pieces because the 3D printer can only print small objects.
 4. Fitting and mounting the components in an optimal way 
-    * Challenge: We were placed with the specification that the robot must fit within an 8"x10" cylinder. In order to accomodate the large batteries, Odroid, WiFi module, etc. we would need to be able to pack things extremely compactly.
+    * Challenge: We were placed with the specification that the robot must fit within an 8"x10" cylinder. In order to accommodate the large batteries, Odroid, WiFi module, etc. we would need to be able to pack things extremely compactly.
     * Solution: We started by modeling potential placements by creating paper cutouts that matched the dimensions of each component we needed to fit. This allowed us to put together the 'puzzle' in several different ways to see which would be the most optimal. The final organization of the internals components was shown in the image above.
 
 
