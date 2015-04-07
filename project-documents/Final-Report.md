@@ -214,7 +214,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 | Metric # | Metric                                                                    | Ideal | Margin  | **Actual** |  Units             |
 |:--------:|:--------------------------------------------------------------------------|:-----:|:-------:|:----------:|:------------------:|
 |    1     | Goals scored minus conceded goals                                         | >2    | >0      | **1.1**    | goals              |
-|    2     | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | **95**     | percent            |
+|    2     | Percentage of shots blocked given random speed angle (max 1m/s)           | >99   | >80     | **95**     | percent            |
 |    3     | Maximum difference between calculated positions and actual positions      | <1    | <5      | **<1**     | cm                 |
 |    4     | Maximum total cost of additional components of robot                      | <25   | <50     | **30.48**  | USD                |
 |    5     | Maximum number of physical components in the robot                        | <10   | <20     | **16**     | components         |
@@ -275,4 +275,7 @@ In the root of our repository, users can find the code for each of the subsectio
 #### Competition Videos:
 [Competition 5: Team Vektor Krum vs. Team Enigma](http://youtu.be/AvpAAfiROfQ)
 [Competition 4: Team Vektor Krum vs. Team Final Four](https://youtu.be/YUAoOa7KBp8)
+
+#### Skill Videos:
+[Ability to Spin and Move Forward Simultaneously]()
 

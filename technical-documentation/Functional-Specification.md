@@ -115,7 +115,7 @@ Measurable engineering characteristics and target values are critical for our de
 | Metric # | Req. #   | Metric                                                                    | Ideal | Margin  |  Units             |
 |:--------:|:---------|:--------------------------------------------------------------------------|:-----:|:-------:|:------------------:|
 |    1     | 2,5      | Goals scored minus conceded goals                                         | >2    | >0      | goals              |
-|    2     | 5        | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | percent            |
+|    2     | 5        | Percentage of shots blocked given random speed angle (max 1m/s)           | >99   | >80     | percent            |
 |    3     | 3,14,5   | Maximum difference between calculated positions and actual positions      | <1    | <5      | cm                 |
 |    4     | 9        | Maximum total cost of additional components of robot                      | <25   | <50     | USD                |
 |    5     | 13       | Maximum number of physical components in the robot                        | <10   | <20     | components         |
