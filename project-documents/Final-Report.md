@@ -9,7 +9,7 @@ Our purpose was to design, build, and refine a competitive, autonomous soccer-pl
 
 The first steps in achieving our goal was to understand the resources and constraints we were placed with. As we began to understand the hardware we were given and the software that was recommended (e.g., ROS, OpenCV), we were able to utilize a "thin-thread" model to begin to develop our system.
 
-Team Vektor Krum won [TODO] of [Total number of competitions]. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
+Team Vektor Krum placed 1st in [TODO 6 so far] of 8 competitions. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
 
 Ultimately, we were able to meet [TODO quantized number] of our functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
 
