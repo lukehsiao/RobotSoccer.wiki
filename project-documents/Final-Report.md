@@ -278,6 +278,7 @@ In the root of our repository, users can find the code for each of the subsectio
 #### Competition Videos:
 [Competition 5: Team Vektor Krum vs. Team Enigma](http://youtu.be/AvpAAfiROfQ)
 [Competition 4: Team Vektor Krum vs. Team Final Four](https://youtu.be/YUAoOa7KBp8)
+[Competition 2: Team Vektor Krum vs. Team MAN-D](https://youtu.be/J6YwX2FyD6Q)
 
 #### Skill Videos:
 [Ability to Spin and Move Forward Simultaneously](http://youtu.be/BUipw3fDp9c)
