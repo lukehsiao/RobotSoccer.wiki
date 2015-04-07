@@ -154,7 +154,7 @@ When run, our program allowed the user to select the area of the field and tune 
 4. Fish-eye effect of the IP Camera
     * Challenge: In order to capture the entire playing field from a reasonable height, the overhead IP camera needed a fish-eye lens. This resulted in a distorted image as shown below:
     [[/images/before_undistort.png]]
-    * Solution: OpenCV has the capabilities to undistort and image when provided with the proper calibration matrices. We ran a calibration program using a large checkerboard pattern to find the optimal calibration matrices. Note that the calibration program is included in this repository. The results of the undistortion are shown below:
+    * Solution: OpenCV has the capabilities to undistort and image when provided with the proper calibration matrices. We ran a calibration program using a large checkerboard pattern to find the optimal calibration matrices. Note that the calibration program is included in our repository. The results of the undistortion are shown below:
     [[/images/after_undistort.png]]
     
 #### Motion Control
@@ -206,7 +206,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **XX**     | minutes            |
 |    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **>8**     | kgs                |
 |    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **95**     | percent            |
-|    12    | Compliance to the rules                                                   | 100   | 100     | **XX**     | percent            |
+|    12    | Compliance to the rules                                                   | 100   | 100     | **93**     | percent            |
 |    13    | Beta customer ratings on product aesthetics                               | >8    | >6      | **6.5**    | scale from 1 to 10 |
 |    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | **100**    | percent            |
 
