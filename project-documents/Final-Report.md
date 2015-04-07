@@ -200,14 +200,14 @@ After the development of our robot, we followed our test plan to quantitatively 
 | Metric # | Metric                                                                    | Ideal | Margin  | **Actual** |  Units             |
 |:--------:|:--------------------------------------------------------------------------|:-----:|:-------:|:----------:|:------------------:|
 |    1     | Goals scored minus conceded goals                                         | >2    | >0      | **1.1**    | goals              |
-|    2     | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | **XX**     | percent            |
+|    2     | Percentage of shots blocked given random speed and location of robot      | >99   | >80     | **95**     | percent            |
 |    3     | Maximum difference between calculated positions and actual positions      | <1    | <5      | **<1**     | cm                 |
 |    4     | Maximum total cost of all components of robot (-provided materials)       | <25   | <50     | **30.48**  | USD                |
 |    5     | Maximum number of physical components in the robot                        | <10   | <20     | **16**     | components         |
 |    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **102**    | cm/s               |
 |    7     | Number of lines of code (total)                                           | <4000 | <6000   | **3000**   | lines              |
 |    8     | Maximum weight of a single robot                                          | <5    | <8      | **2.04**   | kg                 |
-|    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **XX**     | minutes            |
+|    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **>120**   | minutes            |
 |    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **>8**     | kgs                |
 |    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **95**     | percent            |
 |    12    | Compliance to the rules                                                   | 100   | 100     | **93**     | percent            |
@@ -231,9 +231,11 @@ Robot soccer required us to not only utilize the skills and experiences we've ga
 Overall, this was a deeply challenging and rewarding senior project. It truly was a culminating experience that combined skills we've developed in a broad range of undergraduate classes and added to them. While we would consider ourselves successful relative to the competition this semester, we believe that future semesters will be able to achieve much greater levels of competition and gameplay. We've created documentation, issue tracking, and a code repository specifically to help future generations of engineers get a head start.
 
 ## Appendix A: Functional Specification Document
+The full text of our Functional Specification Document is available here:  
 [[Functional Specification]]
 
 ## Appendix B: Concept Generation & Selection Document
+The full text of our Concept Generation & Selection Document is available here:  
 [[Concept Generation & Selection Document]]
 
 ## Appendix C: Project Schedule
@@ -252,4 +254,4 @@ On of the biggest challenges in engineering is keeping track of bugs and what th
 When working as an engineering team, it's vital that everyone has the correct code, and that bug fixes can get distributed quickly. In addition, it's also crucial to be able to revert changes in case implementing a new idea results in breaking the old code. GitHub is a de facto industry standard for version control, with detailed commits, branching, version comparisons, and the ability to revert back to previous checkpoints.
 
 #### Repository Organization
-In the root of our repository, you users can find the code for each of the subsections we outlined in our report.
+In the root of our repository, users can find the code for each of the subsections we outlined in our report.
