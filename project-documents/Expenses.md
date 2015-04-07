@@ -13,5 +13,6 @@ To track how much we had to spend on extra parts for this project, please add th
 | 2.23.15  | Standoff                                                                  | $3.00    |
 | 2.23.15  | Small bread board                                                         | $1.50    |
 | 3.15.15  | Shell                                                                     | $8.13    |
-| YearLong | Labor (1000 hours X $15/hour)                                             | $15,000  | 
+| YearLong | Labor (1000 hours X $15/hour)                                             | $15,000  |
+| Total    |                                                                           |$15,030.48| 
 
