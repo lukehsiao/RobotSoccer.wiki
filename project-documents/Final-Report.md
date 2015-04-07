@@ -151,6 +151,7 @@ Ultimately, our vision program outputs relevant data on a cropped imaged of the 
 1. Latency between getting an image and sending data  
     * Challenge: When the semester started, the BYU robot soccer competition did not have a well-tested solution for an overhead camera. Initially, an obsolete IP camera was provided that could only provide a single image every few seconds. USB webcams were tested and found to be to restricting because of the inability to share a camera between several users. It wasn't until about halfway through the semester that a quality IP camera was purchased that allowed for image calibration and sharing among several users. With the new camera, however, many teams still were seeing a couple of seconds of latency.
     * Solution: We determined that the latency was caused by the processing being done on images, rather than by the IP camera or network itself. By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduced our latency to about 100ms.
+    
 2. Easily recognizing all of the different robots
     * Challenge: The BYU competition did not have a defined standard for how robots were supposed to be marked to allow each team's vision algorithms to identify them. Consequently, each team had a unique style of vision jersey which worked for their algorithms, but didn't enable an opposing team to recognize their robot.
     * Solution: After gaining experience implementing OpenCV color segmentation, all of the teams gathered and we proposed a standardized vision jersey. After some refinement from other teams, we were able to decide on a standard that was easy to process and allowed each team to recognize all of the robots on the field. The final vision jersey the class decided on is shown below, where the thinner strip indicates the front of the robot. This circle pattern could then be easily shaped to fit on all of the robots in our competition.
@@ -206,7 +207,9 @@ Like the Motion Control, Python was used to implement our Artificial Intelligenc
 2. Ambiguous Standards for Communication
     * Challenge: Our first competition was based on simulation where our AI algorithm was told ball and robot locations, robot orientations, and the game score. We modeled our AI system based on these constraints. However, no rigorously specified standard has been set. This could allow teams to send velocity data or movement commands directly from their workstation computer.
     * Solution: We would propose that a standard for what information can be communicated from the workstation computer be created. This may not happen this semester, but would aid in development for future semesters.
-
+3. Compensating for Camera Angles
+    * Challenge: Initially, when we would command our robot to line up behind the ball, it always seemed to line up slightly off-centered. We realized that this problem was caused by the fact that the top of the robot is 4" higher than the ball. Consequently, because of the angle of the camera, the location reported by the vision algorithm was slightly inaccurate.
+    * Solution: We used some simple trigonometric calculations within our AI to compensate for the height difference of the robot and the ball. This compensate for the camera angle and allowed our robot to line up behind the ball exactly.
 
 ## Summary of Metrics
 After the development of our robot, we followed our test plan to quantitatively determine how well our product met the functional specifications and metrics we determined in the early stages of development. The table below shows our actual values side-by-side our ideal and marginal values.  
@@ -277,5 +280,5 @@ In the root of our repository, users can find the code for each of the subsectio
 [Competition 4: Team Vektor Krum vs. Team Final Four](https://youtu.be/YUAoOa7KBp8)
 
 #### Skill Videos:
-[Ability to Spin and Move Forward Simultaneously]()
+[Ability to Spin and Move Forward Simultaneously](http://youtu.be/BUipw3fDp9c)
 
