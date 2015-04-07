@@ -127,8 +127,8 @@ We could then put the 3D-printed shell on for protection during competitions:
     * Challenge: We had a limited budget, and needed to be able to prototype robot pieces quickly.
     * Solution: To simplify the fabrication of our robot, we decided to use simple hexagonal plates. Because of their regular shape, it was easy to simply use the materials and tools available in our ECEn shop. To create the shell, we used a 3D printer to print two halves of the shell, which we then glued together. We needed to do it in two pieces because the 3D printer can only print small objects.
 4. Fitting and mounting the components in an optimal way. 
-    * Challenge: [TODO]
-    * Solution: [TODO] 
+    * Challenge: We were placed with the specification that the robot must fit within an 8"x10" cylinder. In order to accomodate the large batteries, Odroid, WiFi module, etc. we would need to be able to pack things extremely compactly.
+    * Solution: We started by modeling potential placements by creating paper cutouts that matched the dimensions of each component we needed to fit. This allowed us to put together the 'puzzle' in several different ways to see which would be the most optimal. The final organization of the internals components was shown in the image above.
 
 
 #### Computer Vision
