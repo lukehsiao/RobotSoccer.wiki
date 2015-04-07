@@ -109,11 +109,17 @@ The subsections below highlight the major design areas associated with our robot
 This subsection encapsulates the design and fabrication of our physical robot and was spearheaded by Andrew Keller. We discussed various features and materials as a team, then relied on Andrew to produce the refined, custom-made components we ended up using for our robot.
 
 ###### Fabrication Process
-[TODO describe how the robot was made (what tools, etc)]
+After discussing a variety of features and materials as shown in our Concept Generation Document (see Appendix), we decided to construct our robot using aluminium levels and a 3D-printed shell. This allowed us to pack the internals very compactly:
+[[/images/internal.jpg]]
+
+We could then put the 3D-printed shell on for protection during competitions:
+[[/images/shell.jpg]] 
 
 ##### Challenges and Solutions
 1. How to implement the kicking system.
-    * Solution: [TODO add picture of kicking system]
+    * Challenge: One of the most important features we wanted our robot to have was a powerful kicking system. [TODO add more]
+    * Solution: By using the bottom layer of our robot for RoboClaws and a solenoid-based kicker, we were able to create an accurate and consistent kicking system. We hooked the solenoid to a lever that then pushed a metal plate, as shown below.
+    [[/images/kicker.jpg]]
 2. Converting between different logic levels and voltages.  
 3. Manufacturing the robot and 3D printed shell.  
 4. Fitting and mounting the components in an optimal way.  
