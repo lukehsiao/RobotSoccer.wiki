@@ -194,8 +194,8 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    3     | Maximum difference between calculated positions and actual positions      | <1    | <5      | **<1**     | cm                 |
 |    4     | Maximum total cost of all components of robot                             | <25   | <50     | **XX**     | USD                |
 |    5     | Maximum number of physical components in the robot                        | <10   | <15     | **XX**     | components         |
-|    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **100**    | cm/s               |
-|    7     | Number of lines of code (total)                                           | <5000 | <8000   | **XX**     | lines              |
+|    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **102**    | cm/s               |
+|    7     | Number of lines of code (total)                                           | <4000 | <6000   | **3000**   | lines              |
 |    8     | Maximum weight of a single robot                                          | <5    | <8      | **XX**     | kg                 |
 |    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **XX**     | minutes            |
 |    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **XX**     | kgs                |
