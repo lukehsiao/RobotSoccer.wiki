@@ -184,7 +184,7 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
 2. Kalman Filtering  
     * Challenge: [TODO]
     * Solution: [TODO]
-4.  Velocity Control for Three Wheel Mobile Robot   
+3.  Velocity Control for Three Wheel Mobile Robot   
     * Challenge: difficult to implement and debug using C++ marix libraries
     * Solution: We had a rough start using C++ matrix libraries to implement the velocity control for our special three wheel robot. Even thought we had a lot more experience in C++, we eventually decided to switch to Python because it has better matrix libraries. Using Python also shortened our development time so that we have more time to optimize our performance.  
 
