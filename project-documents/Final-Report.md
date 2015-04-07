@@ -196,7 +196,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    5     | Maximum number of physical components in the robot                        | <10   | <20     | **16**     | components         |
 |    6     | Maximum speed of robot in one direction                                   | >200  | >100    | **102**    | cm/s               |
 |    7     | Number of lines of code (total)                                           | <4000 | <6000   | **3000**   | lines              |
-|    8     | Maximum weight of a single robot                                          | <5    | <8      | **XX**     | kg                 |
+|    8     | Maximum weight of a single robot                                          | <5    | <8      | **2.04**   | kg                 |
 |    9     | Minimum battery life while robot spins in place                           | >60   | >30     | **XX**     | minutes            |
 |    10    | Minimum weight that robot can withstand uninjured                         | >8    | >5      | **XX**     | kgs                |
 |    11    | Percentage of goals when robot moves to randomly placed ball and kicks    | >99   | >80     | **97**     | percent            |
