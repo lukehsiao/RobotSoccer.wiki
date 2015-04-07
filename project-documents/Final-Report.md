@@ -116,17 +116,17 @@ We could then put the 3D-printed shell on for protection during competitions:
 [[/images/shell.jpg]] 
 
 ##### Challenges and Solutions
-1. How to implement the kicking system.
+1. How to implement the kicking system
     * Challenge: One of the most important features we wanted our robot to have was a powerful kicking system. We knew that a kicker would give our robot a significant competitive edge. However, we needed to determine how to power it, and where it could fit into our chassis.
     * Solution: We determined that a solenoid-based kicker would be best (see Appendix). By using the bottom layer of our robot for RoboClaws and a solenoid-based kicker, we were able to create an accurate and consistent kicking system. We hooked the solenoid to a lever that then pushed a metal plate, as shown below. When we triggered the solenoid using GPIOs, it would contract, pushing the metal plate forward.
     [[/images/kicker.jpg]]
-2. Converting between different logic levels and voltages.  
+2. Converting between different logic levels and voltages  
     * Challenge: Our entire robot was powered from two 7.2 V NiMH batteries connected in series (a total of 14.4 V). However, several compoentns of our robot required different voltage levels. For example, the ODROID-U3 needs a 5V/2A input.
     * Solution: To accomplish this task, we created a powerboard that stepped the 14.4V down to 5V for the encoders and Odroid. We also purchased a SparkFun Bi-directional Logic Level Converter which allowed us to convert between 3.3V and 5V signals. [TODO is this correct?]
-3. Manufacturing the robot and 3D printed shell.  
+3. Manufacturing the robot and 3D printed shell  
     * Challenge: We had a limited budget, and needed to be able to prototype robot pieces quickly.
     * Solution: To simplify the fabrication of our robot, we decided to use simple hexagonal plates. Because of their regular shape, it was easy to simply use the materials and tools available in our ECEn shop. To create the shell, we used a 3D printer to print two halves of the shell, which we then glued together. We needed to do it in two pieces because the 3D printer can only print small objects.
-4. Fitting and mounting the components in an optimal way. 
+4. Fitting and mounting the components in an optimal way 
     * Challenge: We were placed with the specification that the robot must fit within an 8"x10" cylinder. In order to accomodate the large batteries, Odroid, WiFi module, etc. we would need to be able to pack things extremely compactly.
     * Solution: We started by modeling potential placements by creating paper cutouts that matched the dimensions of each component we needed to fit. This allowed us to put together the 'puzzle' in several different ways to see which would be the most optimal. The final organization of the internals components was shown in the image above.
 
@@ -148,15 +148,15 @@ Ultimately, our vision program outputs relevant data on a cropped imaged of the 
 [[/images/vision_output.png]]
 
 ##### Challenges and Solutions
-1. Latency between getting an image and sending data.  
+1. Latency between getting an image and sending data  
     * Challenge: When the semester started, the BYU robot soccer competition did not have a well-tested solution for an overhead camera. Initially, an obsolete IP camera was provided that could only provide a single image every few seconds. USB webcams were tested and found to be to restricting because of the inability to share a camera between several users. It wasn't until about halfway through the semester that a quality IP camera was purchased that allowed for image calibration and sharing among several users. With the new camera, however, many teams still were seeing a couple of seconds of latency.
     * Solution: We determined that the latency was caused by the processing being done on images, rather than by the IP camera or network itself. By measuring the CPU usage of the various major aspects of our vision algorithm (e.g., decoding the JPG, color segmentation, undistortion, etc.), we discovered that decoding took the largest amount of the CPU, and that we were only utilizing one core of our machine. To get better performance, we broke up the major components of our algorithm into separate threads, which utilized both cores, and reduced our latency to about 100ms.
-2. Easily recognizing all of the different robots.
+2. Easily recognizing all of the different robots
     * Challenge: The BYU competition did not have a defined standard for how robots were supposed to be marked to allow each team's vision algorithms to identify them. Consequently, each team had a unique style of vision jersey which worked for their algorithms, but didn't enable an opposing team to recognize their robot.
     * Solution: After gaining experience implementing OpenCV color segmentation, all of the teams gathered and we proposed a standardized vision jersey. After some refinement from other teams, we were able to decide on a standard that was easy to process and allowed each team to recognize all of the robots on the field. The final vision jersey the class decided on is shown below, where the thinner strip indicates the front of the robot. This circle pattern could then be easily shaped to fit on all of the robots in our competition.
     [[/images/vision_jersey.png]]
     
-3. Calibrating vision settings between runs.
+3. Calibrating vision settings between runs
     * Challenge: When we initially created our vision algorithm, it required running a separate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
     * Solution: We created a file-format for saving and restoring calibration settings. At the beginning of each run, the user is allowed to tune the field dimensions and location, tweak the HSV values for each object on the field, and select a team. These settings are saved to a file between runs, allowing them to be easily changed, and allowing a user to skip through the calibration quickly if calibration was performed earlier. Furthermore, we included the ability to change teams (home vs away) in real-time by pressing specified keyboard keys during a competition.
 
@@ -177,13 +177,13 @@ In order to utilize the quad-core processor on the Odroid, we split our motion c
 [[/images/ai-diagram.png]]
 
 ##### Challenges and Solutions
-1. PID Control of the RoboClaws.  
+1. PID Control of the RoboClaws  
     * Challenge: [TODO]
     * Solution: [TODO]
 2. Kalman Filtering  
     * Challenge: [TODO]
     * Solution: [TODO]
-4. Converting vision data into useful information.  
+4. Converting World-Coordinate Vision Data into Useful Robot-Coordinate Data    
     * Challenge: [TODO]
     * Solution: [TODO]
 
@@ -198,13 +198,13 @@ Within the system architecture, software played an important role in the functio
 Like the Motion Control, Python was used to implement our Artificial Intelligence. Python had significant advantages over C++ in terms of integrating easily with our motor control and performing matrix calculations.
 
 ##### Challenges and Solutions
-1. Communication between ROS nodes.  
+1. Communication between ROS nodes  
     * Challenge: [TODO]
     * Solution: [TODO]
-2. Organization of AI software in Python. 
+2. Organization of AI software in Python 
     * Challenge: [TODO]
     * Solution: [TODO] 
-3. Communication between processes within AI. 
+3. Communication between processes within AI 
     * Challenge: [TODO]
     * Solution: [TODO]  
 
