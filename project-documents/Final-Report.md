@@ -142,7 +142,7 @@ The task was accomplished using a multi-threaded C++ program and the OpenCV liba
     * Challenge: The BYU competition did not have a defined standard for how robots were supposed to be marked to allow each team's vision algorithms to identify them. Consequently, each team had a unique style of vision jersey which worked for their algorithms, but didn't enable an opposing team to recognize their robot.
     * Solution: After gaining experience implementing OpenCV color segmentation, all of the teams gathered and we proposed a standardized vision jersey. After some refinement from other teams, we were able to decide on a standard that was easy to process and allowed each team to recognize all of the robots on the field. 
     
-    [[TODO /images/vision-jersey.png]]
+    [[/images/vision-jersey.png]]
     
 3. Calibrating vision settings between runs.
     * Challenge: When we initially created our vision algorithm, it required running a seperate executable to tune the HSV settings for a specific color, then inputting those values into the code of our vision algorithm manually. Naturally, as we furthered development, we discovered that it was crucial to have robust computer vision that allowed us to calibrate colors, teams, and field sizes at the beginning of each run.
