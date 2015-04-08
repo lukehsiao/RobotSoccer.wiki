@@ -1,11 +1,9 @@
-## Quick Navigation
-
-### [[/images/help.png]] About Robot Soccer
+## [[/images/help.png]] About Robot Soccer
 Quick Links:  
   * [[Functional Specification]]
   * [[Final Report]]
 
-### [[/images/users.png]] Project & Team Pages
+## [[/images/users.png]] Project & Team Pages
 Quick Links:
   * [[Meeting Notes|Project Meeting Notes]]
   * [[Project Plan & Schedule]]
@@ -14,7 +12,7 @@ Quick Links:
   * [Project Timeline](/lukehsiao/RobotSoccer/wiki/images/project-timeline.png)
   
 
-### [[/images/tools.png]] Setup Guide
+## [[/images/tools.png]] Setup Guide
 Odroid Image:
   * [Odroid Image [15 March 2015]](http://www.et.byu.edu/~lhsiao/VektorBackup.gz)  
 
@@ -26,12 +24,12 @@ Quick Links:
 
 If you couldn't find a guide to your issue here, be sure to check the [GitHub Issues](https://github.com/lukehsiao/RobotSoccer/issues)
 
-### [[/images/database.png]] Technical Documentation
+## [[/images/database.png]] Technical Documentation
 Quick Links:  
   * [[Concept Generation & Selection Document]]
   * [System Diagram](/lukehsiao/RobotSoccer/wiki/images/functional_diagram.png)
   * [AI: Software Architecture](/lukehsiao/RobotSoccer/wiki/images/software_architecture.png)
   * [Computer Vision Block Diagram](/lukehsiao/RobotSoccer/wiki/images/vision-diagram.png)  
 
-## Questions or need help?
+# Questions or need help?
 Check out our [[Talk to Us]] page for different ways of getting in touch.
