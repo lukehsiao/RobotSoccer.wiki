@@ -9,7 +9,7 @@ Our purpose was to design, build, and refine a competitive, autonomous soccer-pl
 
 The first steps in achieving our goal was to understand the resources and constraints we were placed with. As we began to understand the hardware we were given and the software that was recommended (e.g., ROS, OpenCV), we were able to utilize a "thin-thread" model to begin to develop our system.
 
-Team Vektor Krum placed 1st in 4 of 6 competitions thus far. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
+Team Vektor Krum placed 1st in 5 of 7 competitions thus far. We found that the most challenging aspects of the project was translating vision data into smooth, controlled movements--a challenge many teams still struggled with at the close of the semester. However, we are able to successfully create a foundation that we could have expended upon.
 
 Ultimately, we were able to meet 13 of our 14 functional specifications in a timely manner, while spearheading development challenges for the class. Our robot was successfully able to be one of the most controlled and competitive players on the field.
 
@@ -229,7 +229,7 @@ After the development of our robot, we followed our test plan to quantitatively 
 |    14    | Compliance with 802.11b/g/n standards; Compatible with Linux 3.12         | 100   | 100     | **100**    | percent            |
 
 ## Conclusion
-As a team, we were able to meet 13 of our 14 metrics and specifications. Although we were successful in the BYU robot soccer competition rounds, we were not able to achieve the ultimate level of play we had initially hoped for. For example, we had initially hoped to have time to create a competitive 2-robot team with refined and controlled tactics. Due to the progress of the class, however, we all agreed to focus on a 1v1 competition to allow teams to work over the challenges faced with just a single robot.
+As a team, we were able to meet 13 of our 14 metrics and specifications. Futhermore, we were able to take a dominant role in competitions, placing 1st in 5 of 7 competitions thus far. Although we were successful in the BYU robot soccer competition rounds, we were not able to achieve the ultimate level of play we had initially hoped for. For example, we had initially hoped to have time to create a competitive 2-robot team with refined and controlled tactics. Due to the progress of the class, however, we all agreed to focus on a 1v1 competition to allow teams to work over the challenges faced with just a single robot.
 
 Over the course of the semester, we estimate that our team invested over 1000 hours of time in the development of our robot. During this time, we found that there were several items we wished we had approached differently both as a team and as a class. 
 
@@ -273,6 +273,7 @@ In the root of our repository, users can find the code for each of the subsectio
 ## Appendix E: Video Demonstrations
 
 #### Competition Videos:
+* Competition 7: Team Vektor Krum vs. Team Wall-E - 1rd Place
 * Competition 6: Team Vektor Krum vs. Team Real Tucanos - 3rd Place
 * [Competition 5: Team Vektor Krum vs. Team Enigma](http://youtu.be/AvpAAfiROfQ) - 1st Place
 * [Competition 4: Team Vektor Krum vs. Team Final Four](https://youtu.be/YUAoOa7KBp8) - 1st Place
