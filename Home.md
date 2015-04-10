@@ -21,6 +21,7 @@ Quick Links:
   * [[How to Setup the Robot for Motion Development]]
   * [[How to run the vision code for ROS]]
   * [[How to view IP Addresses on Robot Soccer]]
+  * [[How To Create an Image of the SD Card]]
 
 If you couldn't find a guide to your issue here, be sure to check the [GitHub Issues](https://github.com/lukehsiao/RobotSoccer/issues)
 
