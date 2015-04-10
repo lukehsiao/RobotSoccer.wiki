@@ -30,4 +30,4 @@ This means that the original Linux paritions created on the SD card should actua
 ### Truncate the Image and Fix the File System
 Unforunately, with our disk images, you may just have to copy what you can, which will truncate off the end of the image. Then, you can use another tool to fix the filesystem and it should work just fine.
 
-[TODO insert guide on how to do this]
+There are lots of different ways to do this in Linux. Some involve using resize2fs, others involve using dd directly, then rsync. Just make sure you have a backup of the original image in case something goes wrong!
