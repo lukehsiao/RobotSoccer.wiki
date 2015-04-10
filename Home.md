@@ -14,7 +14,7 @@ Quick Links:
 
 ## [[/images/tools.png]] Setup Guide
 Odroid Image:
-  * [Odroid Image [15 March 2015]](http://www.et.byu.edu/~lhsiao/VektorBackup.gz)  
+  * [Odroid Image [10 April 2015]](http://www.et.byu.edu/~lhsiao/VektorBackup.gz)  
 
 Quick Links:
   * [[How to get Internet and SSH on the RPi or Odroid]]
