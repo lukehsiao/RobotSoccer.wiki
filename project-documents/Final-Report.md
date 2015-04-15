@@ -271,16 +271,6 @@ When working as an engineering team, it's vital that everyone has the correct co
 In the root of our repository, users can find the code for each of the subsections we outlined in our report.
 
 ## Appendix E: Video Demonstrations
-
-#### Competition Videos:
-* [Competition 7: Team Vektor Krum vs. Team Wall-E](http://youtu.be/o1p-eUxnRaQ) - 1rd Place
-* Competition 6: Team Vektor Krum vs. Team Real Tucanos - 3rd Place
-* [Competition 5: Team Vektor Krum vs. Team Enigma](http://youtu.be/AvpAAfiROfQ) - 1st Place
-* [Competition 4: Team Vektor Krum vs. Team Final Four](https://youtu.be/YUAoOa7KBp8) - 1st Place
-* Play Competition: Team Vektor Krum - 1st Place
-* Skill Competition: Team Vektor Krum - 3rd Place
-* Simulator Competition: Team Vektor Krum vs. Team Real Tucanos - 1st Place
-
-#### Skill Videos:
-* [Ability to Spin and Move Forward Simultaneously](http://youtu.be/BUipw3fDp9c)  
+A selection of videos demonstrating our robot in action are listed here:  
+[[Video Demonstrations]]
 
