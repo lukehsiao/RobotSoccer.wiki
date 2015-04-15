@@ -2,7 +2,7 @@
 This page is an incomplete collection of various videos of our robot in action. If you have more, add them here!
 
 ## Competition Videos:
-* Final Competition: Team Vektor Krum vs. Team Wall-E - 1st Place
+* [Final Competition: Team Vektor Krum vs. Team Wall-E](https://youtu.be/YCxHWfq11h4) - 1st Place
 * [Competition 7: Team Vektor Krum vs. Team Wall-E](http://youtu.be/o1p-eUxnRaQ) - 1st Place
 * Competition 6: Team Vektor Krum vs. Team Real Tucanos - 3rd Place
 * [Competition 5: Team Vektor Krum vs. Team Enigma](http://youtu.be/AvpAAfiROfQ) - 1st Place
