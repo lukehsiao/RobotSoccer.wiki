@@ -10,6 +10,7 @@ Quick Links:
   * [[Expenses]]
   * [[Business Homework]]
   * [Project Timeline](/lukehsiao/RobotSoccer/wiki/images/project-timeline.png)
+  * [[Video Demonstrations]]
   
 
 ## [[/images/tools.png]] Setup Guide
