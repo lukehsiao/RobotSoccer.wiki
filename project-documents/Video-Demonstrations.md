@@ -1,6 +1,9 @@
 #Video Demonstrations
 This page is an incomplete collection of various videos of our robot in action. If you have more, add them here!
 
+## Intro to Vektor Krum Video:  
+* [Introduction to Winter 2015 Robot Soccer and Vektor Krum](https://youtu.be/YhW_4Sq4YVQ)  
+
 ## Competition Videos:
 * [Final Competition: Team Vektor Krum vs. Team Wall-E](https://youtu.be/YCxHWfq11h4) - 1st Place
 * [Competition 7: Team Vektor Krum vs. Team Wall-E](http://youtu.be/o1p-eUxnRaQ) - 1st Place
