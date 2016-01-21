@@ -1,21 +1,18 @@
 Team Contact information:
 
-**[Luke Hsiao](https://github.com/lukehsiao) (Vision)**  
-801.900.5928  
-lukehsiao@byu.edu
+Hop in our project's chatroom here: [![Join the chat at https://gitter.im/lukehsiao/RobotSoccer](https://img.shields.io/gitter/room/nwjs/nw.js.svg?style=plastic)](https://gitter.im/lukehsiao/RobotSoccer?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-**[Andrew Keller](https://github.com/andrewmkeller9) (Mechanical)**  
-801.864.1257  
-andrewmkeller@gmail.com  
+**[Luke Hsiao](https://github.com/lukehsiao) (Vision)**  
+lukehsiao (byu.edu)
+
+**[Andrew Keller](https://github.com/andrewmkeller9) (Mechanical + Motion Control)**  
+andrewmkeller (gmail)
 
 **[Ammon Gruwell](https://github.com/gruwella) (Systems & AI)**  
-210.288.6737  
-gruwella@gmail.com  
+gruwella (gmail)
 
 **[Luna Zhang](https://github.com/waffle555) (Motion Control)**  
-808.389.4367  
-lunazhang93@gmail.com  
+lunazhang93 (gmail) 
 
 **[Clover Wu](https://github.com/5wuxiaob3)**  
-385.309.9880  
-wuxiaob3@mail2.sysu.edu.cn  
+wuxiaob3 at mail2.sysu.edu.cn  
